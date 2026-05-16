@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-05-13 15:39:22",
+  "elapsed_seconds": 21.35,
+  "embedding_model": "BAAI/bge-m3",
+  "embedding_scope": "Strict English index_text_en: source_text_en + English term names only; ids and grounding stay in metadata/payload",
+  "payload_scope": "English source text + Chinese translation + grounding metadata",
+  "doc_ids": [
+    "sezzle_p",
+    "novo_p"
+  ],
+  "counts_by_doc": {
+    "sezzle_p": 151,
+    "novo_p": 593
+  },
+  "total_records": 744,
+  "payload_jsonl": "D:\\python_project\\ocr\\translate_analy\\data\\rag\\payloads\\chunks_payload.jsonl",
+  "backend": {
+    "backend": "chroma",
+    "path": "D:\\python_project\\ocr\\translate_analy\\data\\rag\\chroma_bge_m3",
+    "collection": "ade_translation_chunks_bge_m3_en",
+    "count": 744
+  }
+}

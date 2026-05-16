@@ -1,0 +1,20 @@
+{
+  "input_pdf": "D:\\python_project\\ocr\\translate_analy\\document\\test.pdf",
+  "parse_json": "D:\\python_project\\ocr\\translate_analy\\data\\parsed\\test\\test_parse_response.json",
+  "output_pdf": "D:\\python_project\\ocr\\translate_analy\\data\\parsed\\test\\visualized\\test_ade_chunks_annotated.pdf",
+  "preview_images": [
+    "D:\\python_project\\ocr\\translate_analy\\data\\parsed\\test\\visualized\\page_1_annotated.png",
+    "D:\\python_project\\ocr\\translate_analy\\data\\parsed\\test\\visualized\\page_2_annotated.png"
+  ],
+  "total_chunks": 18,
+  "counts_by_page": {
+    "1": 12,
+    "2": 6
+  },
+  "legend": {
+    "text": "green",
+    "figure": "magenta",
+    "table": "blue",
+    "unknown": "gray"
+  }
+}

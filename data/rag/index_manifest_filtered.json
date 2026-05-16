@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-05-13 17:22:43",
+  "elapsed_seconds": 16.34,
+  "embedding_model": "BAAI/bge-m3",
+  "embedding_scope": "Strict English index_text_en: source_text_en + English term names only; ids and grounding stay in metadata/payload",
+  "payload_scope": "English source text + Chinese translation + grounding metadata",
+  "filter": {
+    "filter_mode": "medium",
+    "raw_record_count": 744,
+    "filtered_record_count": 383,
+    "dropped_records": 361,
+    "drop_reasons": {
+      "logo": 30,
+      "short_text_no_info": 43,
+      "page_num": 101,
+      "marginalia": 180,
+      "decorative_short_figure": 2,
+      "repeated_short": 2,
+      "source_or_url": 3
+    },
+    "kept_counts_by_type": {
+      "text": 214,
+      "figure": 150,
+      "table": 19
+    }
+  },
+  "doc_ids": [
+    "sezzle_p",
+    "novo_p"
+  ],
+  "counts_by_doc": {
+    "sezzle_p": 86,
+    "novo_p": 297
+  },
+  "total_records": 383,
+  "payload_jsonl": "D:\\python_project\\ocr\\translate_analy\\data\\rag\\payloads\\chunks_payload_filtered.jsonl",
+  "backend": {
+    "backend": "chroma",
+    "path": "D:\\python_project\\ocr\\translate_analy\\data\\rag\\chroma_bge_m3",
+    "collection": "ade_translation_chunks_bge_m3_en_filtered",
+    "count": 383
+  }
+}

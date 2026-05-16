@@ -1,0 +1,221 @@
+{
+  "input_pdf": "D:\\python_project\\ocr\\translate_analy\\data\\parsed\\sezzle_p_pages_1_3\\sezzle_p_pages_1_3.pdf",
+  "model_fields": [
+    "chunks",
+    "grounding",
+    "markdown",
+    "metadata",
+    "splits"
+  ],
+  "metadata": {
+    "credit_usage": 9.0,
+    "duration_ms": 8231,
+    "filename": "sezzle_p_pages_1_3.pdf",
+    "job_id": "0c17da4a34b24de996324563d55256bc",
+    "org_id": "rpwb2ud88zmf",
+    "page_count": 3,
+    "version": "dpt-2-20260410",
+    "failed_pages": []
+  },
+  "markdown_length": 11331,
+  "split_count": 3,
+  "chunk_count": 19,
+  "grounding_count": 19,
+  "first_splits": [
+    {
+      "index": 0,
+      "keys": [
+        "chunks",
+        "class",
+        "class_",
+        "identifier",
+        "markdown",
+        "pages"
+      ],
+      "markdown_preview": "<a id='d96909d9-bd96-4187-bd87-92796fadd66f'></a> <::logo: Sezzle Sezzle The Responsible Way to Pay The logo features a colorful, abstract symbol resembling overlapping leaves or petals in shades of green, orange, and purple, next to the company name \"sezzle\" in lowercase letters, with the tagline \"The Responsible Way to Pay\" below.::> <a id='404fb76f-d303-42f6-8199-492b9b860cca'></a> First Quarter 2026 Earnings Presentation <a id='fa197c68-7451-45aa-9e30-e36d85add575'></a> May 6, 2026"
+    },
+    {
+      "index": 1,
+      "keys": [
+        "chunks",
+        "class",
+        "class_",
+        "identifier",
+        "markdown",
+        "pages"
+      ],
+      "markdown_preview": "<a id='c1cf9226-4d31-4a1d-8717-692497d833e8'></a> ## Disclaimer **Cautionary Note Regarding Forward-Looking Statements** This presentation (the \"Presentation\") contains summary information about the activities of Sezzle as of the date of this Presentation. The information in this Presentation is of a general nature and does not purport to be complete and the information in the Presentation remains subject to change without notice. Also, the information in the Presentation should not be relied up..."
+    },
+    {
+      "index": 2,
+      "keys": [
+        "chunks",
+        "class",
+        "class_",
+        "identifier",
+        "markdown",
+        "pages"
+      ],
+      "markdown_preview": "<a id='5ab5941d-2a9e-459b-b550-01e57fdbf041'></a> 1Q26 Snapshot <a id='9a842997-3ca9-4029-91aa-33793f466979'></a> 1Q26 Results GMV Growth (YoY) 37.3% Total Revenue Growth (YoY) 29.2% Net Income $51.3M Net Income Margin 37.9% Adjusted EBITDA¹ $71.1M Adjusted EBITDA Margin 52.5% Total Revenue Less Transaction Related Costs² as a % of Total Revenue 74.0% Last Twelve Months (LTM) Return on Equity³ 92.0% <a id='56f2e4a0-b263-4314-a9b7-37313dcb37ae'></a> ## FY2026 Updated Guidance | | Feb Guidance | M..."
+    }
+  ],
+  "first_chunks": [
+    {
+      "chunk_id": "d96909d9-bd96-4187-bd87-92796fadd66f",
+      "chunk_type": "logo",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='d96909d9-bd96-4187-bd87-92796fadd66f'></a> <::logo: Sezzle Sezzle The Responsible Way to Pay The logo features a colorful, abstract symbol resembling overlapping leaves or petals in shades of green, orange, and purple, next to the company name \"sezzle\" in lowercase letters, with the tagline \"The Responsible Way to Pay\" below.::>",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "404fb76f-d303-42f6-8199-492b9b860cca",
+      "chunk_type": "text",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='404fb76f-d303-42f6-8199-492b9b860cca'></a> First Quarter 2026 Earnings Presentation",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "fa197c68-7451-45aa-9e30-e36d85add575",
+      "chunk_type": "text",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='fa197c68-7451-45aa-9e30-e36d85add575'></a> May 6, 2026",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "c1cf9226-4d31-4a1d-8717-692497d833e8",
+      "chunk_type": "text",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='c1cf9226-4d31-4a1d-8717-692497d833e8'></a> ## Disclaimer **Cautionary Note Regarding Forward-Looking Statements** This presentation (the \"Presentation\") contains summary information about the activities of Sezzle as of the date of this Presentation. The information in this Presentation is of a general nature and does not purport to be complete and the information in the Presentation remains subject to change without notice. Also, the information in the Presentation should not be relied up...",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "0672a22c-55ed-4f33-82cf-863d9e9d36e8",
+      "chunk_type": "text",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='0672a22c-55ed-4f33-82cf-863d9e9d36e8'></a> This presentation contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended (the \"Securities Act\"), and Section 21E of the Securities Exchange Act of 1934, as amended (the 'Exchange Act\"), including but not limited to forward-looking statements regarding anticipated new products, our ability to gain future market share, our timeline and intentions relating to operations, our business strategy,...",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    }
+  ],
+  "first_groundings": [
+    {
+      "id": "d96909d9-bd96-4187-bd87-92796fadd66f",
+      "type": "chunkLogo",
+      "page": 0,
+      "box": {
+        "bottom": 0.3622267246246338,
+        "left": 0.3847082853317261,
+        "right": 0.6178793907165527,
+        "top": 0.2072257250547409
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "404fb76f-d303-42f6-8199-492b9b860cca",
+      "type": "chunkText",
+      "page": 0,
+      "box": {
+        "bottom": 0.6873645782470703,
+        "left": 0.15655669569969177,
+        "right": 0.8467912673950195,
+        "top": 0.3947169780731201
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "fa197c68-7451-45aa-9e30-e36d85add575",
+      "type": "chunkText",
+      "page": 0,
+      "box": {
+        "bottom": 0.7819918990135193,
+        "left": 0.43882572650909424,
+        "right": 0.5619176626205444,
+        "top": 0.7232449650764465
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "c1cf9226-4d31-4a1d-8717-692497d833e8",
+      "type": "chunkText",
+      "page": 1,
+      "box": {
+        "bottom": 0.2070751190185547,
+        "left": 0.02172759175300598,
+        "right": 0.9679989814758301,
+        "top": 0.029628120362758636
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "0672a22c-55ed-4f33-82cf-863d9e9d36e8",
+      "type": "chunkText",
+      "page": 1,
+      "box": {
+        "bottom": 0.5138037204742432,
+        "left": 0.02328905463218689,
+        "right": 0.970125675201416,
+        "top": 0.21750101447105408
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    }
+  ]
+}

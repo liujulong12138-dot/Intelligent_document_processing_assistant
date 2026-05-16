@@ -1,0 +1,2116 @@
+[
+  {
+    "id": "163eec10-5aef-453d-97e5-ed99a0ec46b5",
+    "grounding": {
+      "box": {
+        "bottom": 0.3622267246246338,
+        "left": 0.3847082853317261,
+        "right": 0.6178793907165527,
+        "top": 0.2072257250547409
+      },
+      "page": 0
+    },
+    "markdown": "<a id='163eec10-5aef-453d-97e5-ed99a0ec46b5'></a>\n\n<::logo: Sezzle\nSezzle\nThe Responsible Way to Pay\nThe logo features a colorful, abstract symbol resembling overlapping leaves or petals in shades of green, orange, and purple, next to the company name \"sezzle\" in lowercase letters, with the tagline \"The Responsible Way to Pay\" below.::>",
+    "type": "logo"
+  },
+  {
+    "id": "016e3661-02bf-49bc-8fcf-48b8dfc25d63",
+    "grounding": {
+      "box": {
+        "bottom": 0.6873645782470703,
+        "left": 0.15655669569969177,
+        "right": 0.8467912673950195,
+        "top": 0.3947169780731201
+      },
+      "page": 0
+    },
+    "markdown": "<a id='016e3661-02bf-49bc-8fcf-48b8dfc25d63'></a>\n\nFirst Quarter 2026\nEarnings Presentation",
+    "type": "text"
+  },
+  {
+    "id": "5fe6ccf3-89ac-4c3f-bb8c-c25e76659fb5",
+    "grounding": {
+      "box": {
+        "bottom": 0.7819918990135193,
+        "left": 0.43882572650909424,
+        "right": 0.5619176626205444,
+        "top": 0.7232449650764465
+      },
+      "page": 0
+    },
+    "markdown": "<a id='5fe6ccf3-89ac-4c3f-bb8c-c25e76659fb5'></a>\n\nMay 6, 2026",
+    "type": "text"
+  },
+  {
+    "id": "1d053ec5-7ae0-4794-a08f-2d927eb9fad5",
+    "grounding": {
+      "box": {
+        "bottom": 0.2070751190185547,
+        "left": 0.02172759175300598,
+        "right": 0.9679989814758301,
+        "top": 0.029628120362758636
+      },
+      "page": 1
+    },
+    "markdown": "<a id='1d053ec5-7ae0-4794-a08f-2d927eb9fad5'></a>\n\n## Disclaimer\n\n**Cautionary Note Regarding Forward-Looking Statements**\n\nThis presentation (the \"Presentation\") contains summary information about the activities of Sezzle as of the date of this Presentation. The information in this Presentation is of a general nature and does not purport to be complete and the information in the Presentation remains subject to change without notice. Also, the information in the Presentation should not be relied upon as advice to potential investors or current shareholders. This Presentation has been prepared without taking into account the objectives, financial situation or needs of any particular prospective investor or current shareholder. Before making an investment decision, prospective investors and current shareholders should consider the appropriateness of the information having regard to their own objectives, financial situation and needs and seek appropriate advice, including financial, legal and taxation advice appropriate to their jurisdiction. The Presentation also includes information regarding our market and industry that is derived from publicly available third-party sources that have not been independently verified by Sezzle.",
+    "type": "text"
+  },
+  {
+    "id": "90089ba3-6899-4fb9-a195-4b5143616d73",
+    "grounding": {
+      "box": {
+        "bottom": 0.5138037204742432,
+        "left": 0.02328905463218689,
+        "right": 0.970125675201416,
+        "top": 0.21750101447105408
+      },
+      "page": 1
+    },
+    "markdown": "<a id='90089ba3-6899-4fb9-a195-4b5143616d73'></a>\n\nThis presentation contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended (the \"Securities Act\"), and Section 21E of the Securities Exchange Act of 1934, as amended (the 'Exchange Act\"), including but not limited to forward-looking statements regarding anticipated new products, our ability to gain future market share, our timeline and intentions relating to operations, our business strategy, our estimated revenues and losses, our prospects, and the plans and objectives of management. These forward-looking statements generally can be identified by the use of words such as \"anticipate,\" \"expect,\" \"plan,\" \"could,\" \"may,\" \"will,\" \"believe,\" \"estimate,\" \"forecast,\" \"goal,\" \"project,\" other words or expressions of similar meaning (or the negative versions of such words or expressions). These forward-looking statements are based on our current expectations and assumptions and on information currently available to us. These forward-looking statements are subject to risks and uncertainties that could cause actual results to differ materially from those expressed or implied, including but not limited to those set out in this Presentation and: (i) impact of the \"buy-now, pay-later\" (\"BNPL\") industry becoming subject to increased regulatory scrutiny; (ii) impact of operating in a highly competitive industry; (iii) impact of macro-economic conditions on consumer spending; (iv) our ability to increase our merchant network, our base of consumers, and gross merchandise value (GMV); (v) our ability to effectively manage growth, sustain our growth rate and maintain our market share; (vi) our ability to maintain adequate access to capital in order to meet the capital requirements of our business; (vii) impact of exposure to consumer bad debts and insolvency of merchants; (viii) our ability to comply with the applicable requirements of Visa and other payment processors; (ix) impact of the integration, support and prominent presentation of our platform by our merchants;(x) impact of any data security breaches, cyberattacks, employee or other internal misconduct, malware, phishing or ransomware, physical security breaches, natural disasters, or similar disruptions; (xi) impact of key vendors or merchants failing to comply with legal or regulatory requirements or to provide various services that are important to our operations; (xii) our ability to protect our intellectual property rights and third party allegations of the misappropriation of intellectual property rights; (xiii) impact of the costs of complying with various laws and regulations applicable to the BNPL industry in the United States and Canada; (xiv) the impact of litigation, regulatory investigations and actions, and compliance issues on our business; (xv) significant and sudden declines or volatility in the trading price of our common stock and market capitalization; and (xvi) other factors identified in the \"Risk Factors\" section of our most recent Annual Report on Form 10-K (the \"Annual Report\") and the Company's subsequent filings filed with the SEC available at www.sec.gov. Except as required by law, we undertake no obligation to update or revise any forward-looking statements contained in this Presentation or oral forward-looking statements made in connection with this Presentation to reflect events or circumstances after the date of this Presentation.",
+    "type": "text"
+  },
+  {
+    "id": "e3aa1f46-f67c-4243-975d-46f04e8930c2",
+    "grounding": {
+      "box": {
+        "bottom": 0.5750594735145569,
+        "left": 0.02422967553138733,
+        "right": 0.9675213098526001,
+        "top": 0.5249375700950623
+      },
+      "page": 1
+    },
+    "markdown": "<a id='e3aa1f46-f67c-4243-975d-46f04e8930c2'></a>\n\nThis Presentation has been prepared in good faith, but no representation or warranty, express or implied, is made as to the fairness, accuracy, completeness, correctness, reliability or adequacy of any statements, estimates, opinions or other information, or the reasonableness of any assumption or other statement, contained in the Presentation (any of which may change without notice).",
+    "type": "text"
+  },
+  {
+    "id": "82870c9d-6df8-4d5e-859d-004aa914b475",
+    "grounding": {
+      "box": {
+        "bottom": 0.6152100563049316,
+        "left": 0.02465599775314331,
+        "right": 0.29349687695503235,
+        "top": 0.5877445936203003
+      },
+      "page": 1
+    },
+    "markdown": "<a id='82870c9d-6df8-4d5e-859d-004aa914b475'></a>\n\nAll financial figures are expressed in U.S. dollars unless otherwise stated.",
+    "type": "text"
+  },
+  {
+    "id": "9173c6e3-b067-48cf-b099-391821d8eced",
+    "grounding": {
+      "box": {
+        "bottom": 0.7601358890533447,
+        "left": 0.023539602756500244,
+        "right": 0.968447744846344,
+        "top": 0.6273722648620605
+      },
+      "page": 1
+    },
+    "markdown": "<a id='9173c6e3-b067-48cf-b099-391821d8eced'></a>\n\nIn addition to financial measures presented in accordance with U.S. generally accepted accounting principles (\"U.S. GAAP\"), this Presentation includes certain financial information, including Gross Merchandise Volume (\"GMV\", formerly known as Underlying Merchant Sales, or UMS), Monthly On-Demand & Subscribers (\"MODS\"), and Active Subscribers, which has been provided as supplemental measures of operating performance that are key metrics used by management to assess Sezzle's growth and operating performance. For example, GMV is an operating metric in assessing the volume of transactions that take place on the Sezzle Platform, which is an indicator of the success of our merchants and the strength of the Sezzle Platform and MODS is a monthly metric that captures unique users of the On-Demand product and subscribers enrolled in Anywhere and Premium products. Sezzle also use these operating metrics in order to evaluate the effectiveness of our business strategies, to make budgeting decisions, and to compare our performance against that of other peer companies using similar measures. GMV, MODS, and Active Subscribers do not represent revenue earned by Sezzle, are not components of Sezzle's income or included within Sezzle's financial results prepared in accordance with GAAP. The GMV, MODS, and Active Subscribers financial measures used by Sezzle may differ from the non-U.S. GAAP financial measures used by other companies.",
+    "type": "text"
+  },
+  {
+    "id": "8fcca1f3-1a8f-436d-a2c6-354f87d89551",
+    "grounding": {
+      "box": {
+        "bottom": 0.8427078127861023,
+        "left": 0.023838847875595093,
+        "right": 0.9607850313186646,
+        "top": 0.7713436484336853
+      },
+      "page": 1
+    },
+    "markdown": "<a id='8fcca1f3-1a8f-436d-a2c6-354f87d89551'></a>\n\n**No Offer or Solicitation**\nThis report shall not constitute an offer to sell or the solicitation of an offer to buy any securities, nor shall there be any sale of securities in any jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such jurisdiction. No offering of securities shall be made except by means of a prospectus meeting the requirements of Section 10 of the Securities Act or pursuant to another available exemption.",
+    "type": "text"
+  },
+  {
+    "id": "889ef0a3-065c-4da9-a3f7-217256982f30",
+    "grounding": {
+      "box": {
+        "bottom": 0.9431542754173279,
+        "left": 0.023240268230438232,
+        "right": 0.9739272594451904,
+        "top": 0.852883517742157
+      },
+      "page": 1
+    },
+    "markdown": "<a id='889ef0a3-065c-4da9-a3f7-217256982f30'></a>\n\nWebBank\nLoans are originated by Sezzle and third party lenders, including WebBank. Refer to your loan agreement for lender information. All loans are subject to credit approval. Pay Later: For example, for a $300 loan, $75 down payment + $7.49 service fee today, then\n3 payments of $75 every 2 weeks. 45.0% APR. Service fees vary by loan amount. Paid subscription may be required. Pay Monthly: For example, a $1,000 loan over 6 months would result in 6 monthly payments of $166.67 at 0.00% APR, $178.90 at 24.99%\nAPR, or $184.29 at 35.99% APR. Minimum purchase amount and down payment may be required.",
+    "type": "text"
+  },
+  {
+    "id": "2ec40612-f778-4f03-850d-d4dad0a87657",
+    "grounding": {
+      "box": {
+        "bottom": 0.9864161014556885,
+        "left": 0.006610222160816193,
+        "right": 0.1555613875389099,
+        "top": 0.950350284576416
+      },
+      "page": 1
+    },
+    "markdown": "<a id='2ec40612-f778-4f03-850d-d4dad0a87657'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nA colorful, stylized 'S' symbol appears to the left of the text.::>",
+    "type": "logo"
+  },
+  {
+    "id": "b88f7b03-3371-494a-aaa4-14163b4c7e81",
+    "grounding": {
+      "box": {
+        "bottom": 0.983267605304718,
+        "left": 0.9716660976409912,
+        "right": 0.9861646890640259,
+        "top": 0.954698383808136
+      },
+      "page": 1
+    },
+    "markdown": "<a id='b88f7b03-3371-494a-aaa4-14163b4c7e81'></a>\n\n2",
+    "type": "marginalia"
+  },
+  {
+    "id": "e2351c4c-66b4-45e1-89d1-d39538caa754",
+    "grounding": {
+      "box": {
+        "bottom": 0.11961646378040314,
+        "left": 0.3549102246761322,
+        "right": 0.6448624134063721,
+        "top": 0.023811426013708115
+      },
+      "page": 2
+    },
+    "markdown": "<a id='e2351c4c-66b4-45e1-89d1-d39538caa754'></a>\n\n1Q26 Snapshot",
+    "type": "text"
+  },
+  {
+    "id": "70628cf3-dcb5-4675-990e-91b93a4cd726",
+    "grounding": {
+      "box": {
+        "bottom": 0.8510603904724121,
+        "left": 0.01562650501728058,
+        "right": 0.4648361802101135,
+        "top": 0.16190457344055176
+      },
+      "page": 2
+    },
+    "markdown": "<a id='70628cf3-dcb5-4675-990e-91b93a4cd726'></a>\n\n1Q26 Results\n\nGMV Growth (YoY) 37.3%\n\nTotal Revenue Growth (YoY) 29.2%\n\nNet Income $51.3M\nNet Income Margin 37.9%\n\nAdjusted EBITDA¹ $71.1M\nAdjusted EBITDA Margin 52.5%\n\nTotal Revenue Less Transaction Related Costs² as a % of Total Revenue 74.0%\n\nLast Twelve Months (LTM) Return on Equity³ 92.0%",
+    "type": "text"
+  },
+  {
+    "id": "e1d04cdd-6792-4f27-930f-32b399ea6474",
+    "grounding": {
+      "box": {
+        "bottom": 0.575654923915863,
+        "left": 0.48925477266311646,
+        "right": 0.9866767525672913,
+        "top": 0.15971191227436066
+      },
+      "page": 2
+    },
+    "markdown": "<a id='e1d04cdd-6792-4f27-930f-32b399ea6474'></a>\n\n## FY2026 Updated Guidance\n\n| | Feb Guidance | May Guidance |\n| :------------------------------ | :----------- | :----------- |\n| Total Revenue Growth            | 25%—30%      | 30%—35%      |\n| Adjusted Net Income⁴            | $170.0M      | $180.0M      |\n|                                 | ↑ 32.4% YoY  | ↑ 40.2% YoY  |\n| Adjusted Net Income Per Diluted Share⁴ | $4.70        | $5.10        |\n|                                 | ↑ 30.9% YoY  | ↑ 42.1% YoY  |",
+    "type": "text"
+  },
+  {
+    "id": "015356bd-9420-4c9c-964d-781cf574e3e3",
+    "grounding": {
+      "box": {
+        "bottom": 0.8526104688644409,
+        "left": 0.4893261194229126,
+        "right": 0.9857561588287354,
+        "top": 0.5856379270553589
+      },
+      "page": 2
+    },
+    "markdown": "<a id='015356bd-9420-4c9c-964d-781cf574e3e3'></a>\n\n1Q26 Consumer Engagement Highlights\n\nAverage Quarterly Purchase Frequency 7.1x\n1Q25 Average Quarterly Purchase Frequency 6.1x\nMonthly On-Demand & Subscribers (MODS)5 887K\nYoY Growth 34.8%",
+    "type": "text"
+  },
+  {
+    "id": "11a21b28-ee4f-425a-ae36-16ed8c7dbd06",
+    "grounding": {
+      "box": {
+        "bottom": 0.9731565713882446,
+        "left": 0.06401419639587402,
+        "right": 0.9376662969589233,
+        "top": 0.8709616661071777
+      },
+      "page": 2
+    },
+    "markdown": "<a id='11a21b28-ee4f-425a-ae36-16ed8c7dbd06'></a>\n\n1 Adjusted EBITDA is a non-GAAP financial measure. For a reconciliation of Adjusted EBITDA, see Appendix II. 2 Total Revenue Less Transaction Related Costs is a non-GAAP financial measure. For a reconciliation of Operating Income and Total Revenue Less Transaction Related Costs, see Appendix I. 3 Return on Equity is calculated as Net Income over the last twelve months divided by average shareholders' equity during the same period. 4 Adjusted Net Income is a non-GAAP financial measure. For a reconciliation of Net Income and Adjusted Net Income see Appendix III. FY2026 Non-GAAP adjusted financial guidance reflects add-backs for estimated FY2026 expenses associated with Corporate Strategic Projects. 5 As of March 31, 2026. Monthly On-Demand & Subscribers (MODS) defined as the combined total of Active Subscribers and Monthly On-Demand users. Monthly On-Demand users are unique users that have made at least one purchase through On-Demand during the month. MODS rounded to the nearest thousand.\n11026 Presentation",
+    "type": "text"
+  },
+  {
+    "id": "d6a63603-4246-4c8a-ab25-37d30659f19f",
+    "grounding": {
+      "box": {
+        "bottom": 0.985150158405304,
+        "left": 0.006047569215297699,
+        "right": 0.15615853667259216,
+        "top": 0.9526410698890686
+      },
+      "page": 2
+    },
+    "markdown": "<a id='d6a63603-4246-4c8a-ab25-37d30659f19f'></a>\n\n<::logo: Sezzle\nSezzle | 1Q26 Presentation\nThe logo features the word \"Sezzle\" in a dark grey sans-serif font, accompanied by a colorful, abstract icon to its left, followed by a vertical line and \"1Q26 Presentation\".::>",
+    "type": "logo"
+  },
+  {
+    "id": "48407e7b-3724-4ebd-afce-610537e25152",
+    "grounding": {
+      "box": {
+        "bottom": 0.9816268682479858,
+        "left": 0.9715040922164917,
+        "right": 0.9857763051986694,
+        "top": 0.95538330078125
+      },
+      "page": 2
+    },
+    "markdown": "<a id='48407e7b-3724-4ebd-afce-610537e25152'></a>\n\n3",
+    "type": "marginalia"
+  },
+  {
+    "id": "cd39dbb1-3c84-4270-972e-559bb22bfbfe",
+    "grounding": {
+      "box": {
+        "bottom": 0.21216000616550446,
+        "left": 0.16858336329460144,
+        "right": 0.8317251205444336,
+        "top": 0.023793667554855347
+      },
+      "page": 3
+    },
+    "markdown": "<a id='cd39dbb1-3c84-4270-972e-559bb22bfbfe'></a>\n\nStrategic *Pivot* to *Subscribers*,\nYielding Higher-Value Engagement",
+    "type": "text"
+  },
+  {
+    "id": "beb348ec-140a-4ef4-b36f-691421c34492",
+    "grounding": {
+      "box": {
+        "bottom": 0.8995794057846069,
+        "left": 0.02787753939628601,
+        "right": 0.9750982522964478,
+        "top": 0.22875991463661194
+      },
+      "page": 3
+    },
+    "markdown": "<a id='beb348ec-140a-4ef4-b36f-691421c34492'></a>\n\n44K\nNet New Subscribers in 1Q26\n\n9\nMore Orders from Subscribers\nvs. Non-Subscribers on Average\n\n>35x\nTop 10% Anywhere Subscribers\n90-days Frequency¹\n\n37%\nIn-store Orders as % of\nTotal Anywhere Orders²\n\n<::MODS³\n\nBar chart showing Active Subscribers and Monthly On-Demand Users over several quarters.\n\n**1Q25**\nTotal: 658,000\nMonthly On-Demand Users: 177,000\nActive Subscribers: 481,000\n\n**2Q25**\nTotal: 748,000\nMonthly On-Demand Users: 264,000\nActive Subscribers: 484,000\n\n**3Q25**\n(Prioritize Subscription over On-Demand)\nTotal: 784,000\nMonthly On-Demand Users: 216,000\nActive Subscribers: 568,000\n\n**4Q25**\nTotal: 918,000\nMonthly On-Demand Users: 248,000\nActive Subscribers: 670,000\n\n**1Q26**\nTotal: 887,000\nMonthly On-Demand Users: 173,000\nActive Subscribers: 714,000\n\n**Legend:**\nOn-Demand: Deliberate shift back to Subscriber acquisition to concentrate on higher lifetime value consumers\nSubscription: +48.4% YoY growth driven by targeted acquisition and expanded benefits\n\n■ Active Subscribers\n■ Monthly On-Demand Users\n: bar chart::> ",
+    "type": "figure"
+  },
+  {
+    "id": "c77b2684-a841-41cf-95d0-ef46b7e60a06",
+    "grounding": {
+      "box": {
+        "bottom": 0.950428307056427,
+        "left": 0.03516426682472229,
+        "right": 0.964516282081604,
+        "top": 0.9059327244758606
+      },
+      "page": 3
+    },
+    "markdown": "<a id='c77b2684-a841-41cf-95d0-ef46b7e60a06'></a>\n\n1 Frequency defined as average Sezzle orders per active Anywhere subscriber for 1Q26. Represents the 90-day frequency at the 90th percentile. 2 Orders placed during 1Q26. 3 Monthly On-Demand & Subscribers (MODS) defined as the combined total of Active Subscribers and Monthly On-Demand users. Monthly On-Demand users are unique users that have made at least one purchase through On-Demand during the month. MODS rounded to the nearest thousand.",
+    "type": "text"
+  },
+  {
+    "id": "c6035790-2c20-45b7-95f0-e3f4b7c7be27",
+    "grounding": {
+      "box": {
+        "bottom": 0.9861480593681335,
+        "left": 0.006198063492774963,
+        "right": 0.15629605948925018,
+        "top": 0.9517791867256165
+      },
+      "page": 3
+    },
+    "markdown": "<a id='c6035790-2c20-45b7-95f0-e3f4b7c7be27'></a>\n\nsezzle | 1Q26 Presentation",
+    "type": "text"
+  },
+  {
+    "id": "79a46229-6eda-44db-b0af-18d9f720e1d9",
+    "grounding": {
+      "box": {
+        "bottom": 0.9818044900894165,
+        "left": 0.9723454117774963,
+        "right": 0.985569417476654,
+        "top": 0.9564217329025269
+      },
+      "page": 3
+    },
+    "markdown": "<a id='79a46229-6eda-44db-b0af-18d9f720e1d9'></a>\n\n4",
+    "type": "marginalia"
+  },
+  {
+    "id": "ec2d61bf-90c0-43fa-bb3b-113a258b7c24",
+    "grounding": {
+      "box": {
+        "bottom": 0.3007581830024719,
+        "left": 0.019348233938217163,
+        "right": 0.4843006432056427,
+        "top": 0.02133353054523468
+      },
+      "page": 4
+    },
+    "markdown": "<a id='ec2d61bf-90c0-43fa-bb3b-113a258b7c24'></a>\n\nAccelerating Growth\nwith Efficient Acquisition\n& Stronger Retention",
+    "type": "text"
+  },
+  {
+    "id": "5f391758-3021-449c-9089-1caedd489f43",
+    "grounding": {
+      "box": {
+        "bottom": 0.8840394020080566,
+        "left": 0.02390386164188385,
+        "right": 0.4834022521972656,
+        "top": 0.37621667981147766
+      },
+      "page": 4
+    },
+    "markdown": "<a id='5f391758-3021-449c-9089-1caedd489f43'></a>\n\n<6 months Marketing Payback Period\n<::bar chart:\nChart Title: Marketing Spend ($ in millions)¹\nX-axis: Quarter\nY-axis: Marketing Spend ($ in millions)\n\nData:\n1Q25: $5.3\n2Q25: $8.8\n3Q25: $8.8\n4Q25: $9.3\n1Q26: $11.2\n\nLegend: Marketing Spend¹::>",
+    "type": "figure"
+  },
+  {
+    "id": "b03ca2f3-5944-4119-a039-507999392e18",
+    "grounding": {
+      "box": {
+        "bottom": 0.941143274307251,
+        "left": 0.05843581259250641,
+        "right": 0.4492190480232239,
+        "top": 0.8936315774917603
+      },
+      "page": 4
+    },
+    "markdown": "<a id='b03ca2f3-5944-4119-a039-507999392e18'></a>\n\n1 Marketing Spend corresponds to the Marketing, Advertising, and Tradeshows line item presented in the Company's Consolidated Statements of Operations and Comprehensive Income (unaudited).",
+    "type": "text"
+  },
+  {
+    "id": "ba94db80-6daa-4ad1-99c3-002dfbbb900d",
+    "grounding": {
+      "box": {
+        "bottom": 0.4181230366230011,
+        "left": 0.5016598701477051,
+        "right": 0.9824697971343994,
+        "top": 0.06159549951553345
+      },
+      "page": 4
+    },
+    "markdown": "<a id='ba94db80-6daa-4ad1-99c3-002dfbbb900d'></a>\n\nAcquisition\n\n*Digital Ads • In-App Incentives • Checkout Cross-Sell*\n\nSubscribers deliver higher LTV & stronger returns on marketing spend\n\n**+48.4%**\nYoY Growth in\nActive Subscribers",
+    "type": "text"
+  },
+  {
+    "id": "317c16d1-e690-4bde-a591-cd8365513f7c",
+    "grounding": {
+      "box": {
+        "bottom": 0.950022280216217,
+        "left": 0.501287043094635,
+        "right": 0.9939114451408386,
+        "top": 0.46939927339553833
+      },
+      "page": 4
+    },
+    "markdown": "<a id='317c16d1-e690-4bde-a591-cd8365513f7c'></a>\n\nRetention & Engagement\n\nEarn Tab • Gamification • Sweepstakes\n\nIn less than a year, the Earn Tab has become a daily engagement hub\nthat keeps Sezzle top of wallet and drives purchase frequency\n\n+55%\nBNPL conversion\nwithin 30 days of first\nEarn Tab activity\n\n4.8M\nEarn Tab visits since\nlaunch in June 2025\n\n<::mobile phone screen showing an app interface\n: The screen displays the time \"9:41\" and a balance of \"$15.00\" at the top. Below this, there are various category icons like \"For You\", \"Food\", \"Brands\", \"Groceries\", \"Entertainment\", \"Rewards\", and \"Referrals\".\n: A section titled \"Save on Gas\" shows:\n: - Shell logo, \"Open + 1.1 mi\", \"45¢/gal\", with a strikethrough price of \"$3.29\" and a regular price of \"$4.99\".\n: - 7-Eleven logo, \"Open\".\n: - A \"View all\" button.\n: Another section titled \"Offers in the neighborhood\" displays:\n: - \"50¢ Kroger\"\n: - \"45¢\"\n: - \"43¢ Holiday\"\n: mobile phone::>",
+    "type": "figure"
+  },
+  {
+    "id": "88fe354f-6536-458a-bba8-061a15872053",
+    "grounding": {
+      "box": {
+        "bottom": 0.9871745109558105,
+        "left": 0.005903393030166626,
+        "right": 0.15641164779663086,
+        "top": 0.9502335786819458
+      },
+      "page": 4
+    },
+    "markdown": "<a id='88fe354f-6536-458a-bba8-061a15872053'></a>\n\nsezzle | 1Q26 Presentation",
+    "type": "text"
+  },
+  {
+    "id": "f653aafb-bc5b-4936-98e9-58359e6e6dd7",
+    "grounding": {
+      "box": {
+        "bottom": 0.982730507850647,
+        "left": 0.9708326458930969,
+        "right": 0.9860870242118835,
+        "top": 0.9561080932617188
+      },
+      "page": 4
+    },
+    "markdown": "<a id='f653aafb-bc5b-4936-98e9-58359e6e6dd7'></a>\n\n5",
+    "type": "marginalia"
+  },
+  {
+    "id": "5016a8ac-ae93-4714-8509-2536ae6875b5",
+    "grounding": {
+      "box": {
+        "bottom": 0.12279503792524338,
+        "left": 0.2097342312335968,
+        "right": 0.7927744388580322,
+        "top": 0.028784729540348053
+      },
+      "page": 5
+    },
+    "markdown": "<a id='5016a8ac-ae93-4714-8509-2536ae6875b5'></a>\n\nDelivering More for Consumers",
+    "type": "text"
+  },
+  {
+    "id": "aff9a5dc-5629-412e-b4fd-fe00b8f9dc7f",
+    "grounding": {
+      "box": {
+        "bottom": 0.624647855758667,
+        "left": 0.036102570593357086,
+        "right": 0.2437025010585785,
+        "top": 0.1534874439239502
+      },
+      "page": 5
+    },
+    "markdown": "<a id='aff9a5dc-5629-412e-b4fd-fe00b8f9dc7f'></a>\n\n9:41\nPay with Sezzle at Checkout\noption Debit Card: [ ]\noption Credit Card: [ ]\noption Buy Now Pay Later with sezzle: [x]\n5 payments\n$20.00 today\nDue every 2 weeks. Change plan\n<::Payment schedule diagram:\nFive circular icons representing payment installments.\nIcon 1: Partially filled circle (20% paid) with text \"20% Today\"\nIcon 2: Partially filled circle (20% paid) with text \"20% Week 2\"\nIcon 3: Partially filled circle (20% paid) with text \"20% Week 4\"\nIcon 4: Partially filled circle (20% paid) with text \"20% Week 6\"\nIcon 5: Fully filled circle (100% paid) with text \"20% Week 8\"\n: diagram::>",
+    "type": "figure"
+  },
+  {
+    "id": "77a4ad46-0cba-4cc9-b1a1-dad962b6ba6c",
+    "grounding": {
+      "box": {
+        "bottom": 0.6272024512290955,
+        "left": 0.2879939675331116,
+        "right": 0.4560256004333496,
+        "top": 0.15511302649974823
+      },
+      "page": 5
+    },
+    "markdown": "<a id='77a4ad46-0cba-4cc9-b1a1-dad962b6ba6c'></a>\n\n18:24\nDone\n<::image of a mobile phone screen displaying a digital payment card. The card has the \"sezzle\" logo and text at the top left. Below it, the card number is partially visible as \"... 0782\". In the bottom right corner of the card, the \"VISA\" logo is displayed.\n: mobile screen::>\nFrom Sezzle\n\"Sezzle Canada Visa\" is ready for\nApple Pay.",
+    "type": "figure"
+  },
+  {
+    "id": "c2632b56-c696-4d7d-8b67-f0b7160e2943",
+    "grounding": {
+      "box": {
+        "bottom": 0.6285684108734131,
+        "left": 0.5304628014564514,
+        "right": 0.7037579417228699,
+        "top": 0.15598803758621216
+      },
+      "page": 5
+    },
+    "markdown": "<a id='c2632b56-c696-4d7d-8b67-f0b7160e2943'></a>\n\nsezzle\n5G+\nUnlimited 5G © anywhere\nStarting at\n$29.99/mo.\n+ taxes and fees\nUnlimited 5G data\nPriority data on AT&T's nationwide network\nUnlimited HD video streaming\nUnlimited data, talk & text to Mexico & Canada\n10GB 5G mobile hotspot\nUnlimited domestic talk and text\nNo contract, cancel anytime\nNo activation fees, no credit checks\nInstant eSIM activation\nBring your current phone and number",
+    "type": "text"
+  },
+  {
+    "id": "236cc740-5542-40ad-ac14-21f11e17e7e4",
+    "grounding": {
+      "box": {
+        "bottom": 0.6271010041236877,
+        "left": 0.773957371711731,
+        "right": 0.9449383020401001,
+        "top": 0.15605898201465607
+      },
+      "page": 5
+    },
+    "markdown": "<a id='236cc740-5542-40ad-ac14-21f11e17e7e4'></a>\n\n9:41\nReview your loan terms\nCharges don't begin until you use your card, and you\ncan cancel before then.\n\n6 payments                                $203.82 per month\n\nPayment options\nYour order total is $1,194.92 Change\n\noption $1,194.92 due today: [ ]                               1 payment\n\noption $298.73 biweekly: [ ]                                  4 payments\nDue today $298.73\n\nService fee                                                     Total\n$0.00                                                         $1,194.92\n\noption $203.82 / month: [x]                                   6 payments\nDue today $0.00\n\nTotal interest*                                                 Total\n$28.00                                                        $1,222.92",
+    "type": "figure"
+  },
+  {
+    "id": "61743003-fead-4077-851e-5c242e27b070",
+    "grounding": {
+      "box": {
+        "bottom": 0.8992776870727539,
+        "left": 0.028035245835781097,
+        "right": 0.24772602319717407,
+        "top": 0.6547095775604248
+      },
+      "page": 5
+    },
+    "markdown": "<a id='61743003-fead-4077-851e-5c242e27b070'></a>\n\nPay-in-5\n\nExpanded short-term\ninstallment optionality to meet\nevolving consumer preferences",
+    "type": "text"
+  },
+  {
+    "id": "dad43efa-fc71-4fca-ab56-3d27552b3f98",
+    "grounding": {
+      "box": {
+        "bottom": 0.8986988663673401,
+        "left": 0.2683573365211487,
+        "right": 0.4877203702926636,
+        "top": 0.6396978497505188
+      },
+      "page": 5
+    },
+    "markdown": "<a id='dad43efa-fc71-4fca-ab56-3d27552b3f98'></a>\n\nVirtual Card\nin Canada¹\n\nFirst closed-end BNPL virtual\ncard in Canada, live with\nselect integrated merchants\nincluding JD Sports & SoftMoc",
+    "type": "text"
+  },
+  {
+    "id": "04e7f089-598d-45cb-b7d6-e0bf9776154f",
+    "grounding": {
+      "box": {
+        "bottom": 0.8973565697669983,
+        "left": 0.5096023082733154,
+        "right": 0.7292968034744263,
+        "top": 0.640724241733551
+      },
+      "page": 5
+    },
+    "markdown": "<a id='04e7f089-598d-45cb-b7d6-e0bf9776154f'></a>\n\nSezzle\nMobile Plan¹\n\nOn AT&T's network, offering\na competitively priced\nunlimited wireless plan\nstarting at $29.99²",
+    "type": "text"
+  },
+  {
+    "id": "46198efe-588f-4303-b3f3-38e725bd4e30",
+    "grounding": {
+      "box": {
+        "bottom": 0.8978943824768066,
+        "left": 0.7536205649375916,
+        "right": 0.9740356802940369,
+        "top": 0.6401596069335938
+      },
+      "page": 5
+    },
+    "markdown": "<a id='46198efe-588f-4303-b3f3-38e725bd4e30'></a>\n\n# Enhanced\n# Long-Term Lending¹\n\nExpanding long-term lending³\ncapabilities across the entire\nBNPL product suite",
+    "type": "text"
+  },
+  {
+    "id": "a3864a6c-6e4f-449f-9f8e-3546dbae18e6",
+    "grounding": {
+      "box": {
+        "bottom": 0.961688756942749,
+        "left": 0.2055622935295105,
+        "right": 0.796590268611908,
+        "top": 0.9128975868225098
+      },
+      "page": 5
+    },
+    "markdown": "<a id='a3864a6c-6e4f-449f-9f8e-3546dbae18e6'></a>\n\n1 Launched in 2Q26. 2$29.99 starting price applies to Sezzle Anywhere members; rates may vary. 3 Length of loan and APR vary by user and merchant offering and are determined by Sezzle's long-term lending partner. Loan origination is subject to applicable licensing requirements.",
+    "type": "text"
+  },
+  {
+    "id": "74f63286-1b9f-444f-866b-b16aed0bc562",
+    "grounding": {
+      "box": {
+        "bottom": 0.9865386486053467,
+        "left": 0.005930647253990173,
+        "right": 0.1570551097393036,
+        "top": 0.9487025737762451
+      },
+      "page": 5
+    },
+    "markdown": "<a id='74f63286-1b9f-444f-866b-b16aed0bc562'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nA colorful, abstract shape resembling a stylized 'S' or a flowing ribbon, is positioned to the left of the text.::>",
+    "type": "logo"
+  },
+  {
+    "id": "775b5053-2d52-47c0-9350-e784a4309b88",
+    "grounding": {
+      "box": {
+        "bottom": 0.9832565784454346,
+        "left": 0.970493495464325,
+        "right": 0.9869462847709656,
+        "top": 0.9549403190612793
+      },
+      "page": 5
+    },
+    "markdown": "<a id='775b5053-2d52-47c0-9350-e784a4309b88'></a>\n\n6",
+    "type": "marginalia"
+  },
+  {
+    "id": "0ec82617-ff03-4c0b-8a72-e776ef730dce",
+    "grounding": {
+      "box": {
+        "bottom": 0.11764455586671829,
+        "left": 0.2342589795589447,
+        "right": 0.7669546604156494,
+        "top": 0.02050217241048813
+      },
+      "page": 6
+    },
+    "markdown": "<a id='0ec82617-ff03-4c0b-8a72-e776ef730dce'></a>\n\nAI-Driven Efficiency at Scale",
+    "type": "text"
+  },
+  {
+    "id": "42577eff-c08d-4788-8130-a430643e6b75",
+    "grounding": {
+      "box": {
+        "bottom": 0.1827705204486847,
+        "left": 0.06991684436798096,
+        "right": 0.9317821264266968,
+        "top": 0.13208448886871338
+      },
+      "page": 6
+    },
+    "markdown": "<a id='42577eff-c08d-4788-8130-a430643e6b75'></a>\n\nFrom underwriting to support, proprietary Al is driving operating leverage while enhancing the consumer experience",
+    "type": "text"
+  },
+  {
+    "id": "eb9627d9-9c00-4bf8-9d22-5ecf23587f78",
+    "grounding": {
+      "box": {
+        "bottom": 0.9416759014129639,
+        "left": 0.03970631957054138,
+        "right": 0.4404560625553131,
+        "top": 0.20270851254463196
+      },
+      "page": 6
+    },
+    "markdown": "<a id='eb9627d9-9c00-4bf8-9d22-5ecf23587f78'></a>\n\nConsumer-Facing AI Features\n\n<::Two smartphone screens are displayed side-by-side, showcasing consumer-facing AI features.\n\nThe left screen, labeled \"AI Support Chatbot\", shows a dark-themed app interface.\nAt the top left, the time \"12:00\" is visible.\nThe main content reads \"Meet our Chatbot\" with a stylized logo featuring a speech bubble and sparkles.\nBelow this, the text \"An easy and effective way to inquiry about your orders, claims or report fraud and problems with the app.\" is displayed.\nAt the bottom, there is a button labeled \"Create your request\".\n\nThe right screen, labeled \"AI Shopping Assistant (beta)\", shows a light-themed app interface.\nAt the top, \"Discover\" is displayed.\nThe main content features a purple sparkling star icon.\nBelow the icon, the text \"I'm here to help you make the most of your shopping experience!\" is shown.\nFurther down, there is an input field prompting \"What are you shopping for?\".\nThe bottom navigation bar includes icons for \"Shop\", \"Discover\", \"Orders\", \"Virtual Card\", and \"Earn\".\n: two smartphone screens::>\n\nAI Support Chatbot\nResolving 60–70% of\nchats without escalation\n\nAI Shopping Assistant\n(beta)\nDriving stronger\nclick-to-order conversion",
+    "type": "figure"
+  },
+  {
+    "id": "d73bf37b-45a1-4f4a-aca9-a13487d21ccf",
+    "grounding": {
+      "box": {
+        "bottom": 0.9397851824760437,
+        "left": 0.4581751227378845,
+        "right": 0.9843828082084656,
+        "top": 0.2025650143623352
+      },
+      "page": 6
+    },
+    "markdown": "<a id='d73bf37b-45a1-4f4a-aca9-a13487d21ccf'></a>\n\nInternal AI Initiatives\n\nAI Chargeback Agent\nFaster review time, higher throughput\n\nLeveraging AI Coding Assistants Across Engineering\nFaster builds, shorter development cycles, rapid prototyping\n\nSezzle Codebox\nProprietary platform democratizing development across the organization\n\nSezzle Intelligence Assistant (SIA)\nIn-house BI & data intelligence platform for faster insights, deeper visibility\n\nSupport AutoQA Tool\nAutomated ticket scoring for compliance and retention insights\n\nSezzle Forge\nCentralized company knowledge hub powering faster decision-making",
+    "type": "figure"
+  },
+  {
+    "id": "19612b88-82b5-4cd7-bcd1-0c234dfd1c40",
+    "grounding": {
+      "box": {
+        "bottom": 0.9880435466766357,
+        "left": 0.005718223750591278,
+        "right": 0.15665188431739807,
+        "top": 0.9495292901992798
+      },
+      "page": 6
+    },
+    "markdown": "<a id='19612b88-82b5-4cd7-bcd1-0c234dfd1c40'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nA colorful, stylized 'S' symbol in orange, green, and blue, precedes the company name.::>",
+    "type": "logo"
+  },
+  {
+    "id": "46983c07-219d-4faf-8cff-db0294e58704",
+    "grounding": {
+      "box": {
+        "bottom": 0.9835431575775146,
+        "left": 0.9715403914451599,
+        "right": 0.9864078164100647,
+        "top": 0.9533181190490723
+      },
+      "page": 6
+    },
+    "markdown": "<a id='46983c07-219d-4faf-8cff-db0294e58704'></a>\n\n7",
+    "type": "marginalia"
+  },
+  {
+    "id": "61f8d034-ce4f-428e-b0a7-abf5b9f54207",
+    "grounding": {
+      "box": {
+        "bottom": 0.920874834060669,
+        "left": 0.031024307012557983,
+        "right": 0.44527703523635864,
+        "top": 0.059543609619140625
+      },
+      "page": 7
+    },
+    "markdown": "<a id='61f8d034-ce4f-428e-b0a7-abf5b9f54207'></a>\n\nWe're Building an\nAll-in-One\nServices Platform\n\nFinancial Tools\nShopping & Engagement Features\n\nProduct Roadmap\n* Post-Purchase Split Program\n* Deposit Accounts\n* Debit & Secured Credit Cards\n* Enhanced Long-Term Lending Limited launch in May 2026\n* Sezzle Mobile Launched in Apr 2026\n* Agentic Commerce (beta)\n* Receipt Scanning & Rewards (beta)",
+    "type": "text"
+  },
+  {
+    "id": "a4e20cb9-79fe-49cf-8627-c5db8377ab42",
+    "grounding": {
+      "box": {
+        "bottom": 0.9398434162139893,
+        "left": 0.46217262744903564,
+        "right": 0.987607479095459,
+        "top": 0.009986430406570435
+      },
+      "page": 7
+    },
+    "markdown": "<a id='a4e20cb9-79fe-49cf-8627-c5db8377ab42'></a>\n\n<::Diagram: A circular diagram illustrating \"Financial Tools\" at the center, surrounded by various features. The central \"Financial Tools\" is connected to a set of inner purple-colored circular nodes: Anywhere, Premium, Sezzle Balance, Sezzle Up, Pay-in-Full, Pay-in-5, Pay-in-4, Pay-in-2, Long Term¹, and On-Demand. An outer orange circle encompasses these, labeled \"Shopping & Engagement\" at the top. This outer circle is connected to several orange-colored circular nodes around its perimeter: Earn Tab, Price Comparison, Product Marketplace, Care Benefits & Insurance, Browser Extension, Sezzle Mobile, and Product Insurance.::>",
+    "type": "figure"
+  },
+  {
+    "id": "3663ebd3-c3a5-4c6d-a3ac-7e759f15966e",
+    "grounding": {
+      "box": {
+        "bottom": 0.9863765835762024,
+        "left": 0.005986057221889496,
+        "right": 0.1555737853050232,
+        "top": 0.948474109172821
+      },
+      "page": 7
+    },
+    "markdown": "<a id='3663ebd3-c3a5-4c6d-a3ac-7e759f15966e'></a>\n\n<::logo: Sezzle\nSezzle | 1Q26 Presentation\nThe logo features the word \"Sezzle\" in a sans-serif font, accompanied by a colorful, abstract icon to its left, and the text \"1Q26 Presentation\" separated by a vertical bar to its right.::>",
+    "type": "logo"
+  },
+  {
+    "id": "a22487d2-ec88-4e51-9dd2-00cb0eb59730",
+    "grounding": {
+      "box": {
+        "bottom": 0.9748919010162354,
+        "left": 0.16459757089614868,
+        "right": 0.8367770314216614,
+        "top": 0.9459635019302368
+      },
+      "page": 7
+    },
+    "markdown": "<a id='a22487d2-ec88-4e51-9dd2-00cb0eb59730'></a>\n\nLength of loan and APR vary by user and merchant offering and are determined by Sezzle's long-term lending partner. Loan origination is subject to applicable licensing requirements.",
+    "type": "marginalia"
+  },
+  {
+    "id": "9d3ab457-3271-41ab-b89d-15d515400078",
+    "grounding": {
+      "box": {
+        "bottom": 0.9819937944412231,
+        "left": 0.9711917638778687,
+        "right": 0.9863520860671997,
+        "top": 0.955346941947937
+      },
+      "page": 7
+    },
+    "markdown": "<a id='9d3ab457-3271-41ab-b89d-15d515400078'></a>\n\n8",
+    "type": "marginalia"
+  },
+  {
+    "id": "3ef2e25c-b8ba-421b-9a28-975012a416e9",
+    "grounding": {
+      "box": {
+        "bottom": 0.11578583717346191,
+        "left": 0.26157450675964355,
+        "right": 0.7371883392333984,
+        "top": 0.02283051237463951
+      },
+      "page": 8
+    },
+    "markdown": "<a id='3ef2e25c-b8ba-421b-9a28-975012a416e9'></a>\n\nYoY Engagement Metrics",
+    "type": "text"
+  },
+  {
+    "id": "17dcc356-c177-4cf1-84be-754ad9a48e5d",
+    "grounding": {
+      "box": {
+        "bottom": 0.36559396982192993,
+        "left": 0.020479440689086914,
+        "right": 0.49912869930267334,
+        "top": 0.12327078729867935
+      },
+      "page": 8
+    },
+    "markdown": "<a id='17dcc356-c177-4cf1-84be-754ad9a48e5d'></a>\n\n<::Monthly On-Demand & Subscribers (MODS)¹\n: bar chart::>\n<::The chart displays two horizontal bars representing subscribers for two quarters:\n- 1Q26: 887,000\n- 1Q25: 658,000\n: bar chart::>\n<::Alongside the bars, there is a section indicating a year-over-year (YoY) change:\n- +229k YoY\n: bar chart::>",
+    "type": "figure"
+  },
+  {
+    "id": "ff0ecf97-01b6-4233-8f00-e8267faea333",
+    "grounding": {
+      "box": {
+        "bottom": 0.36462002992630005,
+        "left": 0.5013659596443176,
+        "right": 0.9794016480445862,
+        "top": 0.12323342263698578
+      },
+      "page": 8
+    },
+    "markdown": "<a id='ff0ecf97-01b6-4233-8f00-e8267faea333'></a>\n\n<::Quarterly Purchase Frequency (Average)\nBar chart showing purchase frequency for two quarters:\n- 1Q26: 7.1x (green bar)\n- 1Q25: 6.1x (gray bar)\nTo the right, a callout indicates \"+1.0x YoY\" (Year-over-Year increase).\n: bar chart::>",
+    "type": "figure"
+  },
+  {
+    "id": "b226dcd8-0bfb-411f-893e-7b9033351b95",
+    "grounding": {
+      "box": {
+        "bottom": 0.6091153025627136,
+        "left": 0.020492583513259888,
+        "right": 0.49871519207954407,
+        "top": 0.3673258423805237
+      },
+      "page": 8
+    },
+    "markdown": "<a id='b226dcd8-0bfb-411f-893e-7b9033351b95'></a>\n\n<::\nchart: Bar chart showing Active Consumers.\n\nActive² Consumers\n\n1Q26: 3,105,000 (green bar)\n1Q25: 2,734,000 (grey bar)\n\nYear-over-Year change: +13.6% YoY\n::>",
+    "type": "figure"
+  },
+  {
+    "id": "1c06da51-73eb-453e-8979-8a7356fd8b95",
+    "grounding": {
+      "box": {
+        "bottom": 0.608147919178009,
+        "left": 0.5018574595451355,
+        "right": 0.9785547852516174,
+        "top": 0.36892014741897583
+      },
+      "page": 8
+    },
+    "markdown": "<a id='1c06da51-73eb-453e-8979-8a7356fd8b95'></a>\n\n<::\nRepeat Usage as a % of Total Orders (Cumulative)\n\nBar chart:\n- 1Q26: 97.0%\n- 1Q25: 96.2%\n\nCallout: +80 Bps YoY\n: bar chart::>",
+    "type": "figure"
+  },
+  {
+    "id": "64af2ca6-181a-4092-b448-1608cef9adf1",
+    "grounding": {
+      "box": {
+        "bottom": 0.8523601293563843,
+        "left": 0.020742014050483704,
+        "right": 0.49823153018951416,
+        "top": 0.6102032661437988
+      },
+      "page": 8
+    },
+    "markdown": "<a id='64af2ca6-181a-4092-b448-1608cef9adf1'></a>\n\n<::bar chart: Unique Merchants³ Shopped at by Consumers\n1Q26: 489,000\n1Q25: 346,000\n+143k YoY::>",
+    "type": "figure"
+  },
+  {
+    "id": "b9646334-fe2f-49d2-92c2-17206cfc1c84",
+    "grounding": {
+      "box": {
+        "bottom": 0.8515613079071045,
+        "left": 0.502006471157074,
+        "right": 0.9785934090614319,
+        "top": 0.6108341217041016
+      },
+      "page": 8
+    },
+    "markdown": "<a id='b9646334-fe2f-49d2-92c2-17206cfc1c84'></a>\n\n<::bar chart\nTitle: Number of Transactions³\n\n- 1Q26: 9,928,000\n- 1Q25: 7,312,000\n\nOverall Change: +35.8% YoY\n: bar chart::>",
+    "type": "figure"
+  },
+  {
+    "id": "73651c2d-326d-4670-a2ac-ef206fdd94c2",
+    "grounding": {
+      "box": {
+        "bottom": 0.954291045665741,
+        "left": 0.0937190055847168,
+        "right": 0.9077416658401489,
+        "top": 0.8886719346046448
+      },
+      "page": 8
+    },
+    "markdown": "<a id='73651c2d-326d-4670-a2ac-ef206fdd94c2'></a>\n\n¹ Monthly On-Demand & Subscribers (MODS) defined as the combined total of Active Subscribers and Monthly On-Demand users. Monthly On-Demand users are unique users that have made at least one purchase through On-Demand during the month. MODS rounded to the nearest thousand. ² Active is defined as having had at least one transaction through the Sezzle platform in the last twelve months, not subject to a minimum required number of transactions criteria (Consumers rounded to nearest thousand). ³ Unique Merchants and Number of Transactions are rounded to the nearest thousand.",
+    "type": "text"
+  },
+  {
+    "id": "af2ee836-577d-41af-8521-d2eaa6eac30f",
+    "grounding": {
+      "box": {
+        "bottom": 0.9865421056747437,
+        "left": 0.005959130823612213,
+        "right": 0.15679919719696045,
+        "top": 0.9511103630065918
+      },
+      "page": 8
+    },
+    "markdown": "<a id='af2ee836-577d-41af-8521-d2eaa6eac30f'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nThe logo features a colorful, abstract symbol resembling a stylized 'S' or a folded ribbon, followed by the company name in lowercase sans-serif font.::>",
+    "type": "logo"
+  },
+  {
+    "id": "9e5f23ba-010f-4734-9776-76a64a9b453a",
+    "grounding": {
+      "box": {
+        "bottom": 0.9822842478752136,
+        "left": 0.9713345170021057,
+        "right": 0.9859780669212341,
+        "top": 0.955279529094696
+      },
+      "page": 8
+    },
+    "markdown": "<a id='9e5f23ba-010f-4734-9776-76a64a9b453a'></a>\n\n9",
+    "type": "marginalia"
+  },
+  {
+    "id": "1e6ea0df-cbd0-4c6d-8545-4688b0184133",
+    "grounding": {
+      "box": {
+        "bottom": 0.20706985890865326,
+        "left": 0.256655216217041,
+        "right": 0.7460427284240723,
+        "top": 0.019297078251838684
+      },
+      "page": 9
+    },
+    "markdown": "<a id='1e6ea0df-cbd0-4c6d-8545-4688b0184133'></a>\n\nLast Twelve Months (LTM)\nQoQ Engagement Metrics",
+    "type": "text"
+  },
+  {
+    "id": "8dfc375e-232a-453a-b926-efc18dd1c83d",
+    "grounding": {
+      "box": {
+        "bottom": 0.7544558048248291,
+        "left": 0.03472068905830383,
+        "right": 0.3343484401702881,
+        "top": 0.2498326301574707
+      },
+      "page": 9
+    },
+    "markdown": "<a id='8dfc375e-232a-453a-b926-efc18dd1c83d'></a>\n\nQuarterly Purchase Frequency (Average)\n<::bar chart\n2Q25: 6.1x\n3Q25: 6.5x\n4Q25: 6.6x\n1Q26: 7.1x\n+0.5x QoQ\n: chart::>",
+    "type": "figure"
+  },
+  {
+    "id": "2b8b5113-30fb-4146-801e-d9d0453a33f3",
+    "grounding": {
+      "box": {
+        "bottom": 0.7547235488891602,
+        "left": 0.35073548555374146,
+        "right": 0.6497642397880554,
+        "top": 0.24923375248908997
+      },
+      "page": 9
+    },
+    "markdown": "<a id='2b8b5113-30fb-4146-801e-d9d0453a33f3'></a>\n\n<::bar chart showing Active\u0019 Consumers\n\nData:\n- 2Q25: 2,860,000\n- 3Q25: 2,971,000\n- 4Q25: 3,049,000\n- 1Q26: 3,105,000\n\nBelow the chart: +1.8% QoQ\n: bar chart::>",
+    "type": "figure"
+  },
+  {
+    "id": "abbf5124-e48e-483f-941e-10391078618b",
+    "grounding": {
+      "box": {
+        "bottom": 0.75249183177948,
+        "left": 0.6666186451911926,
+        "right": 0.9650412201881409,
+        "top": 0.2509024441242218
+      },
+      "page": 9
+    },
+    "markdown": "<a id='abbf5124-e48e-483f-941e-10391078618b'></a>\n\n<::\nUnique Merchants² Shopped at\nby Consumers\nBar chart showing the number of unique merchants shopped at by consumers for different quarters:\n- 2Q25: 412,000\n- 3Q25: 474,000\n- 4Q25: 463,000\n- 1Q26: 489,000\n+26k QoQ\n: chart::>",
+    "type": "figure"
+  },
+  {
+    "id": "d7382e5e-6de7-4405-8052-66df6dc29583",
+    "grounding": {
+      "box": {
+        "bottom": 0.9554811716079712,
+        "left": 0.097283273935318,
+        "right": 0.903576135635376,
+        "top": 0.9105902910232544
+      },
+      "page": 9
+    },
+    "markdown": "<a id='d7382e5e-6de7-4405-8052-66df6dc29583'></a>\n\n1 Active is defined as having had at least one transaction through the Sezzle platform in the last twelve months, not subject to a minimum required number of transactions criteria (Consumers rounded to nearest thousand).\n2 Unique Merchants are rounded to the nearest thousand.",
+    "type": "marginalia"
+  },
+  {
+    "id": "84ca3525-37e0-43d7-b511-364960d46f67",
+    "grounding": {
+      "box": {
+        "bottom": 0.9861748218536377,
+        "left": 0.00626402348279953,
+        "right": 0.15644565224647522,
+        "top": 0.9508055448532104
+      },
+      "page": 9
+    },
+    "markdown": "<a id='84ca3525-37e0-43d7-b511-364960d46f67'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nA colorful, abstract flame-like symbol is positioned to the left of the company name.::>",
+    "type": "logo"
+  },
+  {
+    "id": "5aff72b1-e06c-4b0f-80ec-1619bcd62699",
+    "grounding": {
+      "box": {
+        "bottom": 0.9825714230537415,
+        "left": 0.9696981906890869,
+        "right": 0.9876257181167603,
+        "top": 0.9551886916160583
+      },
+      "page": 9
+    },
+    "markdown": "<a id='5aff72b1-e06c-4b0f-80ec-1619bcd62699'></a>\n\n10",
+    "type": "marginalia"
+  },
+  {
+    "id": "44ae1387-ba39-4a2e-821a-81c146960f6b",
+    "grounding": {
+      "box": {
+        "bottom": 0.12958553433418274,
+        "left": 0.2481510043144226,
+        "right": 0.7515871524810791,
+        "top": 0.03002263605594635
+      },
+      "page": 10
+    },
+    "markdown": "<a id='44ae1387-ba39-4a2e-821a-81c146960f6b'></a>\n\nYoY Progression Overview",
+    "type": "text"
+  },
+  {
+    "id": "f5d1efa0-1962-4ffc-80eb-ca11fc8aa966",
+    "grounding": {
+      "box": {
+        "bottom": 0.844016432762146,
+        "left": 0.14187905192375183,
+        "right": 0.8611176013946533,
+        "top": 0.17234280705451965
+      },
+      "page": 10
+    },
+    "markdown": "<a id='f5d1efa0-1962-4ffc-80eb-ca11fc8aa966'></a>\n\n<table id=\"10-1\">\n<tr><td id=\"10-2\"></td><td id=\"10-3\">1Q25</td><td id=\"10-4\">1Q26</td><td id=\"10-5\">YoY Change</td></tr>\n<tr><td id=\"10-6\">Total Revenue</td><td id=\"10-7\">$104.9M</td><td id=\"10-8\">$135.5M</td><td id=\"10-9\">29.2% ⬆</td></tr>\n<tr><td id=\"10-a\">Net Income</td><td id=\"10-b\">$36.2M</td><td id=\"10-c\">$51.3M</td><td id=\"10-d\">41.9% ⬆</td></tr>\n<tr><td id=\"10-e\">Adjusted Net Income¹</td><td id=\"10-f\">$35.3M</td><td id=\"10-g\">$50.0M</td><td id=\"10-h\">41.5% ⬆</td></tr>\n<tr><td id=\"10-i\">Adjusted EBITDA Margin²</td><td id=\"10-j\">49.0%</td><td id=\"10-k\">52.5%</td><td id=\"10-l\">3.5 Pts ⬆</td></tr>\n<tr><td id=\"10-m\">Total Revenue Less Transaction Related Costs³ as a % of Total Revenue</td><td id=\"10-n\">70.4%</td><td id=\"10-o\">74.0%</td><td id=\"10-p\">+3.6 Pts ▲</td></tr>\n<tr><td id=\"10-q\">Non-Transaction Related Operating Expenses⁴ as a % of Total Revenue</td><td id=\"10-r\">25.6%</td><td id=\"10-s\">25.3%</td><td id=\"10-t\">-0.3 Pts ▼</td></tr>\n</table>",
+    "type": "table"
+  },
+  {
+    "id": "5cdfe155-865c-44e1-aa11-c53a23a6edb8",
+    "grounding": {
+      "box": {
+        "bottom": 0.9574404954910278,
+        "left": 0.07842692732810974,
+        "right": 0.9237345457077026,
+        "top": 0.8574270009994507
+      },
+      "page": 10
+    },
+    "markdown": "<a id='5cdfe155-865c-44e1-aa11-c53a23a6edb8'></a>\n\n1 Adjusted Net Income is a non-GAAP financial measure. For a reconciliation of Net Income and Adjusted Net Income, see Appendix III. Adjusted prior periods to include the windfall/shortfall to income tax expense for equity-based compensation and corporate strategic project costs. 2 Adjusted EBITDA Margin is a non-GAAP financial measure equal to non-GAAP Adjusted EBITDA divided by Total Revenue. For a reconciliation of Net Income to non-GAAP Adjusted EBITDA, see Appendix II. Adjusted prior periods to include corporate strategic project costs. 3 Total Revenue Less Transaction Related Costs is a non-GAAP financial measure. For a reconciliation of Operating Income and Total Revenue Less Transaction Related Costs, see Appendix I. 4 Non-Transaction Related Operating Expenses is a non-GAAP financial measure and is equal to Personnel, Third-Party Technology and Data, Marketing, Advertising, and Tradeshows, and General and Administrative Operating Expenses. See Appendix I for reconciliation of Non-Transaction Related Operating Expenses and respective definitions.",
+    "type": "text"
+  },
+  {
+    "id": "8d2173ab-0473-4cf3-bfad-35e0e565e77b",
+    "grounding": {
+      "box": {
+        "bottom": 0.98516845703125,
+        "left": 0.006007827818393707,
+        "right": 0.1562364101409912,
+        "top": 0.9528734683990479
+      },
+      "page": 10
+    },
+    "markdown": "<a id='8d2173ab-0473-4cf3-bfad-35e0e565e77b'></a>\n\n<::logo: Sezzle\nSezzle | 1Q26 Presentation\nThe logo features the word \"Sezzle\" in a dark grey sans-serif font, accompanied by a colorful, abstract icon to its left, followed by a vertical line and \"1Q26 Presentation\".::>",
+    "type": "logo"
+  },
+  {
+    "id": "a64e90f1-e0e2-41b8-8cb2-d249ede98e21",
+    "grounding": {
+      "box": {
+        "bottom": 0.9834528565406799,
+        "left": 0.9703412652015686,
+        "right": 0.9864274859428406,
+        "top": 0.9537129998207092
+      },
+      "page": 10
+    },
+    "markdown": "<a id='a64e90f1-e0e2-41b8-8cb2-d249ede98e21'></a>\n\n11",
+    "type": "marginalia"
+  },
+  {
+    "id": "f5ae6035-343d-42f1-a0ed-3aecfdca58c4",
+    "grounding": {
+      "box": {
+        "bottom": 0.644815981388092,
+        "left": 0.05596742033958435,
+        "right": 0.42686372995376587,
+        "top": 0.35300010442733765
+      },
+      "page": 11
+    },
+    "markdown": "<a id='f5ae6035-343d-42f1-a0ed-3aecfdca58c4'></a>\n\nGross Merchandise\nVolume (GMV)\n& Total Revenue",
+    "type": "text"
+  },
+  {
+    "id": "0e644c4c-ede7-42c4-99b0-a779c8952593",
+    "grounding": {
+      "box": {
+        "bottom": 0.8624628186225891,
+        "left": 0.4891078472137451,
+        "right": 0.9250409603118896,
+        "top": 0.1162230372428894
+      },
+      "page": 11
+    },
+    "markdown": "<a id='0e644c4c-ede7-42c4-99b0-a779c8952593'></a>\n\n<::bar and line chart::>\nGross Merchandise Volume (GMV)\n\n+37.3% YoY\n\n1Q25: $808.7\n2Q25: $927.0\n3Q25: $1,047.3\n4Q25: $1,157.5\n1Q26: $1,110.4\n\nLegend:\nGMV ($ in millions) (purple bar)\n\nTotal Revenue\n\n1Q25: $104.9 (13.0% of GMV)\n2Q25: $98.7 (10.6% of GMV)\n3Q25: $116.8 (11.2% of GMV)\n4Q25: $129.9 (11.2% of GMV)\n1Q26: $135.5 (12.2% of GMV)\n\nLegend:\nTotal Revenue ($ in millions) (teal bar)\n% of GMV (line)\n<::",
+    "type": "figure"
+  },
+  {
+    "id": "507b7bed-13d0-4fb7-aa7c-25d0030e3848",
+    "grounding": {
+      "box": {
+        "bottom": 0.9884772896766663,
+        "left": 0.005629554390907288,
+        "right": 0.15668454766273499,
+        "top": 0.9484519362449646
+      },
+      "page": 11
+    },
+    "markdown": "<a id='507b7bed-13d0-4fb7-aa7c-25d0030e3848'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nA colorful, stylized 'S' shape in shades of orange, blue, and green precedes the company name.::>",
+    "type": "logo"
+  },
+  {
+    "id": "77a77f3e-7dcf-4033-aaa1-70e629c5bcfa",
+    "grounding": {
+      "box": {
+        "bottom": 0.983361542224884,
+        "left": 0.9704629778862,
+        "right": 0.9877919554710388,
+        "top": 0.9538092017173767
+      },
+      "page": 11
+    },
+    "markdown": "<a id='77a77f3e-7dcf-4033-aaa1-70e629c5bcfa'></a>\n\n12",
+    "type": "marginalia"
+  },
+  {
+    "id": "437a8370-1eb8-4775-8a5a-381ed6db4607",
+    "grounding": {
+      "box": {
+        "bottom": 0.14954118430614471,
+        "left": 0.6425768136978149,
+        "right": 0.7734361886978149,
+        "top": 0.10330937802791595
+      },
+      "page": 12
+    },
+    "markdown": "<a id='437a8370-1eb8-4775-8a5a-381ed6db4607'></a>\n\nAs a % of GMV",
+    "type": "text"
+  },
+  {
+    "id": "a8e5159e-3fa8-4c7b-888b-f9c230d7cd61",
+    "grounding": {
+      "box": {
+        "bottom": 0.593018114566803,
+        "left": 0.10672803223133087,
+        "right": 0.3772374391555786,
+        "top": 0.4123789668083191
+      },
+      "page": 12
+    },
+    "markdown": "<a id='a8e5159e-3fa8-4c7b-888b-f9c230d7cd61'></a>\n\nTransaction\nRelated Costs¹",
+    "type": "text"
+  },
+  {
+    "id": "a17bcbef-81db-4fd2-a36e-9a3edb884e98",
+    "grounding": {
+      "box": {
+        "bottom": 0.8229972124099731,
+        "left": 0.5043565034866333,
+        "right": 0.9138402938842773,
+        "top": 0.18817201256752014
+      },
+      "page": 12
+    },
+    "markdown": "<a id='a17bcbef-81db-4fd2-a36e-9a3edb884e98'></a>\n\n<::chart\nTop Chart: Transaction Related Costs and % of GMV over time.\nX-axis: Quarters from 1Q25 to 1Q26.\nPurple bars represent Transaction Related Costs ($ in millions):\n- 1Q25: $31.0\n- 2Q25: $38.4\n- 3Q25: $53.5\n- 4Q25: $46.3\n- 1Q26: $35.2\nLine graph represents % of GMV:\n- 1Q25: 3.8%\n- 2Q25: 4.1%\n- 3Q25: 5.1%\n- 4Q25: 4.0%\n- 1Q26: 3.2%\n\nBottom Chart: As a % of Total Revenue.\nX-axis: Quarters from 1Q25 to 1Q26.\nGreen bars represent Transaction Related Costs ($ in millions):\n- 1Q25: $31.0\n- 2Q25: $38.4\n- 3Q25: $53.5\n- 4Q25: $46.3\n- 1Q26: $35.2\nLine graph represents As a % of Total Revenue:\n- 1Q25: 29.6%\n- 2Q25: 38.9%\n- 3Q25: 45.8%\n- 4Q25: 35.7%\n- 1Q26: 26.0%\n:chart::>",
+    "type": "figure"
+  },
+  {
+    "id": "615f203a-5aab-4ec6-9376-9fb53c8b9890",
+    "grounding": {
+      "box": {
+        "bottom": 0.9559996724128723,
+        "left": 0.18044006824493408,
+        "right": 0.8195736408233643,
+        "top": 0.9091388583183289
+      },
+      "page": 12
+    },
+    "markdown": "<a id='615f203a-5aab-4ec6-9376-9fb53c8b9890'></a>\n\n1 Transaction Related Costs is a non-GAAP financial measure that represents the combined total of Transaction Expense, Provision for Credit Losses, and Net Interest Expense.\nFor a reconciliation of Operating Expenses to Transaction Related Costs, see Appendix II.",
+    "type": "text"
+  },
+  {
+    "id": "9325b873-573e-403a-89b6-e50e2c1a91e8",
+    "grounding": {
+      "box": {
+        "bottom": 0.9861047863960266,
+        "left": 0.006208114326000214,
+        "right": 0.15640228986740112,
+        "top": 0.9497166275978088
+      },
+      "page": 12
+    },
+    "markdown": "<a id='9325b873-573e-403a-89b6-e50e2c1a91e8'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nThe logo features a colorful, abstract icon resembling a stylized 'S' or a dynamic swirl, followed by the company name in lowercase sans-serif font.::>",
+    "type": "logo"
+  },
+  {
+    "id": "dd3f20e2-2088-44d8-b35e-35de8dc56a53",
+    "grounding": {
+      "box": {
+        "bottom": 0.9815654754638672,
+        "left": 0.9716298580169678,
+        "right": 0.9864964485168457,
+        "top": 0.9556698799133301
+      },
+      "page": 12
+    },
+    "markdown": "<a id='dd3f20e2-2088-44d8-b35e-35de8dc56a53'></a>\n\n13",
+    "type": "marginalia"
+  },
+  {
+    "id": "ae683165-5c92-4477-a3f2-8351f2376b79",
+    "grounding": {
+      "box": {
+        "bottom": 0.8524137139320374,
+        "left": 0.5464528799057007,
+        "right": 0.9048737287521362,
+        "top": 0.8227614760398865
+      },
+      "page": 12
+    },
+    "markdown": "<a id='ae683165-5c92-4477-a3f2-8351f2376b79'></a>\n\nTransaction Related Costs ($ in millions) — % of Total Revenue",
+    "type": "text"
+  },
+  {
+    "id": "91d40282-1b08-4fbb-ae39-45cc54b2b057",
+    "grounding": {
+      "box": {
+        "bottom": 0.10910650342702866,
+        "left": 0.2522953450679779,
+        "right": 0.7471234798431396,
+        "top": 0.021301262080669403
+      },
+      "page": 13
+    },
+    "markdown": "<a id='91d40282-1b08-4fbb-ae39-45cc54b2b057'></a>\n\nTransaction Related Costs¹",
+    "type": "text"
+  },
+  {
+    "id": "a2a71296-bb69-46ee-8727-6c1996404214",
+    "grounding": {
+      "box": {
+        "bottom": 0.793016254901886,
+        "left": 0.021282166242599487,
+        "right": 0.9840705394744873,
+        "top": 0.14037632942199707
+      },
+      "page": 13
+    },
+    "markdown": "<a id='a2a71296-bb69-46ee-8727-6c1996404214'></a>\n\n<::Bar chart showing financial data across three categories: Transaction Expense, Provision for Credit Losses, and Net Interest Expense, for quarters 1Q25 to 1Q26.\n\n### Transaction Expense\n- 1Q25: $15.3 (1.9% of GMV)\n- 2Q25: $14.2 (1.5% of GMV)\n- 3Q25: $17.4 (1.7% of GMV)\n- 4Q25: $19.0 (1.6% of GMV)\n- 1Q26: $18.5 (1.7% of GMV)\nLegend: Transaction Expense ($ in millions) — % of GMV\n\n### Provision for Credit Losses\n- 1Q25: $12.8 (1.6% of GMV)\n- 2Q25: $20.6 (2.2% of GMV)\n- 3Q25: $32.2 (3.1% of GMV)\n- 4Q25: $23.7 (2.0% of GMV)\n- 1Q26: $13.7 (1.2% of GMV)\nLegend: Provision for Credit Losses ($ in millions) — % of GMV\n\n### Net Interest Expense\n- 1Q25: $2.9 (0.4% of GMV)\n- 2Q25: $3.5 (0.4% of GMV)\n- 3Q25: $3.9 (0.4% of GMV)\n- 4Q25: $3.7 (0.3% of GMV)\n- 1Q26: $3.0 (0.3% of GMV)\nLegend: Net Interest Expense ($ in millions) — % of GMV\n\nAdvancing our credit decisioning and collections toolkit\n: bar chart::>",
+    "type": "figure"
+  },
+  {
+    "id": "433c1e9d-36ca-4164-9b10-e649d34c21ac",
+    "grounding": {
+      "box": {
+        "bottom": 0.8965933322906494,
+        "left": 0.09389273077249527,
+        "right": 0.24207717180252075,
+        "top": 0.810458779335022
+      },
+      "page": 13
+    },
+    "markdown": "<a id='433c1e9d-36ca-4164-9b10-e649d34c21ac'></a>\n\n<::logo: Expanding Data Sources\nExpanding Data Sources\nThe logo features a magnifying glass icon with a line graph inside, next to the text \"Expanding Data Sources\" in a green font.::>",
+    "type": "logo"
+  },
+  {
+    "id": "7cd40ed1-877d-44e2-9b48-f985ddc6e522",
+    "grounding": {
+      "box": {
+        "bottom": 0.8973973989486694,
+        "left": 0.3979780673980713,
+        "right": 0.5816012620925903,
+        "top": 0.8106379508972168
+      },
+      "page": 13
+    },
+    "markdown": "<a id='7cd40ed1-877d-44e2-9b48-f985ddc6e522'></a>\n\n<::Two teal interlocking gears with the text \"Accelerating Model Iteration Velocity\" next to them.\n: figure::>",
+    "type": "figure"
+  },
+  {
+    "id": "902cbc28-d93c-4dfc-b040-8d84ea0eccfa",
+    "grounding": {
+      "box": {
+        "bottom": 0.8987752199172974,
+        "left": 0.7073124051094055,
+        "right": 0.9374296069145203,
+        "top": 0.8127378225326538
+      },
+      "page": 13
+    },
+    "markdown": "<a id='902cbc28-d93c-4dfc-b040-8d84ea0eccfa'></a>\n\n<::A green shield icon with a white checkmark inside. To its right, the text \"Enhancing Repayments through Machine Learning\" is displayed in green, italicized font.\n: logo::>",
+    "type": "figure"
+  },
+  {
+    "id": "685268e2-717c-4065-9c17-a82519fb919f",
+    "grounding": {
+      "box": {
+        "bottom": 0.9540879726409912,
+        "left": 0.17777404189109802,
+        "right": 0.8208423852920532,
+        "top": 0.9096642732620239
+      },
+      "page": 13
+    },
+    "markdown": "<a id='685268e2-717c-4065-9c17-a82519fb919f'></a>\n\n¹Transaction Related Costs is a non-GAAP financial measure that represents the combined total of Transaction Expense, Provision for Credit Losses, and Net Interest Expense.\nFor a reconciliation of Transaction Related Costs, see Appendix II.",
+    "type": "text"
+  },
+  {
+    "id": "6ec035d4-aeec-4302-ad4d-97486080352b",
+    "grounding": {
+      "box": {
+        "bottom": 0.9869333505630493,
+        "left": 0.00572706013917923,
+        "right": 0.15707477927207947,
+        "top": 0.9497483968734741
+      },
+      "page": 13
+    },
+    "markdown": "<a id='6ec035d4-aeec-4302-ad4d-97486080352b'></a>\n\n<::logo: Sezzle\nSezzle | 1Q26 Presentation\nThe logo features the word \"sezzle\" in lowercase, with a colorful, abstract icon to its left, followed by a vertical line and the text \"1Q26 Presentation.\"::>",
+    "type": "logo"
+  },
+  {
+    "id": "df4f3630-954e-4358-882c-1fa0abafa8ee",
+    "grounding": {
+      "box": {
+        "bottom": 0.9832770228385925,
+        "left": 0.9697902798652649,
+        "right": 0.9877296090126038,
+        "top": 0.953692615032196
+      },
+      "page": 13
+    },
+    "markdown": "<a id='df4f3630-954e-4358-882c-1fa0abafa8ee'></a>\n\n14",
+    "type": "marginalia"
+  },
+  {
+    "id": "a2764714-83dc-48c6-97f1-0508f43edca5",
+    "grounding": {
+      "box": {
+        "bottom": 0.6445292234420776,
+        "left": 0.08334344625473022,
+        "right": 0.4014243483543396,
+        "top": 0.36160051822662354
+      },
+      "page": 14
+    },
+    "markdown": "<a id='a2764714-83dc-48c6-97f1-0508f43edca5'></a>\n\nTotal Revenue\nLess Transaction\nRelated Costs¹",
+    "type": "text"
+  },
+  {
+    "id": "487c0753-37e6-4434-9f26-23273c4cf194",
+    "grounding": {
+      "box": {
+        "bottom": 0.4689062237739563,
+        "left": 0.4822186231613159,
+        "right": 0.9217516183853149,
+        "top": 0.09987224638462067
+      },
+      "page": 14
+    },
+    "markdown": "<a id='487c0753-37e6-4434-9f26-23273c4cf194'></a>\n\n<::bar chart and line chart::>\nAs a % of GMV\n\nBar chart data (Total Revenue Less Transaction Related Costs ($ in millions)):\n- 1Q25: $73.9\n- 2Q25: $60.3\n- 3Q25: $63.3\n- 4Q25: $83.5\n- 1Q26: $100.3\n\nLine chart data (% of GMV):\n- 1Q25: 9.1%\n- 2Q25: 6.5%\n- 3Q25: 6.0%\n- 4Q25: 7.2%\n- 1Q26: 9.0%\n\nLegend:\n- Purple bar: Total Revenue Less Transaction Related Costs ($ in millions)\n- Black line: % of GMV\n<::",
+    "type": "figure"
+  },
+  {
+    "id": "8aba3e3f-b36b-49ac-bdc4-a727b227d89a",
+    "grounding": {
+      "box": {
+        "bottom": 0.8873365521430969,
+        "left": 0.4689379930496216,
+        "right": 0.934471607208252,
+        "top": 0.5213631987571716
+      },
+      "page": 14
+    },
+    "markdown": "<a id='8aba3e3f-b36b-49ac-bdc4-a727b227d89a'></a>\n\n<::\nchart title: As a % of Total Revenue\nchart type: bar and line chart\n\ndata:\n- Quarter: 1Q25\n  - Total Revenue Less Transaction Related Costs ($ in millions): 73.9\n  - % of Total Revenue: 70.4%\n- Quarter: 2Q25\n  - Total Revenue Less Transaction Related Costs ($ in millions): 60.3\n  - % of Total Revenue: 61.1%\n- Quarter: 3Q25\n  - Total Revenue Less Transaction Related Costs ($ in millions): 63.3\n  - % of Total Revenue: 54.2%\n- Quarter: 4Q25\n  - Total Revenue Less Transaction Related Costs ($ in millions): 83.5\n  - % of Total Revenue: 64.3%\n- Quarter: 1Q26\n  - Total Revenue Less Transaction Related Costs ($ in millions): 100.3\n  - % of Total Revenue: 74.0%\n\nlegend:\n- orange bar: Total Revenue Less Transaction Related Costs ($ in millions)\n- black line: % of Total Revenue\n: chart::>",
+    "type": "figure"
+  },
+  {
+    "id": "c23c2f0b-1209-4f72-a2d7-c9ee3701777b",
+    "grounding": {
+      "box": {
+        "bottom": 0.9564639925956726,
+        "left": 0.15958896279335022,
+        "right": 0.8499186038970947,
+        "top": 0.9279860854148865
+      },
+      "page": 14
+    },
+    "markdown": "<a id='c23c2f0b-1209-4f72-a2d7-c9ee3701777b'></a>\n\n¹Total Revenue Less Transaction Related Costs is a non-GAAP financial measure. For a reconciliation of Operating Income to Total Revenue Less Transaction Related Costs see Appendix I.",
+    "type": "text"
+  },
+  {
+    "id": "5012dee5-c51a-4e14-ab2f-e8a32224967e",
+    "grounding": {
+      "box": {
+        "bottom": 0.9865944385528564,
+        "left": 0.006215311586856842,
+        "right": 0.15608945488929749,
+        "top": 0.9492408037185669
+      },
+      "page": 14
+    },
+    "markdown": "<a id='5012dee5-c51a-4e14-ab2f-e8a32224967e'></a>\n\n<::logo: Sezzle\nSezzle | 1Q26 Presentation\nThe logo features the word \"sezzle\" in a sans-serif font, accompanied by a colorful, abstract symbol resembling a folded ribbon or a stylized 'S' in shades of orange, blue, and green.::>",
+    "type": "logo"
+  },
+  {
+    "id": "489afd66-f8bc-40f6-acaf-6d6813e28a1d",
+    "grounding": {
+      "box": {
+        "bottom": 0.9822154641151428,
+        "left": 0.9711413383483887,
+        "right": 0.9875601530075073,
+        "top": 0.9551545977592468
+      },
+      "page": 14
+    },
+    "markdown": "<a id='489afd66-f8bc-40f6-acaf-6d6813e28a1d'></a>\n\n15",
+    "type": "marginalia"
+  },
+  {
+    "id": "d72282b2-02bc-44c5-8da6-a91e6449d0e1",
+    "grounding": {
+      "box": {
+        "bottom": 0.6368290185928345,
+        "left": 0.06768693029880524,
+        "right": 0.4180935025215149,
+        "top": 0.35345304012298584
+      },
+      "page": 15
+    },
+    "markdown": "<a id='d72282b2-02bc-44c5-8da6-a91e6449d0e1'></a>\n\nNon-Transaction\nRelated Operating\nExpenses¹",
+    "type": "text"
+  },
+  {
+    "id": "a7a4e025-eb80-43de-811d-47695ff02131",
+    "grounding": {
+      "box": {
+        "bottom": 0.5616104006767273,
+        "left": 0.4705585241317749,
+        "right": 0.9362120628356934,
+        "top": 0.08936630189418793
+      },
+      "page": 15
+    },
+    "markdown": "<a id='a7a4e025-eb80-43de-811d-47695ff02131'></a>\n\n<::chart: Bar chart showing \"Non-Transaction Related Operating Expenses ($ in millions)\" and a line chart showing \"% of Total Revenue\" over time, with a table below for \"Corporate Strategic Project Costs ($ in millions)\".\n\nTitle: % of Total Revenue\n\n**Chart Data:**\n\n| Quarter | Non-Transaction Related Operating Expenses ($ in millions) | % of Total Revenue |\n|:--------|:-----------------------------------------------------------|:-------------------| \n| 1Q25    | $26.9                                                      | 25.6%              |\n| 2Q25    | $27.7                                                      | 28.1%              |\n| 3Q25    | $31.6                                                      | 27.1%              |\n| 4Q25    | $32.0                                                      | 24.6%              |\n| 1Q26    | $34.3                                                      | 25.3%              |\n\n**Table: Corporate Strategic Project Costs ($ in millions)**\n\n| Quarter | Cost    |\n|:--------|:--------|\n| 1Q25    | $0.0M   |\n| 2Q25    | $0.4M   |\n| 3Q25    | $1.3M   |\n| 4Q25    | $1.3M   |\n| 1Q26    | $0.3M   |\n:chart::>",
+    "type": "figure"
+  },
+  {
+    "id": "e2245578-1d57-4119-9805-f6ab5ce8c0a6",
+    "grounding": {
+      "box": {
+        "bottom": 0.8368096947669983,
+        "left": 0.4018617272377014,
+        "right": 0.9726088643074036,
+        "top": 0.6443961262702942
+      },
+      "page": 15
+    },
+    "markdown": "<a id='e2245578-1d57-4119-9805-f6ab5ce8c0a6'></a>\n\n<:: Corporate Strategic Project Costs Included in Non-Transaction Related Operating Expenses:\nCapital Markets Exploration\n(Completed in 4Q25)\nAntitrust\nLitigation\nBanking Charter\nApplication\n: figure::>",
+    "type": "figure"
+  },
+  {
+    "id": "33673a97-2563-4ea8-8ade-508cf6067743",
+    "grounding": {
+      "box": {
+        "bottom": 0.9567511081695557,
+        "left": 0.15684184432029724,
+        "right": 0.8458808660507202,
+        "top": 0.9091094732284546
+      },
+      "page": 15
+    },
+    "markdown": "<a id='33673a97-2563-4ea8-8ade-508cf6067743'></a>\n\n1 Non-Transaction Related Operating Expenses is a non-GAAP financial measure and is equal to Personnel, Third-Party Technology and Data, Marketing, Advertising, and Tradeshows, and General and Administrative Operating Expenses. See Appendix I for reconciliation of Operating Expenses to Non-Transaction Related Operating Expenses and respective definitions.",
+    "type": "text"
+  },
+  {
+    "id": "ad299d7d-90e7-46eb-9492-f72252255a94",
+    "grounding": {
+      "box": {
+        "bottom": 0.9864575862884521,
+        "left": 0.006072774529457092,
+        "right": 0.15614639222621918,
+        "top": 0.9507129192352295
+      },
+      "page": 15
+    },
+    "markdown": "<a id='ad299d7d-90e7-46eb-9492-f72252255a94'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nA colorful, stylized 'S' symbol in rainbow colors is positioned to the left of the text.::>",
+    "type": "logo"
+  },
+  {
+    "id": "712cea80-2ee5-432b-9017-1045e326fb62",
+    "grounding": {
+      "box": {
+        "bottom": 0.9824448227882385,
+        "left": 0.9699941277503967,
+        "right": 0.9869899153709412,
+        "top": 0.9550525546073914
+      },
+      "page": 15
+    },
+    "markdown": "<a id='712cea80-2ee5-432b-9017-1045e326fb62'></a>\n\n16",
+    "type": "marginalia"
+  },
+  {
+    "id": "ac221d7f-6e1b-42f7-948a-44fb73a17cce",
+    "grounding": {
+      "box": {
+        "bottom": 0.20465876162052155,
+        "left": 0.18153813481330872,
+        "right": 0.8209892511367798,
+        "top": 0.020055636763572693
+      },
+      "page": 16
+    },
+    "markdown": "<a id='ac221d7f-6e1b-42f7-948a-44fb73a17cce'></a>\n\nNet Income, Adjusted Net Income,\n& Adjusted EBITDA",
+    "type": "text"
+  },
+  {
+    "id": "95724786-c12a-448f-89cf-2ee4c8c8dffc",
+    "grounding": {
+      "box": {
+        "bottom": 0.809340238571167,
+        "left": 0.02731052041053772,
+        "right": 0.9623998403549194,
+        "top": 0.24323096871376038
+      },
+      "page": 16
+    },
+    "markdown": "<a id='95724786-c12a-448f-89cf-2ee4c8c8dffc'></a>\n\n<::bar chart: Net Income, Adjusted Net Income, and Non-GAAP Adjusted EBITDA by Quarter\n\n**Net Income**\n- 1Q25: $36.2, 34.5% of Total Revenue\n- 2Q25: $27.6, 28.0% of Total Revenue\n- 3Q25: $26.7, 22.8% of Total Revenue\n- 4Q25: $42.7, 32.9% of Total Revenue\n- 1Q26: $51.3, 37.9% of Total Revenue\nLegend: Net Income ($ in millions), % of Total Revenue\n\n**Adjusted Net Income¹**\n- 1Q25: $35.3, 33.7% of Total Revenue\n- 2Q25: $24.8, 25.1% of Total Revenue\n- 3Q25: $25.4, 21.8% of Total Revenue\n- 4Q25: $42.8, 33.0% of Total Revenue\n- 1Q26: $50.0, 36.9% of Total Revenue\nLegend: Adjusted Net Income ($ in millions), % of Total Revenue\n\n**Non-GAAP Adjusted EBITDA²**\n- 1Q25: $51.4, 49.0% of Total Revenue\n- 2Q25: $38.4, 38.9% of Total Revenue\n- 3Q25: $39.6, 33.9% of Total Revenue\n- 4Q25: $58.3, 44.9% of Total Revenue\n- 1Q26: $71.1, 52.5% of Total Revenue\nLegend: Adjusted EBITDA ($ in millions), % of Total Revenue::>",
+    "type": "figure"
+  },
+  {
+    "id": "e85ab269-93d1-44b5-b142-474dce73c563",
+    "grounding": {
+      "box": {
+        "bottom": 0.9559087157249451,
+        "left": 0.15600433945655823,
+        "right": 0.8463407754898071,
+        "top": 0.8924103379249573
+      },
+      "page": 16
+    },
+    "markdown": "<a id='e85ab269-93d1-44b5-b142-474dce73c563'></a>\n\n1 Adjusted Net Income is a non-GAAP financial measure. For a reconciliation of Net Income and Adjusted Net Income see Appendix III. Adjusted prior periods to include the windfall/shortfall to income tax expense for equity-based compensation and corporate strategic project costs.\n2 Adjusted EBITDA is a non-GAAP financial measure. For a reconciliation of Adjusted EBITDA, see Appendix II. Adjusted prior periods to include corporate strategic project costs.",
+    "type": "text"
+  },
+  {
+    "id": "39343b41-9f91-4b16-b6cb-c9219d4c0993",
+    "grounding": {
+      "box": {
+        "bottom": 0.9857246279716492,
+        "left": 0.006418541073799133,
+        "right": 0.15596911311149597,
+        "top": 0.950559675693512
+      },
+      "page": 16
+    },
+    "markdown": "<a id='39343b41-9f91-4b16-b6cb-c9219d4c0993'></a>\n\n<::logo: Sezzle\nSezzle | 1Q26 Presentation\nThe logo features the word \"Sezzle\" in a sans-serif font, accompanied by a colorful, abstract icon to its left that resembles a stylized leaf or a swirl of multiple colors.::>",
+    "type": "logo"
+  },
+  {
+    "id": "f3a254a9-ac2d-4da4-b8a2-3596026e4fba",
+    "grounding": {
+      "box": {
+        "bottom": 0.9818770289421082,
+        "left": 0.9714018106460571,
+        "right": 0.9864139556884766,
+        "top": 0.955167829990387
+      },
+      "page": 16
+    },
+    "markdown": "<a id='f3a254a9-ac2d-4da4-b8a2-3596026e4fba'></a>\n\n17",
+    "type": "marginalia"
+  },
+  {
+    "id": "16e416c0-afbd-4d75-99c7-19773f5d4b4d",
+    "grounding": {
+      "box": {
+        "bottom": 0.114469975233078,
+        "left": 0.10542750358581543,
+        "right": 0.8943005204200745,
+        "top": 0.02384999766945839
+      },
+      "page": 17
+    },
+    "markdown": "<a id='16e416c0-afbd-4d75-99c7-19773f5d4b4d'></a>\n\nSelect Balance Sheet & Cash Flow Metrics",
+    "type": "text"
+  },
+  {
+    "id": "9667b9ba-dfbf-44c5-b8cc-88958ed2215f",
+    "grounding": {
+      "box": {
+        "bottom": 0.5892625451087952,
+        "left": 0.12200435996055603,
+        "right": 0.881458044052124,
+        "top": 0.13346268236637115
+      },
+      "page": 17
+    },
+    "markdown": "<a id='9667b9ba-dfbf-44c5-b8cc-88958ed2215f'></a>\n\n<table id=\"17-1\">\n<tr><td id=\"17-2\">Balance Sheet ($ in Thousands)</td><td id=\"17-3\">Mar 31, 2025</td><td id=\"17-4\">Mar 31, 2026</td></tr>\n<tr><td id=\"17-5\">Key Assets</td><td id=\"17-6\"></td><td id=\"17-7\"></td></tr>\n<tr><td id=\"17-8\">Cash and cash equivalents¹</td><td id=\"17-9\">$88,893</td><td id=\"17-a\">$120,448</td></tr>\n<tr><td id=\"17-b\">Restricted cash</td><td id=\"17-c\">$31,976</td><td id=\"17-d\">$26,938</td></tr>\n<tr><td id=\"17-e\">Total cash</td><td id=\"17-f\">$120,869</td><td id=\"17-g\">$147,386</td></tr>\n<tr><td id=\"17-h\">Notes receivable, net</td><td id=\"17-i\">$146,628</td><td id=\"17-j\">$262,967</td></tr>\n<tr><td id=\"17-k\">Key Liabilities</td><td id=\"17-l\"></td><td id=\"17-m\"></td></tr>\n<tr><td id=\"17-n\">Merchant accounts payable</td><td id=\"17-o\">$65,380</td><td id=\"17-p\">$57,568</td></tr>\n<tr><td id=\"17-q\">Drawn on line of credit²</td><td id=\"17-r\">$70,800</td><td id=\"17-s\">$145,500</td></tr>\n<tr><td id=\"17-t\">Total Stockholders&#x27; Equity¹</td><td id=\"17-u\">$125,762</td><td id=\"17-v\">$196,722</td></tr>\n</table>",
+    "type": "table"
+  },
+  {
+    "id": "a9fff2b5-2649-461b-9f83-d3132f737ad2",
+    "grounding": {
+      "box": {
+        "bottom": 0.8512002825737,
+        "left": 0.12177896499633789,
+        "right": 0.8801048994064331,
+        "top": 0.6024619936943054
+      },
+      "page": 17
+    },
+    "markdown": "<a id='a9fff2b5-2649-461b-9f83-d3132f737ad2'></a>\n\nCash Flow ($ in Thousands)\n<table id=\"17-w\">\n<tr><td id=\"17-x\">Cash provided from operations3</td><td id=\"17-y\">$52,479</td><td id=\"17-z\">$88,978</td></tr>\n<tr><td id=\"17-A\">Cash (used for) provided from investing activities</td><td id=\"17-B\">$6,050</td><td id=\"17-C\">($22,493)</td></tr>\n<tr><td id=\"17-D\">Cash used for financing activities</td><td id=\"17-E\">($36,114)</td><td id=\"17-F\">($21,495)</td></tr>\n<tr><td id=\"17-G\">Net Increase in Cash, Cash Equivalents, and Restricted Cash4</td><td id=\"17-H\">$22,415</td><td id=\"17-I\">$44,990</td></tr>\n</table>",
+    "type": "table"
+  },
+  {
+    "id": "082c8232-a059-463e-b537-6f8d2290ee91",
+    "grounding": {
+      "box": {
+        "bottom": 0.9555597901344299,
+        "left": 0.07297927141189575,
+        "right": 0.9287857413291931,
+        "top": 0.8573800921440125
+      },
+      "page": 17
+    },
+    "markdown": "<a id='082c8232-a059-463e-b537-6f8d2290ee91'></a>\n\n1 On March 10, 2025, the Board approved a $50.0 million repurchase program, which was completed on December 4, 2025. On December 15, 2025, the Board authorized an additional $100.0 million repurchase program with no fixed expiration, subject to market conditions and other factors. 2 The availability on the line of credit for quarters ending March 31, 2025 and March 31, 2026 was $52.2M and $69.0M, respectively. 3 Effective December 31, 2025, the Company restated notes receivable-related cash flows from operating to investing activities in the consolidated statement of cash flows. March 31, 2025 amounts have been restated to conform to the current presentation, see Appendix IV. This change did not affect net change in cash for any period presented. 4 Excludes the effect of exchange rate changes on cash of $144 and ($205) thousand for the quarters ending March 31, 2025 and March 31, 2026, respectively.",
+    "type": "text"
+  },
+  {
+    "id": "f38a153d-82fa-40df-8ec7-816a1f7e2b10",
+    "grounding": {
+      "box": {
+        "bottom": 0.9862156510353088,
+        "left": 0.006141982972621918,
+        "right": 0.15629127621650696,
+        "top": 0.9509678483009338
+      },
+      "page": 17
+    },
+    "markdown": "<a id='f38a153d-82fa-40df-8ec7-816a1f7e2b10'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nThe logo features a colorful, abstract symbol resembling a stylized 'S' or a folded ribbon, followed by the company name in lowercase sans-serif font.::>",
+    "type": "logo"
+  },
+  {
+    "id": "064d326f-7e6b-46e0-a723-151f9bc45eec",
+    "grounding": {
+      "box": {
+        "bottom": 0.981709361076355,
+        "left": 0.9708572626113892,
+        "right": 0.9864907264709473,
+        "top": 0.9558122158050537
+      },
+      "page": 17
+    },
+    "markdown": "<a id='064d326f-7e6b-46e0-a723-151f9bc45eec'></a>\n\n18",
+    "type": "marginalia"
+  },
+  {
+    "id": "71165c64-4cfb-4f9a-8af5-5dc594baaa21",
+    "grounding": {
+      "box": {
+        "bottom": 0.11306105554103851,
+        "left": 0.34655770659446716,
+        "right": 0.6533923149108887,
+        "top": 0.02290954813361168
+      },
+      "page": 18
+    },
+    "markdown": "<a id='71165c64-4cfb-4f9a-8af5-5dc594baaa21'></a>\n\n2026 Guidance",
+    "type": "text"
+  },
+  {
+    "id": "610a0701-c376-41ef-8d20-1495788a2298",
+    "grounding": {
+      "box": {
+        "bottom": 0.757488489151001,
+        "left": 0.09703844785690308,
+        "right": 0.9035072922706604,
+        "top": 0.24242734909057617
+      },
+      "page": 18
+    },
+    "markdown": "<a id='610a0701-c376-41ef-8d20-1495788a2298'></a>\n\n<table id=\"18-1\">\n<tr><td id=\"18-2\"></td><td id=\"18-3\">2026 Guidance (November 2025)</td><td id=\"18-4\">2026 Guidance (February 2026)</td><td id=\"18-5\">2026 Updated Guidance (May 2026)</td></tr>\n<tr><td id=\"18-6\">Total Revenue Growth</td><td id=\"18-7\">Not Provided</td><td id=\"18-8\">25%—30%</td><td id=\"18-9\">30%—35%</td></tr>\n<tr><td id=\"18-a\">Adjusted Net Income¹</td><td id=\"18-b\">Not Provided</td><td id=\"18-c\">$170.0M</td><td id=\"18-d\">$180.0M</td></tr>\n<tr><td id=\"18-e\">Adjusted Net Income Per Diluted Share¹</td><td id=\"18-f\">$4.35</td><td id=\"18-g\">$4.70</td><td id=\"18-h\">$5.10</td></tr>\n</table>",
+    "type": "table"
+  },
+  {
+    "id": "66ebb593-0c4e-42ee-be87-cfedc50f6728",
+    "grounding": {
+      "box": {
+        "bottom": 0.9501211643218994,
+        "left": 0.1508224904537201,
+        "right": 0.851616382598877,
+        "top": 0.8981605768203735
+      },
+      "page": 18
+    },
+    "markdown": "<a id='66ebb593-0c4e-42ee-be87-cfedc50f6728'></a>\n\n1 Adjusted Net Income and Adjusted Net Income per Diluted Share are non-GAAP financial measures. For a reconciliation of Net Income to Adjusted Net Income and Adjusted Net Income per Diluted Share, see Appendix III. FY2026 Non-GAAP adjusted financial guidance reflects add-backs for estimated FY2026 expenses associated with Corporate Strategic Projects.",
+    "type": "text"
+  },
+  {
+    "id": "271bf621-5536-43c6-a292-e719072889f3",
+    "grounding": {
+      "box": {
+        "bottom": 0.9867824912071228,
+        "left": 0.0057334452867507935,
+        "right": 0.15657688677310944,
+        "top": 0.9498081803321838
+      },
+      "page": 18
+    },
+    "markdown": "<a id='271bf621-5536-43c6-a292-e719072889f3'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nThe logo features a colorful, abstract symbol resembling a folded paper airplane or a stylized 'S' in shades of pink, orange, and blue, followed by the company name in black lowercase letters.::>",
+    "type": "logo"
+  },
+  {
+    "id": "82cbedc5-04eb-4ae1-8615-b07b575e47b0",
+    "grounding": {
+      "box": {
+        "bottom": 0.9821861982345581,
+        "left": 0.9695926904678345,
+        "right": 0.9869711399078369,
+        "top": 0.9548367261886597
+      },
+      "page": 18
+    },
+    "markdown": "<a id='82cbedc5-04eb-4ae1-8615-b07b575e47b0'></a>\n\n19",
+    "type": "marginalia"
+  },
+  {
+    "id": "7269d6f0-2dbc-44e5-a142-18747486fb7f",
+    "grounding": {
+      "box": {
+        "bottom": 0.206406369805336,
+        "left": 0.1706024408340454,
+        "right": 0.8312059640884399,
+        "top": 0.020204290747642517
+      },
+      "page": 19
+    },
+    "markdown": "<a id='7269d6f0-2dbc-44e5-a142-18747486fb7f'></a>\n\nAppendix I: Reconciliation of GAAP to Non-GAAP Financial Measures",
+    "type": "text"
+  },
+  {
+    "id": "e5fcefad-fdc7-45eb-a510-f5b4a17d20fe",
+    "grounding": {
+      "box": {
+        "bottom": 0.5581772327423096,
+        "left": 0.01788640022277832,
+        "right": 0.9831861257553101,
+        "top": 0.24945050477981567
+      },
+      "page": 19
+    },
+    "markdown": "<a id='e5fcefad-fdc7-45eb-a510-f5b4a17d20fe'></a>\n\nReconciliation of Operating Income to Total Revenue Less Transaction Related Costs\n<table id=\"19-1\">\n<tr><td id=\"19-2\"></td><td id=\"19-3\" colspan=\"5\">For the three months ended</td></tr>\n<tr><td id=\"19-4\">(in $ thousands)</td><td id=\"19-5\">March 31, 2026</td><td id=\"19-6\">December 31, 2025</td><td id=\"19-7\">September 30, 2025</td><td id=\"19-8\">June 30, 2025</td><td id=\"19-9\">March 31, 2025</td></tr>\n<tr><td id=\"19-a\">Operating income</td><td id=\"19-b\">$ 69,036</td><td id=\"19-c\">$ 55,247</td><td id=\"19-d\">$ 35,561</td><td id=\"19-e\">$ 36,086</td><td id=\"19-f\">$ 49,895</td></tr>\n<tr><td id=\"19-g\">Personnel</td><td id=\"19-h\">14,667</td><td id=\"19-i\">13,776</td><td id=\"19-j\">14,320</td><td id=\"19-k\">11,681</td><td id=\"19-l\">15,048</td></tr>\n<tr><td id=\"19-m\">Third-party technology and data</td><td id=\"19-n\">4,415</td><td id=\"19-o\">3,934</td><td id=\"19-p\">3,705</td><td id=\"19-q\">3,428</td><td id=\"19-r\">3,374</td></tr>\n<tr><td id=\"19-s\">Marketing, advertising, and tradeshows</td><td id=\"19-t\">11,246</td><td id=\"19-u\">9,298</td><td id=\"19-v\">8,775</td><td id=\"19-w\">8,772</td><td id=\"19-x\">5,346</td></tr>\n<tr><td id=\"19-y\">General and administrative</td><td id=\"19-z\">3,980</td><td id=\"19-A\">4,974</td><td id=\"19-B\">4,823</td><td id=\"19-C\">3,846</td><td id=\"19-D\">3,131</td></tr>\n<tr><td id=\"19-E\">Net interest expense</td><td id=\"19-F\">(3,015)</td><td id=\"19-G\">(3,683)</td><td id=\"19-H\">(3,923)</td><td id=\"19-I\">(3,501)</td><td id=\"19-J\">(2,914)</td></tr>\n<tr><td id=\"19-K\">Total revenue less transaction related costs</td><td id=\"19-L\">$ 100,329</td><td id=\"19-M\">$ 83,546</td><td id=\"19-N\">$ 63,261</td><td id=\"19-O\">$ 60,312</td><td id=\"19-P\">$ 73,880</td></tr>\n</table>",
+    "type": "table"
+  },
+  {
+    "id": "c3076b53-a140-4b47-9193-055bcdc7cdd9",
+    "grounding": {
+      "box": {
+        "bottom": 0.8190540671348572,
+        "left": 0.01791936159133911,
+        "right": 0.9822096228599548,
+        "top": 0.5912256836891174
+      },
+      "page": 19
+    },
+    "markdown": "<a id='c3076b53-a140-4b47-9193-055bcdc7cdd9'></a>\n\n<table id=\"19-Q\">\n<tr><td id=\"19-R\">Reconciliation of Operating Exper</td><td id=\"19-S\" colspan=\"5\">ses to Non-Transaction Related Operating Expenses\nFor the three months ended</td></tr>\n<tr><td id=\"19-T\">(in $ thousands)</td><td id=\"19-U\">March 31, 2026</td><td id=\"19-V\">December 31, 2025</td><td id=\"19-W\">September 30, 2025</td><td id=\"19-X\">June 30, 2025</td><td id=\"19-Y\">March 31, 2025</td></tr>\n<tr><td id=\"19-Z\">Operating expenses</td><td id=\"19-10\">$ 66,503</td><td id=\"19-11\">$ 74,622</td><td id=\"19-12\">$ 81,235</td><td id=\"19-13\">$ 62,616</td><td id=\"19-14\">$ 55,017</td></tr>\n<tr><td id=\"19-15\">Transaction expense</td><td id=\"19-16\">(18,520)</td><td id=\"19-17\">(18,966)</td><td id=\"19-18\">(17,435)</td><td id=\"19-19\">(14,243)</td><td id=\"19-1a\">(15,317)</td></tr>\n<tr><td id=\"19-1b\">Provision for credit losses</td><td id=\"19-1c\">(13,675)</td><td id=\"19-1d\">(23,674)</td><td id=\"19-1e\">(32,177)</td><td id=\"19-1f\">(20,646)</td><td id=\"19-1g\">(12,801)</td></tr>\n<tr><td id=\"19-1h\">Non-transaction related operating expenses</td><td id=\"19-1i\">34,308</td><td id=\"19-1j\">31,982</td><td id=\"19-1k\">31,623</td><td id=\"19-1l\">27,727</td><td id=\"19-1m\">$ 26,899</td></tr>\n</table>",
+    "type": "table"
+  },
+  {
+    "id": "9bc865b5-8a42-4b7f-a706-2c61550decb4",
+    "grounding": {
+      "box": {
+        "bottom": 0.988265335559845,
+        "left": 0.005507193505764008,
+        "right": 0.15680408477783203,
+        "top": 0.9488984942436218
+      },
+      "page": 19
+    },
+    "markdown": "<a id='9bc865b5-8a42-4b7f-a706-2c61550decb4'></a>\n\n<::logo: Sezzle\nSezzle | 1Q26 Presentation\nThe logo features the word \"sezzle\" in a sans-serif font, accompanied by a colorful, abstract icon to its left, and followed by \"1Q26 Presentation\" separated by a vertical line::>",
+    "type": "logo"
+  },
+  {
+    "id": "9da83215-c997-4b3f-8a44-5ac60ba4a6a8",
+    "grounding": {
+      "box": {
+        "bottom": 0.9839969277381897,
+        "left": 0.9680789113044739,
+        "right": 0.9886354804039001,
+        "top": 0.9539549946784973
+      },
+      "page": 19
+    },
+    "markdown": "<a id='9da83215-c997-4b3f-8a44-5ac60ba4a6a8'></a>\n\n20",
+    "type": "marginalia"
+  },
+  {
+    "id": "f194408b-a755-4bea-bd1c-34168a2d9e0f",
+    "grounding": {
+      "box": {
+        "bottom": 0.20656989514827728,
+        "left": 0.16533157229423523,
+        "right": 0.8363972902297974,
+        "top": 0.020148754119873047
+      },
+      "page": 20
+    },
+    "markdown": "<a id='f194408b-a755-4bea-bd1c-34168a2d9e0f'></a>\n\nAppendix II: Reconciliation of GAAP\nto Non-GAAP Financial Measures",
+    "type": "text"
+  },
+  {
+    "id": "89598a56-364b-4775-afe6-c7377597344d",
+    "grounding": {
+      "box": {
+        "bottom": 0.5549437999725342,
+        "left": 0.01471814513206482,
+        "right": 0.9871176481246948,
+        "top": 0.2468390166759491
+      },
+      "page": 20
+    },
+    "markdown": "<a id='89598a56-364b-4775-afe6-c7377597344d'></a>\n\nReconciliation of Operating Expenses to Transaction Related Costs\n<table id=\"20-1\">\n<tr><td id=\"20-2\"></td><td id=\"20-3\" colspan=\"5\">For the three months ended</td></tr>\n<tr><td id=\"20-4\">(in $ thousands)</td><td id=\"20-5\"></td><td id=\"20-6\"></td><td id=\"20-7\"></td><td id=\"20-8\"></td><td id=\"20-9\">March 31, 2025</td></tr>\n<tr><td id=\"20-a\">Operating expenses</td><td id=\"20-b\">66,503</td><td id=\"20-c\">74,622</td><td id=\"20-d\">81,235</td><td id=\"20-e\">62,616</td><td id=\"20-f\">$ 55,017</td></tr>\n<tr><td id=\"20-g\">Personnel</td><td id=\"20-h\">(14,667)</td><td id=\"20-i\">(13,776)</td><td id=\"20-j\">(14,320)</td><td id=\"20-k\">(11,681)</td><td id=\"20-l\">(15,048)</td></tr>\n<tr><td id=\"20-m\">Third-party technology and data</td><td id=\"20-n\">(4,415)</td><td id=\"20-o\">(3,934)</td><td id=\"20-p\">(3,705)</td><td id=\"20-q\">(3,428)</td><td id=\"20-r\">(3,374)</td></tr>\n<tr><td id=\"20-s\">Marketing, advertising, and tradeshows</td><td id=\"20-t\">(11,246)</td><td id=\"20-u\">(9,298)</td><td id=\"20-v\">(8,775)</td><td id=\"20-w\">(8,772)</td><td id=\"20-x\">(5,346)</td></tr>\n<tr><td id=\"20-y\">General and administrative</td><td id=\"20-z\">(3,980)</td><td id=\"20-A\">(4,974)</td><td id=\"20-B\">(4,823)</td><td id=\"20-C\">(3,846)</td><td id=\"20-D\">(3,131)</td></tr>\n<tr><td id=\"20-E\">Net interest expense</td><td id=\"20-F\">3,015</td><td id=\"20-G\">3,683</td><td id=\"20-H\">3,923</td><td id=\"20-I\">3,501</td><td id=\"20-J\">2,914</td></tr>\n<tr><td id=\"20-K\">Transaction related costs</td><td id=\"20-L\">35,210</td><td id=\"20-M\">46,323</td><td id=\"20-N\">53,535</td><td id=\"20-O\">38,390</td><td id=\"20-P\">$ 31,032</td></tr>\n</table>",
+    "type": "table"
+  },
+  {
+    "id": "546aee4e-9293-4ede-babc-30b2c99447a6",
+    "grounding": {
+      "box": {
+        "bottom": 0.9311141967773438,
+        "left": 0.013131409883499146,
+        "right": 0.9873920679092407,
+        "top": 0.592697024345398
+      },
+      "page": 20
+    },
+    "markdown": "<a id='546aee4e-9293-4ede-babc-30b2c99447a6'></a>\n\nReconciliation of Net Income to Adjusted EBITDA¹\n<table id=\"20-Q\">\n<tr><td id=\"20-R\"></td><td id=\"20-S\" colspan=\"5\">For the three months ended</td></tr>\n<tr><td id=\"20-T\">(in $ thousands)</td><td id=\"20-U\">March 31, 2026</td><td id=\"20-V\">December 31, 2025</td><td id=\"20-W\">September 30, 2025</td><td id=\"20-X\">June 30, 2025</td><td id=\"20-Y\">March 31, 2025</td></tr>\n<tr><td id=\"20-Z\">Net income</td><td id=\"20-10\">51,303</td><td id=\"20-11\">42,691</td><td id=\"20-12\">26,671</td><td id=\"20-13\">27,604</td><td id=\"20-14\">$ 36,164</td></tr>\n<tr><td id=\"20-15\">Depreciation and amortization</td><td id=\"20-16\">436</td><td id=\"20-17\">389</td><td id=\"20-18\">369</td><td id=\"20-19\">324</td><td id=\"20-1a\">274</td></tr>\n<tr><td id=\"20-1b\">Income tax expense</td><td id=\"20-1c\">14,686</td><td id=\"20-1d\">8,890</td><td id=\"20-1e\">4,961</td><td id=\"20-1f\">5,068</td><td id=\"20-1g\">10,842</td></tr>\n<tr><td id=\"20-1h\">Equity and incentive-based compensation</td><td id=\"20-1i\">1,321</td><td id=\"20-1j\">1,340</td><td id=\"20-1k\">2,409</td><td id=\"20-1l\">1,498</td><td id=\"20-1m\">1,273</td></tr>\n<tr><td id=\"20-1n\">Corporate strategic projects</td><td id=\"20-1o\">340</td><td id=\"20-1p\">1,331</td><td id=\"20-1q\">1,284</td><td id=\"20-1r\">442</td><td id=\"20-1s\">4</td></tr>\n<tr><td id=\"20-1t\">Other (income) expense, net</td><td id=\"20-1u\">32</td><td id=\"20-1v\">(17)</td><td id=\"20-1w\">6</td><td id=\"20-1x\">(87)</td><td id=\"20-1y\">(25)</td></tr>\n<tr><td id=\"20-1z\">Net interest expense</td><td id=\"20-1A\">3,015</td><td id=\"20-1B\">3,683</td><td id=\"20-1C\">3,923</td><td id=\"20-1D\">3,501</td><td id=\"20-1E\">2,914</td></tr>\n<tr><td id=\"20-1F\">Adjusted EBITDA</td><td id=\"20-1G\">$ 71,133</td><td id=\"20-1H\">$ 58,307</td><td id=\"20-1I\">$ 39,623</td><td id=\"20-1J\">$ 38,350</td><td id=\"20-1K\">$ 51,446</td></tr>\n</table>",
+    "type": "table"
+  },
+  {
+    "id": "42037fbb-6e3e-41e9-9355-2e217dee2aca",
+    "grounding": {
+      "box": {
+        "bottom": 0.986639678478241,
+        "left": 0.005837537348270416,
+        "right": 0.15699180960655212,
+        "top": 0.9499631524085999
+      },
+      "page": 20
+    },
+    "markdown": "<a id='42037fbb-6e3e-41e9-9355-2e217dee2aca'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nThe logo features a colorful, abstract swirl graphic to the left of the company name, which is in a simple, lowercase sans-serif font.::>",
+    "type": "logo"
+  },
+  {
+    "id": "96fa4f8c-ec15-47d9-a35c-76501a0eba33",
+    "grounding": {
+      "box": {
+        "bottom": 0.9703325033187866,
+        "left": 0.3763102889060974,
+        "right": 0.6286503672599792,
+        "top": 0.9390339851379395
+      },
+      "page": 20
+    },
+    "markdown": "<a id='96fa4f8c-ec15-47d9-a35c-76501a0eba33'></a>\n\n1Adjusted prior periods to include corporate strategic project costs.",
+    "type": "marginalia"
+  },
+  {
+    "id": "d344ced9-fcd9-40bb-ab76-89bd207e1594",
+    "grounding": {
+      "box": {
+        "bottom": 0.9829961657524109,
+        "left": 0.9703002572059631,
+        "right": 0.9866496920585632,
+        "top": 0.9547109007835388
+      },
+      "page": 20
+    },
+    "markdown": "<a id='d344ced9-fcd9-40bb-ab76-89bd207e1594'></a>\n\n21",
+    "type": "marginalia"
+  },
+  {
+    "id": "d71b91cb-1b7e-4ad0-9921-de1938655df9",
+    "grounding": {
+      "box": {
+        "bottom": 0.20610444247722626,
+        "left": 0.16032230854034424,
+        "right": 0.8424695730209351,
+        "top": 0.02040386199951172
+      },
+      "page": 21
+    },
+    "markdown": "<a id='d71b91cb-1b7e-4ad0-9921-de1938655df9'></a>\n\nAppendix III: Reconciliation of GAAP to Non-GAAP Financial Measures",
+    "type": "text"
+  },
+  {
+    "id": "ffc053e2-971f-404c-9a60-1dd17635df6e",
+    "grounding": {
+      "box": {
+        "bottom": 0.5100668668746948,
+        "left": 0.013939768075942993,
+        "right": 0.987754225730896,
+        "top": 0.24874885380268097
+      },
+      "page": 21
+    },
+    "markdown": "<a id='ffc053e2-971f-404c-9a60-1dd17635df6e'></a>\n\nReconciliation of Net Income to Adjusted Net Income¹\n<table id=\"21-1\">\n<tr><td id=\"21-2\"></td><td id=\"21-3\" colspan=\"5\">For the three months ended</td></tr>\n<tr><td id=\"21-4\">(in $ thousands)</td><td id=\"21-5\"></td><td id=\"21-6\"></td><td id=\"21-7\"></td><td id=\"21-8\"></td><td id=\"21-9\">March 31, 2025</td></tr>\n<tr><td id=\"21-a\">Net income</td><td id=\"21-b\">$ 51,303</td><td id=\"21-c\">$ 42,691</td><td id=\"21-d\">$ 26,671</td><td id=\"21-e\">$ 27,604</td><td id=\"21-f\">$ 36,164</td></tr>\n<tr><td id=\"21-g\">Discrete tax benefit</td><td id=\"21-h\">(1,682)</td><td id=\"21-i\">(1,190)</td><td id=\"21-j\">(2,520)</td><td id=\"21-k\">(3,155)</td><td id=\"21-l\">(803)</td></tr>\n<tr><td id=\"21-m\">Corporate strategic projects</td><td id=\"21-n\">340</td><td id=\"21-o\">1,331</td><td id=\"21-p\">1,284</td><td id=\"21-q\">442</td><td id=\"21-r\">4</td></tr>\n<tr><td id=\"21-s\">Other (income) expenses, net</td><td id=\"21-t\">32</td><td id=\"21-u\">(17)</td><td id=\"21-v\">6</td><td id=\"21-w\">(87)</td><td id=\"21-x\">(25)</td></tr>\n<tr><td id=\"21-y\">Adjusted net income</td><td id=\"21-z\">49,993</td><td id=\"21-A\">42,815</td><td id=\"21-B\">25,441</td><td id=\"21-C\">24,804</td><td id=\"21-D\">$ 35,340</td></tr>\n</table>",
+    "type": "table"
+  },
+  {
+    "id": "bcfc3f79-adce-403a-9eed-cf0b55d6a257",
+    "grounding": {
+      "box": {
+        "bottom": 0.9877886176109314,
+        "left": 0.005176804959774017,
+        "right": 0.15772658586502075,
+        "top": 0.9472422003746033
+      },
+      "page": 21
+    },
+    "markdown": "<a id='bcfc3f79-adce-403a-9eed-cf0b55d6a257'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nA colorful, stylized 'S' symbol in shades of orange, blue, and green precedes the company name.::>",
+    "type": "logo"
+  },
+  {
+    "id": "6832d4e4-cbe0-4554-896c-57bda8ff1859",
+    "grounding": {
+      "box": {
+        "bottom": 0.9599464535713196,
+        "left": 0.2279512584209442,
+        "right": 0.7735171318054199,
+        "top": 0.9279184937477112
+      },
+      "page": 21
+    },
+    "markdown": "<a id='6832d4e4-cbe0-4554-896c-57bda8ff1859'></a>\n\nAdjusted prior periods to include the windfall/shortfall to income tax expense for equity-based compensation and corporate strategic project costs.",
+    "type": "marginalia"
+  },
+  {
+    "id": "ac56515d-143b-4595-9b68-ba341a4a6ebe",
+    "grounding": {
+      "box": {
+        "bottom": 0.983595609664917,
+        "left": 0.9691289067268372,
+        "right": 0.9886749386787415,
+        "top": 0.9546670913696289
+      },
+      "page": 21
+    },
+    "markdown": "<a id='ac56515d-143b-4595-9b68-ba341a4a6ebe'></a>\n\n22",
+    "type": "marginalia"
+  },
+  {
+    "id": "adfe55df-3156-400a-81c3-2734b99224e4",
+    "grounding": {
+      "box": {
+        "bottom": 0.20007607340812683,
+        "left": 0.07185834646224976,
+        "right": 0.9271636605262756,
+        "top": 0.01911245286464691
+      },
+      "page": 22
+    },
+    "markdown": "<a id='adfe55df-3156-400a-81c3-2734b99224e4'></a>\n\nAppendix IV: Restated Quarterly Consolidated\nStatements of Cash Flows",
+    "type": "text"
+  },
+  {
+    "id": "e2089a2f-e46e-4440-966c-416a13db5621",
+    "grounding": {
+      "box": {
+        "bottom": 0.47052156925201416,
+        "left": 0.013112038373947144,
+        "right": 0.9873194694519043,
+        "top": 0.22794659435749054
+      },
+      "page": 22
+    },
+    "markdown": "<a id='e2089a2f-e46e-4440-966c-416a13db5621'></a>\n\n<table id=\"22-1\">\n<tr><td id=\"22-2\"></td><td id=\"22-3\" colspan=\"3\">For the three months ended March 31, 2025</td></tr>\n<tr><td id=\"22-4\">(in $ thousands)</td><td id=\"22-5\">As previously reported</td><td id=\"22-6\">Restatement impact</td><td id=\"22-7\">As restated</td></tr>\n<tr><td id=\"22-8\">Discount on notes receivable</td><td id=\"22-9\">$</td><td id=\"22-a\">$ (1,224)</td><td id=\"22-b\">$ (1,224)</td></tr>\n<tr><td id=\"22-c\">Notes receivable</td><td id=\"22-d\">5,134</td><td id=\"22-e\">(5,134)</td><td id=\"22-f\"></td></tr>\n<tr><td id=\"22-g\">Net cash provided from operating activities</td><td id=\"22-h\">58,837</td><td id=\"22-i\">(6,358)</td><td id=\"22-j\">52,479</td></tr>\n<tr><td id=\"22-k\"></td><td id=\"22-l\"></td><td id=\"22-m\"></td><td id=\"22-n\"></td></tr>\n<tr><td id=\"22-o\">Purchases and originations of notes receivable, net of proceeds from repayments</td><td id=\"22-p\"></td><td id=\"22-q\">6,358</td><td id=\"22-r\">6,358</td></tr>\n<tr><td id=\"22-s\">Net cash used for investing activities</td><td id=\"22-t\">(308)</td><td id=\"22-u\">6,358</td><td id=\"22-v\">6,050</td></tr>\n</table>",
+    "type": "table"
+  },
+  {
+    "id": "286b767a-80c8-4af2-9bb3-d3a3a59425bc",
+    "grounding": {
+      "box": {
+        "bottom": 0.9877245426177979,
+        "left": 0.005473904311656952,
+        "right": 0.1567295491695404,
+        "top": 0.9487707614898682
+      },
+      "page": 22
+    },
+    "markdown": "<a id='286b767a-80c8-4af2-9bb3-d3a3a59425bc'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nA colorful, abstract icon with a lightning bolt shape appears to the left of the company name.::>",
+    "type": "logo"
+  },
+  {
+    "id": "20c13930-d61e-4988-b14d-aa78c93e6024",
+    "grounding": {
+      "box": {
+        "bottom": 0.9837641716003418,
+        "left": 0.9688754677772522,
+        "right": 0.9887303709983826,
+        "top": 0.9539099931716919
+      },
+      "page": 22
+    },
+    "markdown": "<a id='20c13930-d61e-4988-b14d-aa78c93e6024'></a>\n\n23",
+    "type": "marginalia"
+  },
+  {
+    "id": "621b1673-1668-44d1-9a5a-d4dadb113984",
+    "grounding": {
+      "box": {
+        "bottom": 0.794592022895813,
+        "left": 0.017219871282577515,
+        "right": 0.9773505926132202,
+        "top": 0.029088467359542847
+      },
+      "page": 23
+    },
+    "markdown": "<a id='621b1673-1668-44d1-9a5a-d4dadb113984'></a>\n\nNon-GAAP Financial Measures\n\nTo supplement our operating results prepared in accordance with generally accepted accounting principles in the United States (\"GAAP\"), we present the following non-GAAP financial measures: Total revenue less transaction related costs; transaction related costs; non-transaction related operating expenses; adjusted net income; adjusted net income margin; adjusted net income per diluted share; adjusted earnings before interest, taxes, depreciation, and amortization (\"Adjusted EBITDA\"); and Adjusted EBITDA margin. Definitions of these non-GAAP financial measures and summaries of the reasons why management believes that the presentation of these non-GAAP financial measures provide useful information to the Company and investors are as follows:\n* Total revenue less transaction related costs is defined as GAAP total revenue less transaction related costs. Transaction related costs is the sum of GAAP transaction expense, provision for credit losses, and net interest expense less certain non-recurring charges as detailed in the reconciliation table of GAAP operating income to non-GAAP total revenue less transaction related costs above. We believe that total revenue less transaction related costs is a useful financial measure to both management and investors for evaluating the economic value of orders processed on the Sezzle Platform.\n* Non-transaction related operating expenses is defined as the sum of GAAP personnel; third-party technology and data; marketing, advertising, and tradeshows; and general and administrative operating expenses. We believe that non-transaction related operating expenses is a useful financial measure to both management and investors for evaluating our management of operating expenses not directly attributable to orders processed on the Sezzle Platform.\n* Adjusted EBITDA is defined as GAAP net income, adjusted for certain charges including depreciation, amortization, equity and incentive—based compensation, and corporate strategic project costs, as well as net interest expense as detailed in the reconciliation table of GAAP net income to adjusted EBITDA. We believe that this financial measure is a useful measure for period-to-period comparison of our business by removing the effect of certain non-cash and non-recurring charges, as well as funding costs, that may not directly correlate to the underlying performance of our business.\n* Adjusted EBITDA margin is defined as Adjusted EBITDA divided by GAAP total revenue. We believe that this financial measure is a useful measure for period-to-period comparison of our business' unit economics by removing the effect of certain non-cash and non-recurring charges, as well as funding costs, that may not directly correlate to the underlying performance of our business.\n* Adjusted net income is defined as GAAP net income, adjusted for certain charges including discrete tax items, fair value adjustments on warrants, losses on the extinguishment of our lines of credit, corporate strategic project costs, and other income and expense, as detailed in the reconciliation table of GAAP net income to adjusted net income. We believe that this financial measure is useful for period-to-period comparison of our business by removing the effect of certain charges that, in management's view, does not correlate to the underlying performance of our business during a given period. Adjusted net income margin is defined as Adjusted net income divided by GAAP total revenue. We believe that this financial measure is a useful measure for period-to-period comparison of our business by removing the effect of certain charges that, in management's view, does not correlate to the underlying performance of our business during a given period.\n* Adjusted net income per diluted share is defined as non-GAAP adjusted net income divided by GAAP weighted-average diluted shares outstanding. We believe that this financial measure is a useful measure for period-to-period comparison of shareholder return by removing the effect of certain charges that, in management's view, does not correlate to the underlying performance of our business during a given period.",
+    "type": "text"
+  },
+  {
+    "id": "da9d6b82-4f31-4a38-b8b4-b2230f2a7cb4",
+    "grounding": {
+      "box": {
+        "bottom": 0.9870529770851135,
+        "left": 0.0058473944664001465,
+        "right": 0.15614637732505798,
+        "top": 0.9497172236442566
+      },
+      "page": 23
+    },
+    "markdown": "<a id='da9d6b82-4f31-4a38-b8b4-b2230f2a7cb4'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nA small, colorful, abstract icon resembling a stylized 'S' or a folded ribbon, followed by the company name and presentation title.::>",
+    "type": "logo"
+  },
+  {
+    "id": "42f6a6db-2bd1-42c9-8263-3e23aeb0356f",
+    "grounding": {
+      "box": {
+        "bottom": 0.9839652180671692,
+        "left": 0.968315601348877,
+        "right": 0.9886198043823242,
+        "top": 0.9537901282310486
+      },
+      "page": 23
+    },
+    "markdown": "<a id='42f6a6db-2bd1-42c9-8263-3e23aeb0356f'></a>\n\n24",
+    "type": "marginalia"
+  },
+  {
+    "id": "17011e6a-9702-4269-8792-107bed2f66cc",
+    "grounding": {
+      "box": {
+        "bottom": 0.7541971206665039,
+        "left": 0.01795029640197754,
+        "right": 0.9767091870307922,
+        "top": 0.031818002462387085
+      },
+      "page": 24
+    },
+    "markdown": "<a id='17011e6a-9702-4269-8792-107bed2f66cc'></a>\n\nNon-GAAP Financial Measures (Cont.)\n\nAdditionally, we have included these non-GAAP measures because they are key measures used by our management to evaluate our operating performance, guide future operating plans, and make strategic decisions, including those relating to operating expenses and the allocation of resources. Therefore, we believe these measures provide useful information to investors and other users of this press release to understand and evaluate our operating results in the same manner as our management and board of directors. However, non-GAAP financial measures have limitations, should be considered supplemental in nature, and are not meant as a substitute for the related financial information prepared in accordance with U.S. GAAP. These limitations include the following:\n\n* Total revenue less transaction-related costs is not intended to be measures of operating profit or cash flow profitability as they exclude key operating expenses such as personnel, general and administrative, and third-party technology and data, which have been, and will continue to be for the foreseeable future, significant recurring GAAP expenses.\n* Transaction related costs exclude significant expenses such as personnel, general and administrative, and third-party technology and data, which have been, and will continue to be for the foreseeable future, significant recurring GAAP expenses.\n* Non-transaction related operating expenses exclude significant expenses, including transaction expense and provision for credit losses, which have been, and will continue to be for the foreseeable future, significant recurring GAAP expenses.\n* Adjusted EBITDA and adjusted EBITDA margin exclude certain charges such as depreciation, amortization, and equity and incentive-based compensation, which have been, and will continue to be for the foreseeable future, recurring GAAP expenses. Further, these non-GAAP financial measures exclude certain significant cash inflows and outflows, which have a significant impact on our working capital and cash.\n* Adjusted EBITDA and adjusted EBITDA margin excludes net interest expense, which has a significant impact on our GAAP net income, working capital, and cash.\n* Adjusted net income, adjusted net income margin, and adjusted net income per diluted share excludes certain charges such as losses on the extinguishment of our lines of credit, fair value adjustments on our warrants, other income and expense, and discrete tax items which have been, and may be in the future, recurring GAAP expenses. Further, these non-GAAP financial measures exclude certain significant cash inflows and outflows, which have a significant impact on our working capital and cash.\n* Long-lived assets being depreciated or amortized may need to be replaced in the future, and these non-GAAP financial measures do not reflect the capital expenditures needed for such replacements, or for any new capital expenditures or commitments.\n* These non-GAAP financial measures do not reflect income taxes that may represent a reduction in cash available to us.\n* Non-GAAP measures do not reflect changes in, or cash requirements for, our working capital needs.\n* Other companies, including companies in our industry, may calculate the non-GAAP financial measures differently or not at all, which reduces their usefulness as comparative measures.",
+    "type": "text"
+  },
+  {
+    "id": "90a2080c-866a-483b-8b93-6312a73d69bf",
+    "grounding": {
+      "box": {
+        "bottom": 0.875447154045105,
+        "left": 0.02144724130630493,
+        "right": 0.9761388897895813,
+        "top": 0.7559808492660522
+      },
+      "page": 24
+    },
+    "markdown": "<a id='90a2080c-866a-483b-8b93-6312a73d69bf'></a>\n\nBecause of these limitations, you should not consider these non-GAAP financial measures in isolation or as substitutes for analysis of our financial results as reported under GAAP, and these non-GAAP financial measures should be considered alongside other financial performance measures, including net income and other financial results presented in accordance with GAAP. We encourage you to review the related GAAP financial measures and the reconciliations of these non-GAAP financial measures to their most directly comparable GAAP financial measures and not rely on any single financial measure to evaluate our business.",
+    "type": "text"
+  },
+  {
+    "id": "11dd369b-f442-420c-839e-f2138c59af4c",
+    "grounding": {
+      "box": {
+        "bottom": 0.9882959723472595,
+        "left": 0.005696579813957214,
+        "right": 0.15650250017642975,
+        "top": 0.948884904384613
+      },
+      "page": 24
+    },
+    "markdown": "<a id='11dd369b-f442-420c-839e-f2138c59af4c'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nA colorful, stylized 'S' shape in shades of orange, blue, and green precedes the company name.::>",
+    "type": "logo"
+  },
+  {
+    "id": "51912fad-346e-4d39-a38a-e078b29ea530",
+    "grounding": {
+      "box": {
+        "bottom": 0.9839062690734863,
+        "left": 0.968603789806366,
+        "right": 0.9893825650215149,
+        "top": 0.9540673494338989
+      },
+      "page": 24
+    },
+    "markdown": "<a id='51912fad-346e-4d39-a38a-e078b29ea530'></a>\n\n25",
+    "type": "marginalia"
+  },
+  {
+    "id": "f9f7e2e8-f8ea-4b79-a5a1-bcb8893d52ad",
+    "grounding": {
+      "box": {
+        "bottom": 0.7041513919830322,
+        "left": 0.17926815152168274,
+        "right": 0.8220343589782715,
+        "top": 0.29690542817115784
+      },
+      "page": 25
+    },
+    "markdown": "<a id='f9f7e2e8-f8ea-4b79-a5a1-bcb8893d52ad'></a>\n\n<::transcription of the content\n: A colorful abstract 'S' icon representing the Sezzle logo.\nsezzle\nThe Responsible Way to Pay\n::>",
+    "type": "figure"
+  }
+]

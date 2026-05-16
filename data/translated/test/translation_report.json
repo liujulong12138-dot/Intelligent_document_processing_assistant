@@ -1,0 +1,14 @@
+{
+  "json": "D:\\python_project\\ocr\\translate_analy\\data\\translated\\test\\test_translation.json",
+  "markdown": "D:\\python_project\\ocr\\translate_analy\\data\\translated\\test\\test_translation.md",
+  "layout_html": "D:\\python_project\\ocr\\translate_analy\\data\\translated\\test\\test_translation_layout.html",
+  "overlay_pdf": "D:\\python_project\\ocr\\translate_analy\\data\\translated\\test\\test_translation_overlay.pdf",
+  "preview_images": [
+    "D:\\python_project\\ocr\\translate_analy\\data\\translated\\test\\translated_page_1.png",
+    "D:\\python_project\\ocr\\translate_analy\\data\\translated\\test\\translated_page_2.png",
+    "D:\\python_project\\ocr\\translate_analy\\data\\translated\\test\\translated_page_3.png",
+    "D:\\python_project\\ocr\\translate_analy\\data\\translated\\test\\translated_page_4.png"
+  ],
+  "translated_chunks": 18,
+  "render_only": true
+}

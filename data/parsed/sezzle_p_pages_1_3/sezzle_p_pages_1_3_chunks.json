@@ -1,0 +1,268 @@
+[
+  {
+    "id": "d96909d9-bd96-4187-bd87-92796fadd66f",
+    "grounding": {
+      "box": {
+        "bottom": 0.3622267246246338,
+        "left": 0.3847082853317261,
+        "right": 0.6178793907165527,
+        "top": 0.2072257250547409
+      },
+      "page": 0
+    },
+    "markdown": "<a id='d96909d9-bd96-4187-bd87-92796fadd66f'></a>\n\n<::logo: Sezzle\nSezzle\nThe Responsible Way to Pay\nThe logo features a colorful, abstract symbol resembling overlapping leaves or petals in shades of green, orange, and purple, next to the company name \"sezzle\" in lowercase letters, with the tagline \"The Responsible Way to Pay\" below.::>",
+    "type": "logo"
+  },
+  {
+    "id": "404fb76f-d303-42f6-8199-492b9b860cca",
+    "grounding": {
+      "box": {
+        "bottom": 0.6873645782470703,
+        "left": 0.15655669569969177,
+        "right": 0.8467912673950195,
+        "top": 0.3947169780731201
+      },
+      "page": 0
+    },
+    "markdown": "<a id='404fb76f-d303-42f6-8199-492b9b860cca'></a>\n\nFirst Quarter 2026\nEarnings Presentation",
+    "type": "text"
+  },
+  {
+    "id": "fa197c68-7451-45aa-9e30-e36d85add575",
+    "grounding": {
+      "box": {
+        "bottom": 0.7819918990135193,
+        "left": 0.43882572650909424,
+        "right": 0.5619176626205444,
+        "top": 0.7232449650764465
+      },
+      "page": 0
+    },
+    "markdown": "<a id='fa197c68-7451-45aa-9e30-e36d85add575'></a>\n\nMay 6, 2026",
+    "type": "text"
+  },
+  {
+    "id": "c1cf9226-4d31-4a1d-8717-692497d833e8",
+    "grounding": {
+      "box": {
+        "bottom": 0.2070751190185547,
+        "left": 0.02172759175300598,
+        "right": 0.9679989814758301,
+        "top": 0.029628120362758636
+      },
+      "page": 1
+    },
+    "markdown": "<a id='c1cf9226-4d31-4a1d-8717-692497d833e8'></a>\n\n## Disclaimer\n\n**Cautionary Note Regarding Forward-Looking Statements**\n\nThis presentation (the \"Presentation\") contains summary information about the activities of Sezzle as of the date of this Presentation. The information in this Presentation is of a general nature and does not purport to be complete and the information in the Presentation remains subject to change without notice. Also, the information in the Presentation should not be relied upon as advice to potential investors or current shareholders. This Presentation has been prepared without taking into account the objectives, financial situation or needs of any particular prospective investor or current shareholder. Before making an investment decision, prospective investors and current shareholders should consider the appropriateness of the information having regard to their own objectives, financial situation and needs and seek appropriate advice, including financial, legal and taxation advice appropriate to their jurisdiction. The Presentation also includes information regarding our market and industry that is derived from publicly available third-party sources that have not been independently verified by Sezzle.",
+    "type": "text"
+  },
+  {
+    "id": "0672a22c-55ed-4f33-82cf-863d9e9d36e8",
+    "grounding": {
+      "box": {
+        "bottom": 0.5138037204742432,
+        "left": 0.02328905463218689,
+        "right": 0.970125675201416,
+        "top": 0.21750101447105408
+      },
+      "page": 1
+    },
+    "markdown": "<a id='0672a22c-55ed-4f33-82cf-863d9e9d36e8'></a>\n\nThis presentation contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended (the \"Securities Act\"), and Section 21E of the Securities Exchange Act of 1934, as amended (the 'Exchange Act\"), including but not limited to forward-looking statements regarding anticipated new products, our ability to gain future market share, our timeline and intentions relating to operations, our business strategy, our estimated revenues and losses, our prospects, and the plans and objectives of management. These forward-looking statements generally can be identified by the use of words such as \"anticipate,\" \"expect,\" \"plan,\" \"could,\" \"may,\" \"will,\" \"believe,\" \"estimate,\" \"forecast,\" \"goal,\" \"project,\" other words or expressions of similar meaning (or the negative versions of such words or expressions). These forward-looking statements are based on our current expectations and assumptions and on information currently available to us. These forward-looking statements are subject to risks and uncertainties that could cause actual results to differ materially from those expressed or implied, including but not limited to those set out in this Presentation and: (i) impact of the \"buy-now, pay-later\" (\"BNPL\") industry becoming subject to increased regulatory scrutiny; (ii) impact of operating in a highly competitive industry; (iii) impact of macro-economic conditions on consumer spending; (iv) our ability to increase our merchant network, our base of consumers, and gross merchandise value (GMV); (v) our ability to effectively manage growth, sustain our growth rate and maintain our market share; (vi) our ability to maintain adequate access to capital in order to meet the capital requirements of our business; (vii) impact of exposure to consumer bad debts and insolvency of merchants; (viii) our ability to comply with the applicable requirements of Visa and other payment processors; (ix) impact of the integration, support and prominent presentation of our platform by our merchants;(x) impact of any data security breaches, cyberattacks, employee or other internal misconduct, malware, phishing or ransomware, physical security breaches, natural disasters, or similar disruptions; (xi) impact of key vendors or merchants failing to comply with legal or regulatory requirements or to provide various services that are important to our operations; (xii) our ability to protect our intellectual property rights and third party allegations of the misappropriation of intellectual property rights; (xiii) impact of the costs of complying with various laws and regulations applicable to the BNPL industry in the United States and Canada; (xiv) the impact of litigation, regulatory investigations and actions, and compliance issues on our business; (xv) significant and sudden declines or volatility in the trading price of our common stock and market capitalization; and (xvi) other factors identified in the \"Risk Factors\" section of our most recent Annual Report on Form 10-K (the \"Annual Report\") and the Company's subsequent filings filed with the SEC available at www.sec.gov. Except as required by law, we undertake no obligation to update or revise any forward-looking statements contained in this Presentation or oral forward-looking statements made in connection with this Presentation to reflect events or circumstances after the date of this Presentation.",
+    "type": "text"
+  },
+  {
+    "id": "96e9baa6-c9b1-42fb-86ef-633e84ca27a1",
+    "grounding": {
+      "box": {
+        "bottom": 0.5750594735145569,
+        "left": 0.02422967553138733,
+        "right": 0.9675213098526001,
+        "top": 0.5249375700950623
+      },
+      "page": 1
+    },
+    "markdown": "<a id='96e9baa6-c9b1-42fb-86ef-633e84ca27a1'></a>\n\nThis Presentation has been prepared in good faith, but no representation or warranty, express or implied, is made as to the fairness, accuracy, completeness, correctness, reliability or adequacy of any statements, estimates, opinions or other information, or the reasonableness of any assumption or other statement, contained in the Presentation (any of which may change without notice).",
+    "type": "text"
+  },
+  {
+    "id": "09fecd52-f262-456b-a0a5-69354666c327",
+    "grounding": {
+      "box": {
+        "bottom": 0.6152100563049316,
+        "left": 0.02465599775314331,
+        "right": 0.29349687695503235,
+        "top": 0.5877445936203003
+      },
+      "page": 1
+    },
+    "markdown": "<a id='09fecd52-f262-456b-a0a5-69354666c327'></a>\n\nAll financial figures are expressed in U.S. dollars unless otherwise stated.",
+    "type": "text"
+  },
+  {
+    "id": "a43bd56c-ce51-43bf-8b06-4c63165a83c9",
+    "grounding": {
+      "box": {
+        "bottom": 0.7601358890533447,
+        "left": 0.023539602756500244,
+        "right": 0.968447744846344,
+        "top": 0.6273722648620605
+      },
+      "page": 1
+    },
+    "markdown": "<a id='a43bd56c-ce51-43bf-8b06-4c63165a83c9'></a>\n\nIn addition to financial measures presented in accordance with U.S. generally accepted accounting principles (\"U.S. GAAP\"), this Presentation includes certain financial information, including Gross Merchandise Volume (\"GMV\", formerly known as Underlying Merchant Sales, or UMS), Monthly On-Demand & Subscribers (\"MODS\"), and Active Subscribers, which has been provided as supplemental measures of operating performance that are key metrics used by management to assess Sezzle's growth and operating performance. For example, GMV is an operating metric in assessing the volume of transactions that take place on the Sezzle Platform, which is an indicator of the success of our merchants and the strength of the Sezzle Platform and MODS is a monthly metric that captures unique users of the On-Demand product and subscribers enrolled in Anywhere and Premium products. Sezzle also use these operating metrics in order to evaluate the effectiveness of our business strategies, to make budgeting decisions, and to compare our performance against that of other peer companies using similar measures. GMV, MODS, and Active Subscribers do not represent revenue earned by Sezzle, are not components of Sezzle's income or included within Sezzle's financial results prepared in accordance with GAAP. The GMV, MODS, and Active Subscribers financial measures used by Sezzle may differ from the non-U.S. GAAP financial measures used by other companies.",
+    "type": "text"
+  },
+  {
+    "id": "ff055b7e-66cf-489f-ac1f-6cc7ace7ee51",
+    "grounding": {
+      "box": {
+        "bottom": 0.8427078127861023,
+        "left": 0.023838847875595093,
+        "right": 0.9607850313186646,
+        "top": 0.7713436484336853
+      },
+      "page": 1
+    },
+    "markdown": "<a id='ff055b7e-66cf-489f-ac1f-6cc7ace7ee51'></a>\n\n**No Offer or Solicitation**\nThis report shall not constitute an offer to sell or the solicitation of an offer to buy any securities, nor shall there be any sale of securities in any jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such jurisdiction. No offering of securities shall be made except by means of a prospectus meeting the requirements of Section 10 of the Securities Act or pursuant to another available exemption.",
+    "type": "text"
+  },
+  {
+    "id": "8a86bb3e-4122-4e8a-9e91-81bc2d80729c",
+    "grounding": {
+      "box": {
+        "bottom": 0.9431542754173279,
+        "left": 0.023240268230438232,
+        "right": 0.9739272594451904,
+        "top": 0.852883517742157
+      },
+      "page": 1
+    },
+    "markdown": "<a id='8a86bb3e-4122-4e8a-9e91-81bc2d80729c'></a>\n\nWebBank\nLoans are originated by Sezzle and third party lenders, including WebBank. Refer to your loan agreement for lender information. All loans are subject to credit approval. Pay Later: For example, for a $300 loan, $75 down payment + $7.49 service fee today, then\n3 payments of $75 every 2 weeks. 45.0% APR. Service fees vary by loan amount. Paid subscription may be required. Pay Monthly: For example, a $1,000 loan over 6 months would result in 6 monthly payments of $166.67 at 0.00% APR, $178.90 at 24.99%\nAPR, or $184.29 at 35.99% APR. Minimum purchase amount and down payment may be required.",
+    "type": "text"
+  },
+  {
+    "id": "092c0068-3a78-4b59-9ae9-9f958de5597d",
+    "grounding": {
+      "box": {
+        "bottom": 0.9864161014556885,
+        "left": 0.006610222160816193,
+        "right": 0.1555613875389099,
+        "top": 0.950350284576416
+      },
+      "page": 1
+    },
+    "markdown": "<a id='092c0068-3a78-4b59-9ae9-9f958de5597d'></a>\n\n<::logo: Sezzle\nsezzle | 1Q26 Presentation\nA colorful, stylized 'S' symbol appears to the left of the text.::>",
+    "type": "logo"
+  },
+  {
+    "id": "985fc4a4-81d0-4205-9a85-4b8f299059dc",
+    "grounding": {
+      "box": {
+        "bottom": 0.983267605304718,
+        "left": 0.9716660976409912,
+        "right": 0.9861646890640259,
+        "top": 0.954698383808136
+      },
+      "page": 1
+    },
+    "markdown": "<a id='985fc4a4-81d0-4205-9a85-4b8f299059dc'></a>\n\n2",
+    "type": "marginalia"
+  },
+  {
+    "id": "5ab5941d-2a9e-459b-b550-01e57fdbf041",
+    "grounding": {
+      "box": {
+        "bottom": 0.11961646378040314,
+        "left": 0.3549102246761322,
+        "right": 0.6448624134063721,
+        "top": 0.023811426013708115
+      },
+      "page": 2
+    },
+    "markdown": "<a id='5ab5941d-2a9e-459b-b550-01e57fdbf041'></a>\n\n1Q26 Snapshot",
+    "type": "text"
+  },
+  {
+    "id": "9a842997-3ca9-4029-91aa-33793f466979",
+    "grounding": {
+      "box": {
+        "bottom": 0.8510603904724121,
+        "left": 0.01562650501728058,
+        "right": 0.4648361802101135,
+        "top": 0.16190457344055176
+      },
+      "page": 2
+    },
+    "markdown": "<a id='9a842997-3ca9-4029-91aa-33793f466979'></a>\n\n1Q26 Results\n\nGMV Growth (YoY) 37.3%\n\nTotal Revenue Growth (YoY) 29.2%\n\nNet Income $51.3M\nNet Income Margin 37.9%\n\nAdjusted EBITDA¹ $71.1M\nAdjusted EBITDA Margin 52.5%\n\nTotal Revenue Less Transaction Related Costs² as a % of Total Revenue 74.0%\n\nLast Twelve Months (LTM) Return on Equity³ 92.0%",
+    "type": "text"
+  },
+  {
+    "id": "56f2e4a0-b263-4314-a9b7-37313dcb37ae",
+    "grounding": {
+      "box": {
+        "bottom": 0.575654923915863,
+        "left": 0.48925477266311646,
+        "right": 0.9866767525672913,
+        "top": 0.15971191227436066
+      },
+      "page": 2
+    },
+    "markdown": "<a id='56f2e4a0-b263-4314-a9b7-37313dcb37ae'></a>\n\n## FY2026 Updated Guidance\n\n| | Feb Guidance | May Guidance |\n| :------------------------------ | :----------- | :----------- |\n| Total Revenue Growth            | 25%—30%      | 30%—35%      |\n| Adjusted Net Income⁴            | $170.0M      | $180.0M      |\n|                                 | ↑ 32.4% YoY  | ↑ 40.2% YoY  |\n| Adjusted Net Income Per Diluted Share⁴ | $4.70        | $5.10        |\n|                                 | ↑ 30.9% YoY  | ↑ 42.1% YoY  |",
+    "type": "text"
+  },
+  {
+    "id": "4db731d7-2bc5-454a-a7ec-8800ec4706b7",
+    "grounding": {
+      "box": {
+        "bottom": 0.8526104688644409,
+        "left": 0.4893261194229126,
+        "right": 0.9857561588287354,
+        "top": 0.5856379270553589
+      },
+      "page": 2
+    },
+    "markdown": "<a id='4db731d7-2bc5-454a-a7ec-8800ec4706b7'></a>\n\n1Q26 Consumer Engagement Highlights\n\nAverage Quarterly Purchase Frequency 7.1x\n1Q25 Average Quarterly Purchase Frequency 6.1x\nMonthly On-Demand & Subscribers (MODS)5 887K\nYoY Growth 34.8%",
+    "type": "text"
+  },
+  {
+    "id": "e7855cb9-17c7-4ec7-8514-2a94898a7e07",
+    "grounding": {
+      "box": {
+        "bottom": 0.9731565713882446,
+        "left": 0.06401419639587402,
+        "right": 0.9376662969589233,
+        "top": 0.8709616661071777
+      },
+      "page": 2
+    },
+    "markdown": "<a id='e7855cb9-17c7-4ec7-8514-2a94898a7e07'></a>\n\n1 Adjusted EBITDA is a non-GAAP financial measure. For a reconciliation of Adjusted EBITDA, see Appendix II. 2 Total Revenue Less Transaction Related Costs is a non-GAAP financial measure. For a reconciliation of Operating Income and Total Revenue Less Transaction Related Costs, see Appendix I. 3 Return on Equity is calculated as Net Income over the last twelve months divided by average shareholders' equity during the same period. 4 Adjusted Net Income is a non-GAAP financial measure. For a reconciliation of Net Income and Adjusted Net Income see Appendix III. FY2026 Non-GAAP adjusted financial guidance reflects add-backs for estimated FY2026 expenses associated with Corporate Strategic Projects. 5 As of March 31, 2026. Monthly On-Demand & Subscribers (MODS) defined as the combined total of Active Subscribers and Monthly On-Demand users. Monthly On-Demand users are unique users that have made at least one purchase through On-Demand during the month. MODS rounded to the nearest thousand.\n11026 Presentation",
+    "type": "text"
+  },
+  {
+    "id": "cbc093d7-9e4c-4606-9f4e-ecb2fdee19c4",
+    "grounding": {
+      "box": {
+        "bottom": 0.985150158405304,
+        "left": 0.006047569215297699,
+        "right": 0.15615853667259216,
+        "top": 0.9526410698890686
+      },
+      "page": 2
+    },
+    "markdown": "<a id='cbc093d7-9e4c-4606-9f4e-ecb2fdee19c4'></a>\n\n<::logo: Sezzle\nSezzle | 1Q26 Presentation\nThe logo features the word \"Sezzle\" in a dark grey sans-serif font, accompanied by a colorful, abstract icon to its left, followed by a vertical line and \"1Q26 Presentation\".::>",
+    "type": "logo"
+  },
+  {
+    "id": "8a6ee9ba-cf69-4b35-9ea5-7b00e6809b0c",
+    "grounding": {
+      "box": {
+        "bottom": 0.9816268682479858,
+        "left": 0.9715040922164917,
+        "right": 0.9857763051986694,
+        "top": 0.95538330078125
+      },
+      "page": 2
+    },
+    "markdown": "<a id='8a6ee9ba-cf69-4b35-9ea5-7b00e6809b0c'></a>\n\n3",
+    "type": "marginalia"
+  }
+]

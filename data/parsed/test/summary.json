@@ -1,0 +1,209 @@
+{
+  "input_pdf": "D:\\python_project\\ocr\\translate_analy\\document\\test.pdf",
+  "model_fields": [
+    "chunks",
+    "grounding",
+    "markdown",
+    "metadata",
+    "splits"
+  ],
+  "metadata": {
+    "credit_usage": 6.0,
+    "duration_ms": 20473,
+    "filename": "test.pdf",
+    "job_id": "b3298b5f492e4d84bab6d3fb2228e4f0",
+    "org_id": "rpwb2ud88zmf",
+    "page_count": 2,
+    "version": "dpt-2-20260410",
+    "failed_pages": []
+  },
+  "markdown_length": 5039,
+  "split_count": 2,
+  "chunk_count": 18,
+  "grounding_count": 18,
+  "first_splits": [
+    {
+      "index": 0,
+      "keys": [
+        "chunks",
+        "class",
+        "class_",
+        "identifier",
+        "markdown",
+        "pages"
+      ],
+      "markdown_preview": "<a id='6d7a8dbf-27c4-4807-9820-a6deac8abc78'></a> Delivering More for Consumers <a id='f8c897b6-d328-4ac2-bdbb-679f9f7d69ef'></a> 9:41 Pay with Sezzle at Checkout option Debit Card: [ ] option Credit Card: [ ] option Buy Now Pay Later with sezzle: [x] 5 payments $20.00 today Due every 2 weeks. Change plan <::Payment schedule visualization: 20% Today (circle with 20% filled) 20% Week 2 (circle with 40% filled) 20% Week 4 (circle with 60% filled) 20% Week 6 (circle with 80% filled) 20% Week 8 (cir..."
+    },
+    {
+      "index": 1,
+      "keys": [
+        "chunks",
+        "class",
+        "class_",
+        "identifier",
+        "markdown",
+        "pages"
+      ],
+      "markdown_preview": "<a id='2d9ac6e1-5eca-4f01-880d-a3fe797c329d'></a> AI-Driven Efficiency at Scale <a id='436b8a6d-2c0c-48a9-adf2-39661793b5d7'></a> From underwriting to support, proprietary Al is driving operating leverage while enhancing the consumer experience <a id='34a11c7f-df5c-4d85-a7af-884392eaa902'></a> Consumer-Facing AI Features <::Two mobile phone screens side-by-side, demonstrating AI features. Left screen (AI Support Chatbot): - Phone display shows '12:00' at the top. - The screen content reads 'Meet..."
+    }
+  ],
+  "first_chunks": [
+    {
+      "chunk_id": "6d7a8dbf-27c4-4807-9820-a6deac8abc78",
+      "chunk_type": "text",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='6d7a8dbf-27c4-4807-9820-a6deac8abc78'></a> Delivering More for Consumers",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "f8c897b6-d328-4ac2-bdbb-679f9f7d69ef",
+      "chunk_type": "figure",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='f8c897b6-d328-4ac2-bdbb-679f9f7d69ef'></a> 9:41 Pay with Sezzle at Checkout option Debit Card: [ ] option Credit Card: [ ] option Buy Now Pay Later with sezzle: [x] 5 payments $20.00 today Due every 2 weeks. Change plan <::Payment schedule visualization: 20% Today (circle with 20% filled) 20% Week 2 (circle with 40% filled) 20% Week 4 (circle with 60% filled) 20% Week 6 (circle with 80% filled) 20% Week 8 (circle with 100% filled) : chart::>",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "3faf76de-c32d-48bb-83fc-30e8b4a17ed8",
+      "chunk_type": "text",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='3faf76de-c32d-48bb-83fc-30e8b4a17ed8'></a> 18:24 Done <::visual content::> sezzle .... 0782 <::visual content::> From Sezzle \"Sezzle Canada Visa\" is ready for Apple Pay.",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "c29e1bcb-cc71-4b37-a1b5-0ae711a88c5e",
+      "chunk_type": "text",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='c29e1bcb-cc71-4b37-a1b5-0ae711a88c5e'></a> sezzle 5G+ ## Unlimited 5G anywhere Starting at $29.99/mo. + taxes and fees - Unlimited 5G data - Priority data on AT&T's nationwide network - Unlimited HD video streaming - Unlimited data, talk & text to Mexico & Canada - 10GB 5G mobile hotspot - Unlimited domestic talk and text - No contract, cancel anytime - No activation fees, no credit checks - Instant eSIM activation - Bring your current phone and number",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "3833283a-2448-4bb8-902f-4d06ec433cf8",
+      "chunk_type": "text",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='3833283a-2448-4bb8-902f-4d06ec433cf8'></a> 9:41 Review your loan terms Charges don't begin until you use your card, and you can cancel before then. 6 payments $203.82 per month Payment options Your order total is $1,194.92 Change option $1,194.92 due today: [ ] 1 payment option $298.73 biweekly: [ ] Due today $298.73 4 payments Service fee Total $0.00 $1,194.92 option $203.82 / month: [x] Due today $0.00 6 payments Total interest* Total $28.00 $1,222.92",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    }
+  ],
+  "first_groundings": [
+    {
+      "id": "6d7a8dbf-27c4-4807-9820-a6deac8abc78",
+      "type": "chunkText",
+      "page": 0,
+      "box": {
+        "bottom": 0.19718724489212036,
+        "left": 0.2102183997631073,
+        "right": 0.7932978868484497,
+        "top": 0.12740695476531982
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "f8c897b6-d328-4ac2-bdbb-679f9f7d69ef",
+      "type": "chunkFigure",
+      "page": 0,
+      "box": {
+        "bottom": 0.598360538482666,
+        "left": 0.036958761513233185,
+        "right": 0.24458664655685425,
+        "top": 0.22554799914360046
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "3faf76de-c32d-48bb-83fc-30e8b4a17ed8",
+      "type": "chunkText",
+      "page": 0,
+      "box": {
+        "bottom": 0.6021471619606018,
+        "left": 0.28108054399490356,
+        "right": 0.4622872471809387,
+        "top": 0.22465501725673676
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "c29e1bcb-cc71-4b37-a1b5-0ae711a88c5e",
+      "type": "chunkText",
+      "page": 0,
+      "box": {
+        "bottom": 0.6021104454994202,
+        "left": 0.5296061635017395,
+        "right": 0.701705276966095,
+        "top": 0.2257101982831955
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "3833283a-2448-4bb8-902f-4d06ec433cf8",
+      "type": "chunkText",
+      "page": 0,
+      "box": {
+        "bottom": 0.60160231590271,
+        "left": 0.7747390270233154,
+        "right": 0.9467318058013916,
+        "top": 0.2261999547481537
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    }
+  ]
+}

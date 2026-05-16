@@ -1,0 +1,545 @@
+{
+  "chunks": [
+    {
+      "id": "6d7a8dbf-27c4-4807-9820-a6deac8abc78",
+      "grounding": {
+        "box": {
+          "bottom": 0.19718724489212036,
+          "left": 0.2102183997631073,
+          "right": 0.7932978868484497,
+          "top": 0.12740695476531982
+        },
+        "page": 0
+      },
+      "markdown": "<a id='6d7a8dbf-27c4-4807-9820-a6deac8abc78'></a>\n\nDelivering More for Consumers",
+      "type": "text"
+    },
+    {
+      "id": "f8c897b6-d328-4ac2-bdbb-679f9f7d69ef",
+      "grounding": {
+        "box": {
+          "bottom": 0.598360538482666,
+          "left": 0.036958761513233185,
+          "right": 0.24458664655685425,
+          "top": 0.22554799914360046
+        },
+        "page": 0
+      },
+      "markdown": "<a id='f8c897b6-d328-4ac2-bdbb-679f9f7d69ef'></a>\n\n9:41\nPay with Sezzle at Checkout\n\noption Debit Card: [ ]\noption Credit Card: [ ]\noption Buy Now Pay Later with sezzle: [x]\n\n5 payments $20.00 today\nDue every 2 weeks. Change plan\n\n<::Payment schedule visualization:\n20% Today (circle with 20% filled)\n20% Week 2 (circle with 40% filled)\n20% Week 4 (circle with 60% filled)\n20% Week 6 (circle with 80% filled)\n20% Week 8 (circle with 100% filled)\n: chart::>",
+      "type": "figure"
+    },
+    {
+      "id": "3faf76de-c32d-48bb-83fc-30e8b4a17ed8",
+      "grounding": {
+        "box": {
+          "bottom": 0.6021471619606018,
+          "left": 0.28108054399490356,
+          "right": 0.4622872471809387,
+          "top": 0.22465501725673676
+        },
+        "page": 0
+      },
+      "markdown": "<a id='3faf76de-c32d-48bb-83fc-30e8b4a17ed8'></a>\n\n18:24\nDone\n<::visual content::>\nsezzle\n\n.... 0782\n<::visual content::>\n\nFrom Sezzle\n\"Sezzle Canada Visa\" is ready for\nApple Pay.",
+      "type": "text"
+    },
+    {
+      "id": "c29e1bcb-cc71-4b37-a1b5-0ae711a88c5e",
+      "grounding": {
+        "box": {
+          "bottom": 0.6021104454994202,
+          "left": 0.5296061635017395,
+          "right": 0.701705276966095,
+          "top": 0.2257101982831955
+        },
+        "page": 0
+      },
+      "markdown": "<a id='c29e1bcb-cc71-4b37-a1b5-0ae711a88c5e'></a>\n\nsezzle\n5G+\n\n## Unlimited 5G\n\nanywhere\n\nStarting at\n$29.99/mo.\n+ taxes and fees\n\n- Unlimited 5G data\n- Priority data on AT&T's nationwide network\n- Unlimited HD video streaming\n- Unlimited data, talk & text to Mexico & Canada\n- 10GB 5G mobile hotspot\n- Unlimited domestic talk and text\n- No contract, cancel anytime\n- No activation fees, no credit checks\n- Instant eSIM activation\n- Bring your current phone and number",
+      "type": "text"
+    },
+    {
+      "id": "3833283a-2448-4bb8-902f-4d06ec433cf8",
+      "grounding": {
+        "box": {
+          "bottom": 0.60160231590271,
+          "left": 0.7747390270233154,
+          "right": 0.9467318058013916,
+          "top": 0.2261999547481537
+        },
+        "page": 0
+      },
+      "markdown": "<a id='3833283a-2448-4bb8-902f-4d06ec433cf8'></a>\n\n9:41\n\nReview your loan terms\nCharges don't begin until you use your card, and you\ncan cancel before then.\n\n6 payments $203.82 per month\n\nPayment options\nYour order total is $1,194.92 Change\n\noption $1,194.92 due today: [ ] 1 payment\n\noption $298.73 biweekly: [ ]\nDue today $298.73 4 payments\n\nService fee Total\n$0.00 $1,194.92\n\noption $203.82 / month: [x]\nDue today $0.00 6 payments\n\nTotal interest* Total\n$28.00 $1,222.92",
+      "type": "text"
+    },
+    {
+      "id": "de1ea1db-1e60-434f-bcff-d070a6750bc8",
+      "grounding": {
+        "box": {
+          "bottom": 0.8195184469223022,
+          "left": 0.028777867555618286,
+          "right": 0.24836885929107666,
+          "top": 0.6223170757293701
+        },
+        "page": 0
+      },
+      "markdown": "<a id='de1ea1db-1e60-434f-bcff-d070a6750bc8'></a>\n\nPay-in-5\n\nExpanded short-term\ninstallment optionality to meet\nevolving consumer preferences",
+      "type": "text"
+    },
+    {
+      "id": "78e35c57-d780-43b0-9544-77478efacb35",
+      "grounding": {
+        "box": {
+          "bottom": 0.8181389570236206,
+          "left": 0.2676040530204773,
+          "right": 0.48851752281188965,
+          "top": 0.6109137535095215
+        },
+        "page": 0
+      },
+      "markdown": "<a id='78e35c57-d780-43b0-9544-77478efacb35'></a>\n\nVirtual Card\nin Canada¹\n\nFirst closed-end BNPL virtual\ncard in Canada, live with\nselect integrated merchants\nincluding JD Sports & SoftMoc",
+      "type": "text"
+    },
+    {
+      "id": "bfc7a810-1cd9-49a2-81e0-1abf8da0302c",
+      "grounding": {
+        "box": {
+          "bottom": 0.8168603181838989,
+          "left": 0.5096670985221863,
+          "right": 0.7297037243843079,
+          "top": 0.6125345230102539
+        },
+        "page": 0
+      },
+      "markdown": "<a id='bfc7a810-1cd9-49a2-81e0-1abf8da0302c'></a>\n\nSezzle\nMobile Plan¹\n\nOn AT&T's network, offering\na competitively priced\nunlimited wireless plan\nstarting at $29.99²",
+      "type": "text"
+    },
+    {
+      "id": "62be9619-e304-4ffb-955f-5001b01eb097",
+      "grounding": {
+        "box": {
+          "bottom": 0.8179473876953125,
+          "left": 0.7533872723579407,
+          "right": 0.9741067290306091,
+          "top": 0.6113626956939697
+        },
+        "page": 0
+      },
+      "markdown": "<a id='62be9619-e304-4ffb-955f-5001b01eb097'></a>\n\nEnhanced\nLong-Term Lending¹\n\nExpanding long-term lending³\ncapabilities across the entire\nBNPL product suite",
+      "type": "text"
+    },
+    {
+      "id": "422c5152-39eb-4c77-8d7e-50a97c11ff72",
+      "grounding": {
+        "box": {
+          "bottom": 0.8690763115882874,
+          "left": 0.20493954420089722,
+          "right": 0.7955424189567566,
+          "top": 0.8284094929695129
+        },
+        "page": 0
+      },
+      "markdown": "<a id='422c5152-39eb-4c77-8d7e-50a97c11ff72'></a>\n\n1 Launched in 2Q26. 2$29.99 starting price applies to Sezzle Anywhere members; rates may vary. 3 Length of loan and APR vary by user and merchant offering and are determined by Sezzle's long-term lending partner. Loan origination is subject to applicable licensing requirements.",
+      "type": "text"
+    },
+    {
+      "id": "16866c20-de88-402c-bcd8-39efbdfa2931",
+      "grounding": {
+        "box": {
+          "bottom": 0.8871970772743225,
+          "left": 0.00608178973197937,
+          "right": 0.15718825161457062,
+          "top": 0.8587514758110046
+        },
+        "page": 0
+      },
+      "markdown": "<a id='16866c20-de88-402c-bcd8-39efbdfa2931'></a>\n\nsezzle | 1Q26 Presentation",
+      "type": "text"
+    },
+    {
+      "id": "50abb5eb-c8bd-4c3d-a9b1-363c71343bcd",
+      "grounding": {
+        "box": {
+          "bottom": 0.8855869770050049,
+          "left": 0.9710608124732971,
+          "right": 0.9871131777763367,
+          "top": 0.8619567155838013
+        },
+        "page": 0
+      },
+      "markdown": "<a id='50abb5eb-c8bd-4c3d-a9b1-363c71343bcd'></a>\n\n6",
+      "type": "marginalia"
+    },
+    {
+      "id": "2d9ac6e1-5eca-4f01-880d-a3fe797c329d",
+      "grounding": {
+        "box": {
+          "bottom": 0.1934424638748169,
+          "left": 0.23358577489852905,
+          "right": 0.7680670619010925,
+          "top": 0.12002980709075928
+        },
+        "page": 1
+      },
+      "markdown": "<a id='2d9ac6e1-5eca-4f01-880d-a3fe797c329d'></a>\n\nAI-Driven Efficiency at Scale",
+      "type": "text"
+    },
+    {
+      "id": "436b8a6d-2c0c-48a9-adf2-39661793b5d7",
+      "grounding": {
+        "box": {
+          "bottom": 0.24934019148349762,
+          "left": 0.07012665271759033,
+          "right": 0.9323674440383911,
+          "top": 0.20706014335155487
+        },
+        "page": 1
+      },
+      "markdown": "<a id='436b8a6d-2c0c-48a9-adf2-39661793b5d7'></a>\n\nFrom underwriting to support, proprietary Al is driving operating leverage while enhancing the consumer experience",
+      "type": "text"
+    },
+    {
+      "id": "34a11c7f-df5c-4d85-a7af-884392eaa902",
+      "grounding": {
+        "box": {
+          "bottom": 0.8522607684135437,
+          "left": 0.03960466384887695,
+          "right": 0.44004422426223755,
+          "top": 0.2634231448173523
+        },
+        "page": 1
+      },
+      "markdown": "<a id='34a11c7f-df5c-4d85-a7af-884392eaa902'></a>\n\nConsumer-Facing AI Features\n<::Two mobile phone screens side-by-side, demonstrating AI features.\n\nLeft screen (AI Support Chatbot):\n- Phone display shows '12:00' at the top.\n- The screen content reads 'Meet our Chatbot'.\n- Below 'Chatbot', it says 'An easy and effective way to inquiry about your orders, claims or report fraud and problems with the app.'\n- At the bottom, there is a button that says 'Create your request'.\n- Below this phone screen, the text reads 'AI Support Chatbot' and 'Resolving 60–70% of chats without escalation'.\n\nRight screen (AI Shopping Assistant):\n- Phone display shows 'Discover' at the top.\n- The screen content features a purple and green star icon.\n- Below the icon, it says 'I'm here to help you make the most of your shopping experience!'\n- At the bottom, there is an input field that says 'What are you shopping for?'.\n- Below the input field, there is a navigation bar with icons and text: 'Shop', 'Discover', 'Orders', 'Virtual Card', 'Earn'.\n- Below this phone screen, the text reads 'AI Shopping Assistant (beta)' and 'Driving stronger click-to-order conversion'.\n: figure::> ",
+      "type": "figure"
+    },
+    {
+      "id": "5fcd57df-73f1-4b3f-b6c3-196b7274d1cb",
+      "grounding": {
+        "box": {
+          "bottom": 0.8534516096115112,
+          "left": 0.45741140842437744,
+          "right": 0.9830024242401123,
+          "top": 0.26377999782562256
+        },
+        "page": 1
+      },
+      "markdown": "<a id='5fcd57df-73f1-4b3f-b6c3-196b7274d1cb'></a>\n\n<::Internal AI Initiatives\n\nAI Chargeback Agent\nFaster review time, higher throughput\n\nLeveraging AI Coding Assistants Across Engineering\nFaster builds, shorter development cycles, rapid prototyping\n\nSezzle Codebox\nProprietary platform democratizing development across the organization\n\nSezzle Intelligence Assistant (SIA)\nIn-house BI & data intelligence platform for faster insights, deeper visibility\n\nSupport AutoQA Tool\nAutomated ticket scoring for compliance and retention insights\n\nSezzle Forge\nCentralized company knowledge hub powering faster decision-making\n: list of AI initiatives with descriptions and icons::>",
+      "type": "figure"
+    },
+    {
+      "id": "7eb461c3-1508-4869-b64d-0f8bcf49268c",
+      "grounding": {
+        "box": {
+          "bottom": 0.8871402144432068,
+          "left": 0.006110779941082001,
+          "right": 0.1568514108657837,
+          "top": 0.8587854504585266
+        },
+        "page": 1
+      },
+      "markdown": "<a id='7eb461c3-1508-4869-b64d-0f8bcf49268c'></a>\n\nsezzle | 1Q26 Presentation",
+      "type": "text"
+    },
+    {
+      "id": "d1e34b24-f31a-4620-98d3-0346568e560a",
+      "grounding": {
+        "box": {
+          "bottom": 0.8852142095565796,
+          "left": 0.9706834554672241,
+          "right": 0.987060546875,
+          "top": 0.8611332178115845
+        },
+        "page": 1
+      },
+      "markdown": "<a id='d1e34b24-f31a-4620-98d3-0346568e560a'></a>\n\n7",
+      "type": "marginalia"
+    }
+  ],
+  "markdown": "<a id='6d7a8dbf-27c4-4807-9820-a6deac8abc78'></a>\n\nDelivering More for Consumers\n\n<a id='f8c897b6-d328-4ac2-bdbb-679f9f7d69ef'></a>\n\n9:41\nPay with Sezzle at Checkout\n\noption Debit Card: [ ]\noption Credit Card: [ ]\noption Buy Now Pay Later with sezzle: [x]\n\n5 payments $20.00 today\nDue every 2 weeks. Change plan\n\n<::Payment schedule visualization:\n20% Today (circle with 20% filled)\n20% Week 2 (circle with 40% filled)\n20% Week 4 (circle with 60% filled)\n20% Week 6 (circle with 80% filled)\n20% Week 8 (circle with 100% filled)\n: chart::>\n\n<a id='3faf76de-c32d-48bb-83fc-30e8b4a17ed8'></a>\n\n18:24\nDone\n<::visual content::>\nsezzle\n\n.... 0782\n<::visual content::>\n\nFrom Sezzle\n\"Sezzle Canada Visa\" is ready for\nApple Pay.\n\n<a id='c29e1bcb-cc71-4b37-a1b5-0ae711a88c5e'></a>\n\nsezzle\n5G+\n\n## Unlimited 5G\n\nanywhere\n\nStarting at\n$29.99/mo.\n+ taxes and fees\n\n- Unlimited 5G data\n- Priority data on AT&T's nationwide network\n- Unlimited HD video streaming\n- Unlimited data, talk & text to Mexico & Canada\n- 10GB 5G mobile hotspot\n- Unlimited domestic talk and text\n- No contract, cancel anytime\n- No activation fees, no credit checks\n- Instant eSIM activation\n- Bring your current phone and number\n\n<a id='3833283a-2448-4bb8-902f-4d06ec433cf8'></a>\n\n9:41\n\nReview your loan terms\nCharges don't begin until you use your card, and you\ncan cancel before then.\n\n6 payments $203.82 per month\n\nPayment options\nYour order total is $1,194.92 Change\n\noption $1,194.92 due today: [ ] 1 payment\n\noption $298.73 biweekly: [ ]\nDue today $298.73 4 payments\n\nService fee Total\n$0.00 $1,194.92\n\noption $203.82 / month: [x]\nDue today $0.00 6 payments\n\nTotal interest* Total\n$28.00 $1,222.92\n\n<a id='de1ea1db-1e60-434f-bcff-d070a6750bc8'></a>\n\nPay-in-5\n\nExpanded short-term\ninstallment optionality to meet\nevolving consumer preferences\n\n<a id='78e35c57-d780-43b0-9544-77478efacb35'></a>\n\nVirtual Card\nin Canada¹\n\nFirst closed-end BNPL virtual\ncard in Canada, live with\nselect integrated merchants\nincluding JD Sports & SoftMoc\n\n<a id='bfc7a810-1cd9-49a2-81e0-1abf8da0302c'></a>\n\nSezzle\nMobile Plan¹\n\nOn AT&T's network, offering\na competitively priced\nunlimited wireless plan\nstarting at $29.99²\n\n<a id='62be9619-e304-4ffb-955f-5001b01eb097'></a>\n\nEnhanced\nLong-Term Lending¹\n\nExpanding long-term lending³\ncapabilities across the entire\nBNPL product suite\n\n<a id='422c5152-39eb-4c77-8d7e-50a97c11ff72'></a>\n\n1 Launched in 2Q26. 2$29.99 starting price applies to Sezzle Anywhere members; rates may vary. 3 Length of loan and APR vary by user and merchant offering and are determined by Sezzle's long-term lending partner. Loan origination is subject to applicable licensing requirements.\n\n<a id='16866c20-de88-402c-bcd8-39efbdfa2931'></a>\n\nsezzle | 1Q26 Presentation\n\n<a id='50abb5eb-c8bd-4c3d-a9b1-363c71343bcd'></a>\n\n6\n\n<!-- PAGE BREAK -->\n\n<a id='2d9ac6e1-5eca-4f01-880d-a3fe797c329d'></a>\n\nAI-Driven Efficiency at Scale\n\n<a id='436b8a6d-2c0c-48a9-adf2-39661793b5d7'></a>\n\nFrom underwriting to support, proprietary Al is driving operating leverage while enhancing the consumer experience\n\n<a id='34a11c7f-df5c-4d85-a7af-884392eaa902'></a>\n\nConsumer-Facing AI Features\n<::Two mobile phone screens side-by-side, demonstrating AI features.\n\nLeft screen (AI Support Chatbot):\n- Phone display shows '12:00' at the top.\n- The screen content reads 'Meet our Chatbot'.\n- Below 'Chatbot', it says 'An easy and effective way to inquiry about your orders, claims or report fraud and problems with the app.'\n- At the bottom, there is a button that says 'Create your request'.\n- Below this phone screen, the text reads 'AI Support Chatbot' and 'Resolving 60–70% of chats without escalation'.\n\nRight screen (AI Shopping Assistant):\n- Phone display shows 'Discover' at the top.\n- The screen content features a purple and green star icon.\n- Below the icon, it says 'I'm here to help you make the most of your shopping experience!'\n- At the bottom, there is an input field that says 'What are you shopping for?'.\n- Below the input field, there is a navigation bar with icons and text: 'Shop', 'Discover', 'Orders', 'Virtual Card', 'Earn'.\n- Below this phone screen, the text reads 'AI Shopping Assistant (beta)' and 'Driving stronger click-to-order conversion'.\n: figure::> \n\n<a id='5fcd57df-73f1-4b3f-b6c3-196b7274d1cb'></a>\n\n<::Internal AI Initiatives\n\nAI Chargeback Agent\nFaster review time, higher throughput\n\nLeveraging AI Coding Assistants Across Engineering\nFaster builds, shorter development cycles, rapid prototyping\n\nSezzle Codebox\nProprietary platform democratizing development across the organization\n\nSezzle Intelligence Assistant (SIA)\nIn-house BI & data intelligence platform for faster insights, deeper visibility\n\nSupport AutoQA Tool\nAutomated ticket scoring for compliance and retention insights\n\nSezzle Forge\nCentralized company knowledge hub powering faster decision-making\n: list of AI initiatives with descriptions and icons::>\n\n<a id='7eb461c3-1508-4869-b64d-0f8bcf49268c'></a>\n\nsezzle | 1Q26 Presentation\n\n<a id='d1e34b24-f31a-4620-98d3-0346568e560a'></a>\n\n7",
+  "metadata": {
+    "credit_usage": 6.0,
+    "duration_ms": 20473,
+    "filename": "test.pdf",
+    "job_id": "b3298b5f492e4d84bab6d3fb2228e4f0",
+    "org_id": "rpwb2ud88zmf",
+    "page_count": 2,
+    "version": "dpt-2-20260410",
+    "failed_pages": []
+  },
+  "splits": [
+    {
+      "chunks": [
+        "6d7a8dbf-27c4-4807-9820-a6deac8abc78",
+        "f8c897b6-d328-4ac2-bdbb-679f9f7d69ef",
+        "3faf76de-c32d-48bb-83fc-30e8b4a17ed8",
+        "c29e1bcb-cc71-4b37-a1b5-0ae711a88c5e",
+        "3833283a-2448-4bb8-902f-4d06ec433cf8",
+        "de1ea1db-1e60-434f-bcff-d070a6750bc8",
+        "78e35c57-d780-43b0-9544-77478efacb35",
+        "bfc7a810-1cd9-49a2-81e0-1abf8da0302c",
+        "62be9619-e304-4ffb-955f-5001b01eb097",
+        "422c5152-39eb-4c77-8d7e-50a97c11ff72",
+        "16866c20-de88-402c-bcd8-39efbdfa2931",
+        "50abb5eb-c8bd-4c3d-a9b1-363c71343bcd"
+      ],
+      "class_": "page",
+      "identifier": "page_0",
+      "markdown": "<a id='6d7a8dbf-27c4-4807-9820-a6deac8abc78'></a>\n\nDelivering More for Consumers\n\n<a id='f8c897b6-d328-4ac2-bdbb-679f9f7d69ef'></a>\n\n9:41\nPay with Sezzle at Checkout\n\noption Debit Card: [ ]\noption Credit Card: [ ]\noption Buy Now Pay Later with sezzle: [x]\n\n5 payments $20.00 today\nDue every 2 weeks. Change plan\n\n<::Payment schedule visualization:\n20% Today (circle with 20% filled)\n20% Week 2 (circle with 40% filled)\n20% Week 4 (circle with 60% filled)\n20% Week 6 (circle with 80% filled)\n20% Week 8 (circle with 100% filled)\n: chart::>\n\n<a id='3faf76de-c32d-48bb-83fc-30e8b4a17ed8'></a>\n\n18:24\nDone\n<::visual content::>\nsezzle\n\n.... 0782\n<::visual content::>\n\nFrom Sezzle\n\"Sezzle Canada Visa\" is ready for\nApple Pay.\n\n<a id='c29e1bcb-cc71-4b37-a1b5-0ae711a88c5e'></a>\n\nsezzle\n5G+\n\n## Unlimited 5G\n\nanywhere\n\nStarting at\n$29.99/mo.\n+ taxes and fees\n\n- Unlimited 5G data\n- Priority data on AT&T's nationwide network\n- Unlimited HD video streaming\n- Unlimited data, talk & text to Mexico & Canada\n- 10GB 5G mobile hotspot\n- Unlimited domestic talk and text\n- No contract, cancel anytime\n- No activation fees, no credit checks\n- Instant eSIM activation\n- Bring your current phone and number\n\n<a id='3833283a-2448-4bb8-902f-4d06ec433cf8'></a>\n\n9:41\n\nReview your loan terms\nCharges don't begin until you use your card, and you\ncan cancel before then.\n\n6 payments $203.82 per month\n\nPayment options\nYour order total is $1,194.92 Change\n\noption $1,194.92 due today: [ ] 1 payment\n\noption $298.73 biweekly: [ ]\nDue today $298.73 4 payments\n\nService fee Total\n$0.00 $1,194.92\n\noption $203.82 / month: [x]\nDue today $0.00 6 payments\n\nTotal interest* Total\n$28.00 $1,222.92\n\n<a id='de1ea1db-1e60-434f-bcff-d070a6750bc8'></a>\n\nPay-in-5\n\nExpanded short-term\ninstallment optionality to meet\nevolving consumer preferences\n\n<a id='78e35c57-d780-43b0-9544-77478efacb35'></a>\n\nVirtual Card\nin Canada¹\n\nFirst closed-end BNPL virtual\ncard in Canada, live with\nselect integrated merchants\nincluding JD Sports & SoftMoc\n\n<a id='bfc7a810-1cd9-49a2-81e0-1abf8da0302c'></a>\n\nSezzle\nMobile Plan¹\n\nOn AT&T's network, offering\na competitively priced\nunlimited wireless plan\nstarting at $29.99²\n\n<a id='62be9619-e304-4ffb-955f-5001b01eb097'></a>\n\nEnhanced\nLong-Term Lending¹\n\nExpanding long-term lending³\ncapabilities across the entire\nBNPL product suite\n\n<a id='422c5152-39eb-4c77-8d7e-50a97c11ff72'></a>\n\n1 Launched in 2Q26. 2$29.99 starting price applies to Sezzle Anywhere members; rates may vary. 3 Length of loan and APR vary by user and merchant offering and are determined by Sezzle's long-term lending partner. Loan origination is subject to applicable licensing requirements.\n\n<a id='16866c20-de88-402c-bcd8-39efbdfa2931'></a>\n\nsezzle | 1Q26 Presentation\n\n<a id='50abb5eb-c8bd-4c3d-a9b1-363c71343bcd'></a>\n\n6",
+      "pages": [
+        0
+      ],
+      "class": "page"
+    },
+    {
+      "chunks": [
+        "2d9ac6e1-5eca-4f01-880d-a3fe797c329d",
+        "436b8a6d-2c0c-48a9-adf2-39661793b5d7",
+        "34a11c7f-df5c-4d85-a7af-884392eaa902",
+        "5fcd57df-73f1-4b3f-b6c3-196b7274d1cb",
+        "7eb461c3-1508-4869-b64d-0f8bcf49268c",
+        "d1e34b24-f31a-4620-98d3-0346568e560a"
+      ],
+      "class_": "page",
+      "identifier": "page_1",
+      "markdown": "<a id='2d9ac6e1-5eca-4f01-880d-a3fe797c329d'></a>\n\nAI-Driven Efficiency at Scale\n\n<a id='436b8a6d-2c0c-48a9-adf2-39661793b5d7'></a>\n\nFrom underwriting to support, proprietary Al is driving operating leverage while enhancing the consumer experience\n\n<a id='34a11c7f-df5c-4d85-a7af-884392eaa902'></a>\n\nConsumer-Facing AI Features\n<::Two mobile phone screens side-by-side, demonstrating AI features.\n\nLeft screen (AI Support Chatbot):\n- Phone display shows '12:00' at the top.\n- The screen content reads 'Meet our Chatbot'.\n- Below 'Chatbot', it says 'An easy and effective way to inquiry about your orders, claims or report fraud and problems with the app.'\n- At the bottom, there is a button that says 'Create your request'.\n- Below this phone screen, the text reads 'AI Support Chatbot' and 'Resolving 60–70% of chats without escalation'.\n\nRight screen (AI Shopping Assistant):\n- Phone display shows 'Discover' at the top.\n- The screen content features a purple and green star icon.\n- Below the icon, it says 'I'm here to help you make the most of your shopping experience!'\n- At the bottom, there is an input field that says 'What are you shopping for?'.\n- Below the input field, there is a navigation bar with icons and text: 'Shop', 'Discover', 'Orders', 'Virtual Card', 'Earn'.\n- Below this phone screen, the text reads 'AI Shopping Assistant (beta)' and 'Driving stronger click-to-order conversion'.\n: figure::> \n\n<a id='5fcd57df-73f1-4b3f-b6c3-196b7274d1cb'></a>\n\n<::Internal AI Initiatives\n\nAI Chargeback Agent\nFaster review time, higher throughput\n\nLeveraging AI Coding Assistants Across Engineering\nFaster builds, shorter development cycles, rapid prototyping\n\nSezzle Codebox\nProprietary platform democratizing development across the organization\n\nSezzle Intelligence Assistant (SIA)\nIn-house BI & data intelligence platform for faster insights, deeper visibility\n\nSupport AutoQA Tool\nAutomated ticket scoring for compliance and retention insights\n\nSezzle Forge\nCentralized company knowledge hub powering faster decision-making\n: list of AI initiatives with descriptions and icons::>\n\n<a id='7eb461c3-1508-4869-b64d-0f8bcf49268c'></a>\n\nsezzle | 1Q26 Presentation\n\n<a id='d1e34b24-f31a-4620-98d3-0346568e560a'></a>\n\n7",
+      "pages": [
+        1
+      ],
+      "class": "page"
+    }
+  ],
+  "grounding": {
+    "6d7a8dbf-27c4-4807-9820-a6deac8abc78": {
+      "box": {
+        "bottom": 0.19718724489212036,
+        "left": 0.2102183997631073,
+        "right": 0.7932978868484497,
+        "top": 0.12740695476531982
+      },
+      "page": 0,
+      "type": "chunkText",
+      "confidence": 1.0,
+      "low_confidence_spans": []
+    },
+    "f8c897b6-d328-4ac2-bdbb-679f9f7d69ef": {
+      "box": {
+        "bottom": 0.598360538482666,
+        "left": 0.036958761513233185,
+        "right": 0.24458664655685425,
+        "top": 0.22554799914360046
+      },
+      "page": 0,
+      "type": "chunkFigure",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "3faf76de-c32d-48bb-83fc-30e8b4a17ed8": {
+      "box": {
+        "bottom": 0.6021471619606018,
+        "left": 0.28108054399490356,
+        "right": 0.4622872471809387,
+        "top": 0.22465501725673676
+      },
+      "page": 0,
+      "type": "chunkText",
+      "confidence": 0.97,
+      "low_confidence_spans": []
+    },
+    "c29e1bcb-cc71-4b37-a1b5-0ae711a88c5e": {
+      "box": {
+        "bottom": 0.6021104454994202,
+        "left": 0.5296061635017395,
+        "right": 0.701705276966095,
+        "top": 0.2257101982831955
+      },
+      "page": 0,
+      "type": "chunkText",
+      "confidence": 0.953,
+      "low_confidence_spans": []
+    },
+    "3833283a-2448-4bb8-902f-4d06ec433cf8": {
+      "box": {
+        "bottom": 0.60160231590271,
+        "left": 0.7747390270233154,
+        "right": 0.9467318058013916,
+        "top": 0.2261999547481537
+      },
+      "page": 0,
+      "type": "chunkText",
+      "confidence": 0.957,
+      "low_confidence_spans": []
+    },
+    "de1ea1db-1e60-434f-bcff-d070a6750bc8": {
+      "box": {
+        "bottom": 0.8195184469223022,
+        "left": 0.028777867555618286,
+        "right": 0.24836885929107666,
+        "top": 0.6223170757293701
+      },
+      "page": 0,
+      "type": "chunkText",
+      "confidence": 0.982,
+      "low_confidence_spans": []
+    },
+    "78e35c57-d780-43b0-9544-77478efacb35": {
+      "box": {
+        "bottom": 0.8181389570236206,
+        "left": 0.2676040530204773,
+        "right": 0.48851752281188965,
+        "top": 0.6109137535095215
+      },
+      "page": 0,
+      "type": "chunkText",
+      "confidence": 0.943,
+      "low_confidence_spans": [
+        {
+          "confidence": 0.943,
+          "span": [
+            12,
+            24
+          ],
+          "text": "\nin Canada¹\n"
+        }
+      ]
+    },
+    "bfc7a810-1cd9-49a2-81e0-1abf8da0302c": {
+      "box": {
+        "bottom": 0.8168603181838989,
+        "left": 0.5096670985221863,
+        "right": 0.7297037243843079,
+        "top": 0.6125345230102539
+      },
+      "page": 0,
+      "type": "chunkText",
+      "confidence": 0.996,
+      "low_confidence_spans": []
+    },
+    "62be9619-e304-4ffb-955f-5001b01eb097": {
+      "box": {
+        "bottom": 0.8179473876953125,
+        "left": 0.7533872723579407,
+        "right": 0.9741067290306091,
+        "top": 0.6113626956939697
+      },
+      "page": 0,
+      "type": "chunkText",
+      "confidence": 0.968,
+      "low_confidence_spans": []
+    },
+    "422c5152-39eb-4c77-8d7e-50a97c11ff72": {
+      "box": {
+        "bottom": 0.8690763115882874,
+        "left": 0.20493954420089722,
+        "right": 0.7955424189567566,
+        "top": 0.8284094929695129
+      },
+      "page": 0,
+      "type": "chunkText",
+      "confidence": 0.618,
+      "low_confidence_spans": [
+        {
+          "confidence": 0.618,
+          "span": [
+            19,
+            24
+          ],
+          "text": " 2$29"
+        }
+      ]
+    },
+    "16866c20-de88-402c-bcd8-39efbdfa2931": {
+      "box": {
+        "bottom": 0.8871970772743225,
+        "left": 0.00608178973197937,
+        "right": 0.15718825161457062,
+        "top": 0.8587514758110046
+      },
+      "page": 0,
+      "type": "chunkText",
+      "confidence": 1.0,
+      "low_confidence_spans": []
+    },
+    "50abb5eb-c8bd-4c3d-a9b1-363c71343bcd": {
+      "box": {
+        "bottom": 0.8855869770050049,
+        "left": 0.9710608124732971,
+        "right": 0.9871131777763367,
+        "top": 0.8619567155838013
+      },
+      "page": 0,
+      "type": "chunkMarginalia",
+      "confidence": 1.0,
+      "low_confidence_spans": []
+    },
+    "2d9ac6e1-5eca-4f01-880d-a3fe797c329d": {
+      "box": {
+        "bottom": 0.1934424638748169,
+        "left": 0.23358577489852905,
+        "right": 0.7680670619010925,
+        "top": 0.12002980709075928
+      },
+      "page": 1,
+      "type": "chunkText",
+      "confidence": 1.0,
+      "low_confidence_spans": []
+    },
+    "436b8a6d-2c0c-48a9-adf2-39661793b5d7": {
+      "box": {
+        "bottom": 0.24934019148349762,
+        "left": 0.07012665271759033,
+        "right": 0.9323674440383911,
+        "top": 0.20706014335155487
+      },
+      "page": 1,
+      "type": "chunkText",
+      "confidence": 1.0,
+      "low_confidence_spans": []
+    },
+    "34a11c7f-df5c-4d85-a7af-884392eaa902": {
+      "box": {
+        "bottom": 0.8522607684135437,
+        "left": 0.03960466384887695,
+        "right": 0.44004422426223755,
+        "top": 0.2634231448173523
+      },
+      "page": 1,
+      "type": "chunkFigure",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "5fcd57df-73f1-4b3f-b6c3-196b7274d1cb": {
+      "box": {
+        "bottom": 0.8534516096115112,
+        "left": 0.45741140842437744,
+        "right": 0.9830024242401123,
+        "top": 0.26377999782562256
+      },
+      "page": 1,
+      "type": "chunkFigure",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "7eb461c3-1508-4869-b64d-0f8bcf49268c": {
+      "box": {
+        "bottom": 0.8871402144432068,
+        "left": 0.006110779941082001,
+        "right": 0.1568514108657837,
+        "top": 0.8587854504585266
+      },
+      "page": 1,
+      "type": "chunkText",
+      "confidence": 1.0,
+      "low_confidence_spans": []
+    },
+    "d1e34b24-f31a-4620-98d3-0346568e560a": {
+      "box": {
+        "bottom": 0.8852142095565796,
+        "left": 0.9706834554672241,
+        "right": 0.987060546875,
+        "top": 0.8611332178115845
+      },
+      "page": 1,
+      "type": "chunkMarginalia",
+      "confidence": 0.999,
+      "low_confidence_spans": []
+    }
+  }
+}

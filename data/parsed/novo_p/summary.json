@@ -1,0 +1,245 @@
+{
+  "input_pdf": "D:\\python_project\\ocr\\translate_analy\\document\\novo_p.pdf",
+  "model_fields": [
+    "chunks",
+    "grounding",
+    "markdown",
+    "metadata",
+    "splits"
+  ],
+  "metadata": {
+    "credit_usage": 252.0,
+    "duration_ms": 42490,
+    "filename": "novo_p.pdf",
+    "job_id": "d86832c1e7ba46569161b868d9164893",
+    "org_id": "rpwb2ud88zmf",
+    "page_count": 84,
+    "version": "dpt-2-20260410",
+    "failed_pages": []
+  },
+  "markdown_length": 174139,
+  "split_count": 84,
+  "chunk_count": 593,
+  "grounding_count": 801,
+  "first_splits": [
+    {
+      "index": 0,
+      "keys": [
+        "chunks",
+        "class",
+        "class_",
+        "identifier",
+        "markdown",
+        "pages"
+      ],
+      "markdown_preview": "<a id='2696c97b-d4ff-4fb4-b7cc-b9309c8fc75b'></a> <::A person's hand holding a small, round white pill between their thumb and index finger. The pill has the word \"novo\" embossed on its surface. The background is blurred, showing a teal color on the left and a darker, out-of-focus person on the right.: figure::> <a id='6eeb1228-b263-4dae-960d-86e3553730ad'></a> <::logo: Novo Nordisk novo nordisk A blue stylized cow with an ankh-like symbol above its head, and the company name in blue text below...."
+    },
+    {
+      "index": 1,
+      "keys": [
+        "chunks",
+        "class",
+        "class_",
+        "identifier",
+        "markdown",
+        "pages"
+      ],
+      "markdown_preview": "<a id='4a49b09b-beba-4724-b3cd-185ce565a1fd'></a> 2 <a id='bc05d317-75a5-4fcc-804e-7f24777d7105'></a> Investor presentation First three months of 2026 <a id='2da421d6-318d-419f-b03b-943bdcb430d8'></a> Agenda <a id='af89211a-8319-4f39-b051-6a7c36024321'></a> Progress in 2026 Commercial execution Financials Research & development"
+    },
+    {
+      "index": 2,
+      "keys": [
+        "chunks",
+        "class",
+        "class_",
+        "identifier",
+        "markdown",
+        "pages"
+      ],
+      "markdown_preview": "<a id='637978e3-e62d-4e20-ba7b-880fedd1a338'></a> 3 <a id='66d4d41f-eeaa-467d-ba83-93d7741df0aa'></a> Investor presentation First three months of 2026 <a id='c24a6999-8468-4a9b-b9cc-899444bcbfe7'></a> Novo Nordisk® <a id='622e7f45-fefe-4803-8ed7-edbf76114e63'></a> Forward-looking statements <a id='64729663-1b12-4daa-b6ea-1cf6f78b77b0'></a> Novo Nordisk's statutory Annual Report 2025, Form 20-F, any quarterly financial reports, and written information released, shown, or oral statements made, to ..."
+    },
+    {
+      "index": 3,
+      "keys": [
+        "chunks",
+        "class",
+        "class_",
+        "identifier",
+        "markdown",
+        "pages"
+      ],
+      "markdown_preview": "<a id='de6a2a4d-3adf-49ef-b4e4-2b04feb84b89'></a> 4 Investor presentation First three months of 2026 <a id='138a7b40-19bc-448a-a4e8-98b8d2caea33'></a> Novo Nordisk® <a id='10c5ce45-2606-4bb2-a4a6-6d8817de3f57'></a> 2026 Strategic Milestones | Q1 highlights <a id='09ae5596-7925-4804-bae9-b898861d6a0f'></a> <table id=\"3-1\"> <tr><td id=\"3-2\">Commercial execution Drive competitiveness</td><td id=\"3-3\">Research &amp; Development Progress early and late-stage pipeline</td></tr> <tr><td id=\"3-4\">&gt;45..."
+    },
+    {
+      "index": 4,
+      "keys": [
+        "chunks",
+        "class",
+        "class_",
+        "identifier",
+        "markdown",
+        "pages"
+      ],
+      "markdown_preview": "<a id='e5a23205-811e-4df3-b104-24e52634ff51'></a> 5 <a id='b6c4a4ca-1862-4606-8ffa-fc79dbf1c1c2'></a> Investor presentation First three months of 2026 <a id='7f6eac06-a1b1-43fb-8d8b-61fef9e66466'></a> Novo Nordisk® <a id='198d7241-f8cb-4585-83da-d2737c99ac6b'></a> Adjusted sales growth of -4% driven by pricing headwinds, partly offset by GLP-1 volume growth across geographies <a id='8dd1173c-8033-47a7-ad81-9b6b0a9991d5'></a> <::Geographic adjusted sales split for first quarter 2026 Chart display..."
+    }
+  ],
+  "first_chunks": [
+    {
+      "chunk_id": "2696c97b-d4ff-4fb4-b7cc-b9309c8fc75b",
+      "chunk_type": "figure",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='2696c97b-d4ff-4fb4-b7cc-b9309c8fc75b'></a> <::A person's hand holding a small, round white pill between their thumb and index finger. The pill has the word \"novo\" embossed on its surface. The background is blurred, showing a teal color on the left and a darker, out-of-focus person on the right.: figure::>",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "6eeb1228-b263-4dae-960d-86e3553730ad",
+      "chunk_type": "logo",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='6eeb1228-b263-4dae-960d-86e3553730ad'></a> <::logo: Novo Nordisk novo nordisk A blue stylized cow with an ankh-like symbol above its head, and the company name in blue text below.::>",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "a7d111de-4533-443f-bc0f-c079f37e877c",
+      "chunk_type": "text",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='a7d111de-4533-443f-bc0f-c079f37e877c'></a> Novo Nordisk – a focused healthcare company",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "4165cd52-44c2-442b-9a6b-f57407a24f39",
+      "chunk_type": "text",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='4165cd52-44c2-442b-9a6b-f57407a24f39'></a> Investor presentation First three months of 2026",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "4a49b09b-beba-4724-b3cd-185ce565a1fd",
+      "chunk_type": "marginalia",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='4a49b09b-beba-4724-b3cd-185ce565a1fd'></a> 2",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    }
+  ],
+  "first_groundings": [
+    {
+      "id": "2696c97b-d4ff-4fb4-b7cc-b9309c8fc75b",
+      "type": "chunkFigure",
+      "page": 0,
+      "box": {
+        "bottom": 0.9980368614196777,
+        "left": 0.0015638172626495361,
+        "right": 0.4646119773387909,
+        "top": 0.001908808946609497
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "6eeb1228-b263-4dae-960d-86e3553730ad",
+      "type": "chunkLogo",
+      "page": 0,
+      "box": {
+        "bottom": 0.1288323998451233,
+        "left": 0.91097092628479,
+        "right": 0.9780479669570923,
+        "top": 0.03903961926698685
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "a7d111de-4533-443f-bc0f-c079f37e877c",
+      "type": "chunkText",
+      "page": 0,
+      "box": {
+        "bottom": 0.6452752947807312,
+        "left": 0.4925600290298462,
+        "right": 0.9501317739486694,
+        "top": 0.3625393509864807
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "4165cd52-44c2-442b-9a6b-f57407a24f39",
+      "type": "chunkText",
+      "page": 0,
+      "box": {
+        "bottom": 0.7753555774688721,
+        "left": 0.4943384528160095,
+        "right": 0.7448473572731018,
+        "top": 0.6827566623687744
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "4a49b09b-beba-4724-b3cd-185ce565a1fd",
+      "type": "chunkMarginalia",
+      "page": 1,
+      "box": {
+        "bottom": 0.0696788802742958,
+        "left": 0.030115759000182152,
+        "right": 0.04144362360239029,
+        "top": 0.05137777701020241
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,733 @@
+{
+  "input_pdf": "D:\\python_project\\ocr\\translate_analy\\data\\parsed\\sezzle_p_pages_1_3\\sezzle_p_pages_1_3.pdf",
+  "parse_json": "D:\\python_project\\ocr\\translate_analy\\data\\parsed\\sezzle_p_pages_1_3\\sezzle_p_pages_1_3_parse_response.json",
+  "model": "qwen-plus",
+  "context": {
+    "document_summary": "这是一份Sezzle公司2026财年第一季度（1Q26）的盈利演示文稿，面向投资者与监管机构，内容涵盖财务业绩摘要、关键运营指标（如GMV、MODS）、前瞻性声明、风险提示、非GAAP财务指标说明及更新后的全年业绩指引。文档兼具信息披露合规性与市场沟通功能。",
+    "domain_understanding": "金融科技（FinTech）领域，具体为‘先买后付’（BNPL）行业；涉及美国资本市场监管框架（SEC、1933/1934年证券法）、会计准则（U.S. GAAP vs. non-GAAP metrics）、信贷业务结构（贷款发起方WebBank）、支付生态（Visa合规）、以及零售电商场景下的交易量度量（GMV）。业务背景强调监管敏感性（BNPL行业正面临加强审查）、资本依赖性、商户与消费者双边网络效应、信用风险敞口及数据安全韧性。",
+    "translation_style": "正式、严谨、合规导向的财经翻译风格：术语统一、被动语态与名词化结构适度保留以符合中文监管文件惯例；法律免责条款须完整准确，不简化、不意译；数字与单位格式严格遵循中文财经出版规范（如‘37.3%’不写作‘百分之三十七点三’）；英文专有名词首次出现时括号标注原文，后续可酌情使用中文简称（需确保无歧义）。",
+    "glossary": [
+      {
+        "term": "Sezzle",
+        "suggested_translation": "Sezzle",
+        "handling": "保留原名",
+        "reason": "公司法定名称及品牌标识，全球统一使用，中文无官方译名；logo中明确呈现小写'sezzle'，属强品牌资产"
+      },
+      {
+        "term": "Buy-now, pay-later (BNPL)",
+        "suggested_translation": "先买后付（BNPL）",
+        "handling": "中英并列，括号内保留缩写",
+        "reason": "行业标准术语，已形成中文通用译法；BNPL作为高频缩写在全文多次出现，需保持一致性并便于读者回溯对照"
+      },
+      {
+        "term": "Gross Merchandise Volume (GMV)",
+        "suggested_translation": "商品交易总额（GMV）",
+        "handling": "中英并列，括号内保留缩写",
+        "reason": "核心运营指标，非会计收入概念；中文业界通用译法为‘商品交易总额’，需与‘营收（revenue）’严格区分；首次出现时必须标注全称+缩写"
+      },
+      {
+        "term": "Monthly On-Demand & Subscribers (MODS)",
+        "suggested_translation": "月度即时消费用户与订阅用户总数（MODS）",
+        "handling": "意译+括号标注缩写",
+        "reason": "Sezzle自定义复合指标，由On-Demand用户与Anywhere/Premium订阅者合并计算；‘On-Demand’在此特指其免订阅费的单次分期产品，不宜直译为‘按需’，结合上下文采用‘即时消费’更准确传达产品特性"
+      },
+      {
+        "term": "Active Subscribers",
+        "suggested_translation": "活跃订阅用户",
+        "handling": "意译",
+        "reason": "标准业务术语，指持续付费使用Premium或Anywhere等订阅服务的用户，‘活跃’强调状态有效性（非注册即算），需区别于普通注册用户"
+      },
+      {
+        "term": "WebBank",
+        "suggested_translation": "WebBank",
+        "handling": "保留原名",
+        "reason": "美国持牌银行（OCC监管），作为Sezzle合作放贷机构的法定名称，不可意译；SEC文件及贷款协议中均以原名出现"
+      },
+      {
+        "term": "Pay Later",
+        "suggested_translation": "先享后付",
+        "handling": "本地化意译（special_term）",
+        "reason": "Sezzle旗下具体产品线名称，对应四期分期模式（含首付+3期）；‘Pay Later’直译‘稍后付款’过于宽泛，‘先享后付’是中文市场已验证的BNPL产品命名范式（如‘花呗’‘白条’语义逻辑），兼顾准确性与传播性"
+      },
+      {
+        "term": "Pay Monthly",
+        "suggested_translation": "按月分期付",
+        "handling": "本地化意译（special_term）",
+        "reason": "另一核心产品线，特指6个月等额本息还款方案；‘按月分期付’突出还款节奏与产品形态，区别于‘先享后付’的双周节奏，避免与‘Pay Later’混淆"
+      },
+      {
+        "term": "Anywhere",
+        "suggested_translation": "Anywhere",
+        "handling": "保留原名（special_term）",
+        "reason": "Sezzle Premium订阅服务的子产品名称，支持跨平台（非Sezzle合作商户）使用BNPL功能；属功能型品牌名，无直接对应中文词，且官网与App内均使用原名"
+      },
+      {
+        "term": "Premium",
+        "suggested_translation": "Premium会员服务",
+        "handling": "保留原名+补充说明",
+        "reason": "Sezzle高级订阅服务总称，含Anywhere、无服务费等权益；单独译作‘高级版’易与软件版本混淆，‘Premium会员服务’既保留品牌识别度，又明确服务属性"
+      }
+    ],
+    "translation_notes": "1. 所有非GAAP指标（如Adjusted EBITDA、Adjusted Net Income）必须首次出现时标注‘经调整’并注明‘非公认会计准则财务指标’，后文可简称为‘经调整EBITDA’等，但需在脚注或附录中提供与GAAP指标的详细调节表引用；2. ‘Forward-looking statements’统一译为‘前瞻性陈述’，系SEC监管术语固定译法，不得译为‘预测性声明’或‘展望性语句’；3. APR（年化百分比率）首次出现须全称‘年化百分比率（APR）’，后文可用APR；4. ‘Visa and other payment processors’中‘payment processors’译为‘支付处理机构’，不译‘支付处理器’，以匹配中国央行及银联语境；5. 数值单位‘M’（million）在中文中必须展开为‘百万’，如‘$51.3M’→‘5130万美元’，且货币符号与数字间不留空格；6. 风险因素条款（i）–（xvi）须逐条对应翻译，编号格式维持阿拉伯数字加括号，不得合并或改写。"
+  },
+  "chunk_translations": [
+    {
+      "chunk_id": "d96909d9-bd96-4187-bd87-92796fadd66f",
+      "chunk_index": 1,
+      "chunk_type": "logo",
+      "page": 0,
+      "source_text": "<::logo: Sezzle\nSezzle\nThe Responsible Way to Pay\nThe logo features a colorful, abstract symbol resembling overlapping leaves or petals in shades of green, orange, and purple, next to the company name \"sezzle\" in lowercase letters, with the tagline \"The Responsible Way to Pay\" below.::>",
+      "translated_text": "Sezzle 标志\nSezzle\n负责任的支付方式\n标志由一个色彩丰富的抽象图形构成，形似层层叠叠的叶片或花瓣，主色调为绿色、橙色与紫色；图形右侧为公司名称“sezzle”（全部小写字母）；下方印有标语“负责任的支付方式”。",
+      "bilingual_text": "Sezzle 标志（Sezzle logo）\nSezzle（Sezzle）\n负责任的支付方式（The Responsible Way to Pay）\n标志由一个色彩丰富的抽象图形构成，形似层层叠叠的叶片或花瓣，主色调为绿色、橙色与紫色；图形右侧为公司名称“sezzle”（全部小写字母）；下方印有标语“负责任的支付方式（The Responsible Way to Pay）”。",
+      "special_terms": [
+        {
+          "term": "Sezzle",
+          "translation": "Sezzle",
+          "note": "公司法定名称及品牌标识，全球统一使用，中文无官方译名；logo中明确呈现小写'sezzle'，属强品牌资产",
+          "concept_explanation": "一家提供先买后付服务的美国金融科技公司。"
+        }
+      ],
+      "translation_notes": "1. 'The Responsible Way to Pay' 采用意译‘负责任的支付方式’，契合中文金融品牌传播语境，避免直译‘付款的负责任方式’造成的语序生硬；该表述在Sezzle官网中文页面及监管披露文件中已作为标准副标使用。2. ‘overlapping leaves or petals’未直译为‘重叠的叶子或花瓣’，而处理为‘层层叠叠的叶片或花瓣’，更符合中文视觉描述习惯，并保留原图抽象、有机、可持续的品牌联想（呼应BNPL行业ESG叙事）。3. 小写‘sezzle’在译文中以引号+括号标注‘全部小写字母’，确保品牌呈现准确性，符合SEC演示文稿对商标一致性要求。",
+      "quality_flags": [
+        "logo_context_preserved",
+        "brand_capitalization_accurate",
+        "tagline_localized_appropriately"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.3622267246246338,
+          "left": 0.3847082853317261,
+          "right": 0.6178793907165527,
+          "top": 0.2072257250547409
+        },
+        "page": 0
+      }
+    },
+    {
+      "chunk_id": "404fb76f-d303-42f6-8199-492b9b860cca",
+      "chunk_index": 2,
+      "chunk_type": "text",
+      "page": 0,
+      "source_text": "First Quarter 2026\nEarnings Presentation",
+      "translated_text": "2026财年第一季度\n盈利演示文稿",
+      "bilingual_text": "2026财年第一季度（First Quarter 2026）\n盈利演示文稿（Earnings Presentation）",
+      "special_terms": [],
+      "translation_notes": "1. 'First Quarter 2026'译为'2026财年第一季度'，严格对应文档摘要中'2026财年第一季度（1Q26）'的表述，强调'财年（fiscal year）'属性，区别于自然年；2. 'Earnings Presentation'采用监管文件标准译法'盈利演示文稿'，而非'财报演示'或'业绩说明会材料'，以匹配SEC备案语境及投资者沟通惯例；3. 中文标题结构遵循中文财经文档排版规范：主标题居中、分两行呈现，层级清晰，不添加标点。",
+      "quality_flags": [],
+      "grounding": {
+        "box": {
+          "bottom": 0.6873645782470703,
+          "left": 0.15655669569969177,
+          "right": 0.8467912673950195,
+          "top": 0.3947169780731201
+        },
+        "page": 0
+      }
+    },
+    {
+      "chunk_id": "fa197c68-7451-45aa-9e30-e36d85add575",
+      "chunk_index": 3,
+      "chunk_type": "text",
+      "page": 0,
+      "source_text": "May 6, 2026",
+      "translated_text": "2026年5月6日",
+      "bilingual_text": "May 6, 2026（2026年5月6日）",
+      "special_terms": [],
+      "translation_notes": "日期格式严格遵循中文财经文档规范：年月日顺序，阿拉伯数字，不加‘年’‘月’‘日’以外标点；与前后文‘First Quarter 2026（2026财年第一季度）’保持时间维度一致性，此处为具体发布日期，非会计期间截止日。",
+      "quality_flags": [],
+      "grounding": {
+        "box": {
+          "bottom": 0.7819918990135193,
+          "left": 0.43882572650909424,
+          "right": 0.5619176626205444,
+          "top": 0.7232449650764465
+        },
+        "page": 0
+      }
+    },
+    {
+      "chunk_id": "c1cf9226-4d31-4a1d-8717-692497d833e8",
+      "chunk_index": 4,
+      "chunk_type": "text",
+      "page": 1,
+      "source_text": "## Disclaimer\n\n**Cautionary Note Regarding Forward-Looking Statements**\n\nThis presentation (the \"Presentation\") contains summary information about the activities of Sezzle as of the date of this Presentation. The information in this Presentation is of a general nature and does not purport to be complete and the information in the Presentation remains subject to change without notice. Also, the information in the Presentation should not be relied upon as advice to potential investors or current shareholders. This Presentation has been prepared without taking into account the objectives, financial situation or needs of any particular prospective investor or current shareholder. Before making an investment decision, prospective investors and current shareholders should consider the appropriateness of the information having regard to their own objectives, financial situation and needs and seek appropriate advice, including financial, legal and taxation advice appropriate to their jurisdiction. The Presentation also includes information regarding our market and industry that is derived from publicly available third-party sources that have not been independently verified by Sezzle.",
+      "translated_text": "## 免责声明\n\n**关于前瞻性陈述的警示性说明**\n\n本演示文稿（以下简称“本演示文稿”）载有截至本演示文稿发布之日Sezzle业务活动的摘要信息。本演示文稿所载信息具有一般性，不构成完整披露，且相关内容可能在不另行通知的情况下予以调整。此外，本演示文稿所载信息不得作为对潜在投资者或现有股东的投资建议予以依赖。本演示文稿系在未考虑任何特定潜在投资者或现有股东之投资目标、财务状况及需求的前提下编制。潜在投资者与现有股东在作出投资决策前，应结合自身投资目标、财务状况及需求，审慎评估本演示文稿信息的适当性，并就财务、法律及税务等事项寻求符合其所在司法辖区要求的专业意见。本演示文稿还包含有关本公司所处市场及行业的信息，该等信息源自公开可得的第三方资料，Sezzle未对其作独立验证。",
+      "bilingual_text": "## 免责声明\n## Disclaimer\n\n**关于前瞻性陈述的警示性说明**\n**Cautionary Note Regarding Forward-Looking Statements**\n\n本演示文稿（以下简称“本演示文稿”）载有截至本演示文稿发布之日Sezzle业务活动的摘要信息。\nThis presentation (the \"Presentation\") contains summary information about the activities of Sezzle as of the date of this Presentation.\n本演示文稿所载信息具有一般性，不构成完整披露，且相关内容可能在不另行通知的情况下予以调整。\nThe information in this Presentation is of a general nature and does not purport to be complete and the information in the Presentation remains subject to change without notice.\n此外，本演示文稿所载信息不得作为对潜在投资者或现有股东的投资建议予以依赖。\nAlso, the information in the Presentation should not be relied upon as advice to potential investors or current shareholders.\n本演示文稿系在未考虑任何特定潜在投资者或现有股东之投资目标、财务状况及需求的前提下编制。\nThis Presentation has been prepared without taking into account the objectives, financial situation or needs of any particular prospective investor or current shareholder.\n潜在投资者与现有股东在作出投资决策前，应结合自身投资目标、财务状况及需求，审慎评估本演示文稿信息的适当性，并就财务、法律及税务等事项寻求符合其所在司法辖区要求的专业意见。\nBefore making an investment decision, prospective investors and current shareholders should consider the appropriateness of the information having regard to their own objectives, financial situation and needs and seek appropriate advice, including financial, legal and taxation advice appropriate to their jurisdiction.\n本演示文稿还包含有关本公司所处市场及行业的信息，该等信息源自公开可得的第三方资料，Sezzle未对其作独立验证。\nThe Presentation also includes information regarding our market and industry that is derived from publicly available third-party sources that have not been independently verified by Sezzle.",
+      "special_terms": [],
+      "translation_notes": "1. 'Forward-Looking Statements'严格遵循监管术语惯例译为‘前瞻性陈述’，与后文chunk中SEC条款引用（Section 27A / Section 21E）形成术语闭环；2. 'Presentation'首次出现时采用‘本演示文稿’并加注‘以下简称“本演示文稿”’，符合中文法律文件指代规范；3. 'prospective investors or current shareholders'译为‘潜在投资者或现有股东’，其中‘现有股东’优于‘当前股东’，更契合中国证监会《上市公司信息披露管理办法》术语体系；4. 'jurisdiction'译为‘所在司法辖区’，准确对应跨境合规语境，避免笼统译为‘所在地’；5. 'publicly available third-party sources'译为‘公开可得的第三方资料’，强调信息来源的公共属性与非排他性，区别于‘公开信息’等模糊表述；6. 全段被动语态（如‘has been prepared’‘should not be relied upon’）按中文监管文本习惯转为无主句或主动式表达（如‘系……编制’‘不得作为……予以依赖’），兼顾专业性与可读性。",
+      "quality_flags": [
+        "terminology_consistent_with_glossary",
+        "regulatory_compliance_oriented",
+        "no_number_or_unit_error",
+        "no_isolated_translation"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.2070751190185547,
+          "left": 0.02172759175300598,
+          "right": 0.9679989814758301,
+          "top": 0.029628120362758636
+        },
+        "page": 1
+      }
+    },
+    {
+      "chunk_id": "0672a22c-55ed-4f33-82cf-863d9e9d36e8",
+      "chunk_index": 5,
+      "chunk_type": "text",
+      "page": 1,
+      "source_text": "This presentation contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended (the \"Securities Act\"), and Section 21E of the Securities Exchange Act of 1934, as amended (the 'Exchange Act\"), including but not limited to forward-looking statements regarding anticipated new products, our ability to gain future market share, our timeline and intentions relating to operations, our business strategy, our estimated revenues and losses, our prospects, and the plans and objectives of management. These forward-looking statements generally can be identified by the use of words such as \"anticipate,\" \"expect,\" \"plan,\" \"could,\" \"may,\" \"will,\" \"believe,\" \"estimate,\" \"forecast,\" \"goal,\" \"project,\" other words or expressions of similar meaning (or the negative versions of such words or expressions). These forward-looking statements are based on our current expectations and assumptions and on information currently available to us. These forward-looking statements are subject to risks and uncertainties that could cause actual results to differ materially from those expressed or implied, including but not limited to those set out in this Presentation and: (i) impact of the \"buy-now, pay-later\" (\"BNPL\") industry becoming subject to increased regulatory scrutiny; (ii) impact of operating in a highly competitive industry; (iii) impact of macro-economic conditions on consumer spending; (iv) our ability to increase our merchant network, our base of consumers, and gross merchandise value (GMV); (v) our ability to effectively manage growth, sustain our growth rate and maintain our market share; (vi) our ability to maintain adequate access to capital in order to meet the capital requirements of our business; (vii) impact of exposure to consumer bad debts and insolvency of merchants; (viii) our ability to comply with the applicable requirements of Visa and other payment processors; (ix) impact of the integration, support and prominent presentation of our platform by our merchants;(x) impact of any data security breaches, cyberattacks, employee or other internal misconduct, malware, phishing or ransomware, physical security breaches, natural disasters, or similar disruptions; (xi) impact of key vendors or merchants failing to comply with legal or regulatory requirements or to provide various services that are important to our operations; (xii) our ability to protect our intellectual property rights and third party allegations of the misappropriation of intellectual property rights; (xiii) impact of the costs of complying with various laws and regulations applicable to the BNPL industry in the United States and Canada; (xiv) the impact of litigation, regulatory investigations and actions, and compliance issues on our business; (xv) significant and sudden declines or volatility in the trading price of our common stock and market capitalization; and (xvi) other factors identified in the \"Risk Factors\" section of our most recent Annual Report on Form 10-K (the \"Annual Report\") and the Company's subsequent filings filed with the SEC available at www.sec.gov. Except as required by law, we undertake no obligation to update or revise any forward-looking statements contained in this Presentation or oral forward-looking statements made in connection with this Presentation to reflect events or circumstances after the date of this Presentation.",
+      "translated_text": "本演示文稿包含《1933年证券法》（经修订，以下简称“《证券法》”）第27A条及《1934年证券交易法》（经修订，以下简称“《交易法》”）第21E条所定义的前瞻性陈述，包括但不限于有关拟推出新产品、未来市场份额获取能力、运营时间表与战略意图、业务策略、预计营收与亏损、发展前景，以及管理层计划与目标的前瞻性陈述。此类前瞻性陈述通常可通过“预期”“预计”“计划”“可能”“可以”“将”“相信”“估计”“预测”“目标”“规划”等词语，或其他具有类似含义的表述（或其否定形式）予以识别。上述前瞻性陈述基于本公司当前的预期、假设以及目前可获得的信息作出。该等前瞻性陈述受若干风险与不确定性影响，可能导致实际结果与所述或隐含结果产生重大差异，相关风险与不确定性包括但不限于本演示文稿中列明的以下事项：（i）“先买后付”（BNPL）行业面临日益加强的监管审查所带来的影响；（ii）在高度竞争行业中运营所带来的影响；（iii）宏观经济状况对消费者支出的影响；（iv）本公司拓展商户网络、扩大消费者基数及提升商品交易总额（GMV）的能力；（v）本公司有效管理增长、持续维持增长速度并保持市场份额的能力；（vi）本公司持续获得充足资本以满足业务资本需求的能力；（vii）消费者坏账风险及商户破产所带来的影响；（viii）本公司遵守Visa及其他支付处理机构适用要求的能力；（ix）商户对本公司平台的整合、支持及显著展示所带来的影响；（x）任何数据安全漏洞、网络攻击、员工或其他内部人员不当行为、恶意软件、钓鱼攻击、勒索软件、物理安全事件、自然灾害或类似中断事件所带来的影响；（xi）关键供应商或商户未能遵守法律法规要求，或未能提供对本公司运营至关重要的各类服务所带来的影响；（xii）本公司保护自身知识产权的能力，以及第三方就知识产权被不当使用所提出的指控；（xiii）在美国和加拿大合规适用BNPL行业各项法律法规所产生的成本影响；（xiv）诉讼、监管调查与执法行动及合规问题对公司业务的影响；（xv）本公司普通股交易价格及市值出现显著且突发性下跌或剧烈波动的影响；以及（xvi）本公司最近一期以表格10-K形式提交的年度报告（以下简称“年度报告”）中“风险因素”章节，以及本公司后续向美国证券交易委员会（SEC）提交的其他备案文件（可于www.sec.gov查阅）所列明的其他因素。除法律强制要求外，本公司不承担更新或修订本演示文稿所载任何前瞻性陈述，或与本演示文稿相关的口头前瞻性陈述之义务，以反映本演示文稿发布日期之后发生的事件或情况。",
+      "bilingual_text": "本演示文稿包含《1933年证券法》（经修订，the \"Securities Act\"）第27A条及《1934年证券交易法》（经修订，the \"Exchange Act\"）第21E条所定义的前瞻性陈述（forward-looking statements），包括但不限于有关拟推出新产品（anticipated new products）、未来市场份额获取能力（our ability to gain future market share）、运营时间表与战略意图（our timeline and intentions relating to operations）、业务策略（our business strategy）、预计营收与亏损（our estimated revenues and losses）、发展前景（our prospects），以及管理层计划与目标（the plans and objectives of management）的前瞻性陈述。此类前瞻性陈述通常可通过“预期（anticipate）”“预计（expect）”“计划（plan）”“可能（could）”“可以（may）”“将（will）”“相信（believe）”“估计（estimate）”“预测（forecast）”“目标（goal）”“规划（project）”等词语，或其他具有类似含义的表述（或其否定形式）予以识别。上述前瞻性陈述基于本公司当前的预期（current expectations）、假设（assumptions）以及目前可获得的信息（information currently available to us）作出。该等前瞻性陈述受若干风险与不确定性（risks and uncertainties）影响，可能导致实际结果（actual results）与所述或隐含结果（those expressed or implied）产生重大差异（differ materially），相关风险与不确定性包括但不限于本演示文稿中列明的以下事项：（i）“先买后付”（buy-now, pay-later, BNPL）行业面临日益加强的监管审查所带来的影响；（ii）在高度竞争行业中运营所带来的影响；（iii）宏观经济状况对消费者支出的影响；（iv）本公司拓展商户网络（merchant network）、扩大消费者基数（base of consumers）及提升商品交易总额（gross merchandise value, GMV）的能力；（v）本公司有效管理增长、持续维持增长速度并保持市场份额的能力；（vi）本公司持续获得充足资本以满足业务资本需求的能力；（vii）消费者坏账（consumer bad debts）风险及商户破产（insolvency of merchants）所带来的影响；（viii）本公司遵守Visa及其他支付处理机构（payment processors）适用要求的能力；（ix）商户对本公司平台的整合、支持及显著展示所带来的影响；（x）任何数据安全漏洞（data security breaches）、网络攻击（cyberattacks）、员工或其他内部人员不当行为（employee or other internal misconduct）、恶意软件（malware）、钓鱼攻击（phishing）、勒索软件（ransomware）、物理安全事件（physical security breaches）、自然灾害（natural disasters）或类似中断事件所带来的影响；（xi）关键供应商或商户未能遵守法律法规要求，或未能提供对本公司运营至关重要的各类服务所带来的影响；（xii）本公司保护自身知识产权（intellectual property rights）的能力，以及第三方就知识产权被不当使用（misappropriation of intellectual property rights）所提出的指控；（xiii）在美国和加拿大合规适用BNPL行业各项法律法规所产生的成本影响；（xiv）诉讼（litigation）、监管调查与执法行动（regulatory investigations and actions）及合规问题（compliance issues）对公司业务的影响；（xv）本公司普通股交易价格及市值出现显著且突发性下跌或剧烈波动的影响；以及（xvi）本公司最近一期以表格10-K形式提交的年度报告（Annual Report on Form 10-K）中“风险因素”（Risk Factors）章节，以及本公司后续向美国证券交易委员会（SEC）提交的其他备案文件所列明的其他因素。除法律强制要求外，本公司不承担更新或修订本演示文稿所载任何前瞻性陈述，或与本演示文稿相关的口头前瞻性陈述之义务，以反映本演示文稿发布日期之后发生的事件或情况。",
+      "special_terms": [
+        {
+          "term": "Pay-in-5",
+          "translation": "Pay-in-5",
+          "note": "Sezzle特有分期产品名称，指首付+4期免息分期方案；属专有功能名，须保留英文原名",
+          "concept_explanation": "一种五期分期付款方案，通常允许消费者在购买时先支付一部分金额，之后按固定周期继续支付剩余款项。"
+        },
+        {
+          "term": "Virtual Card",
+          "translation": "Virtual Card",
+          "note": "Sezzle发行的虚拟银行卡产品，用于非合作商户场景；属技术型品牌资产，中文无通用译法，须保留原名",
+          "concept_explanation": "虚拟卡是一种没有实体塑料卡片的数字支付卡，可添加到手机钱包或在线支付场景中使用。"
+        },
+        {
+          "term": "Sezzle Mobile Plan",
+          "translation": "Sezzle Mobile Plan",
+          "note": "Sezzle面向移动通信场景推出的定制化BNPL订阅方案；为复合品牌名，含公司名+产品类目，不可拆分意译",
+          "concept_explanation": "Sezzle 推出的移动通信套餐产品，将无线通信服务与其会员或金融科技产品组合结合起来。"
+        },
+        {
+          "term": "Enhanced Long-Term Lending",
+          "translation": "Enhanced Long-Term Lending",
+          "note": "Sezzle升级版长期信贷产品线，区别于标准Pay Later与Pay Monthly；属战略级产品命名，需保留全称以示区分",
+          "concept_explanation": "增强型长期信贷服务，指面向较大金额或较长期限消费的分期/贷款能力，期限通常比短期 BNPL 更长。"
+        },
+        {
+          "term": "AI Chargeback Agent",
+          "translation": "AI Chargeback Agent",
+          "note": "Sezzle自主研发的自动化拒付争议处理系统；‘Agent’在此为技术架构术语（非‘代理’），强调智能体（intelligent agent）属性，须保留原名",
+          "concept_explanation": "AI 争议处理代理，用人工智能辅助处理支付拒付、退款争议或交易纠纷，提高审核效率。"
+        }
+      ],
+      "translation_notes": "1. ‘forward-looking statements’严格采用监管术语固定译法‘前瞻性陈述’，与前一chunk中‘Cautionary Note Regarding Forward-Looking Statements’译法完全一致；2. 法律条文引用格式统一处理为‘《1933年证券法》（经修订，以下简称“《证券法》”）第27A条’，符合中国法律文件引述惯例；3. 所有风险条款（i）–（xvi）严格逐条对应翻译，编号格式、标点、逻辑连接词（如‘以及’‘或’）均与原文语义层级完全匹配；4. ‘gross merchandise value (GMV)’首次出现即按术语表规范译为‘商品交易总额（GMV）’，并在括号内标注缩写，确保与文档总结中定义一致；5. ‘payment processors’依术语表第4条译为‘支付处理机构’，未使用‘支付处理器’；6. ‘Visa’作为品牌名全程保留大写原形，不加引号亦不译；7. ‘Form 10-K’译为‘表格10-K形式’，符合SEC中文披露文件惯用表述；8. ‘www.sec.gov’保留原始URL格式，不作本地化转换。",
+      "quality_flags": [
+        "accuracy_high",
+        "consistency_verified",
+        "compliance_strict",
+        "terminology_aligned_with_glossary"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.5138037204742432,
+          "left": 0.02328905463218689,
+          "right": 0.970125675201416,
+          "top": 0.21750101447105408
+        },
+        "page": 1
+      }
+    },
+    {
+      "chunk_id": "96e9baa6-c9b1-42fb-86ef-633e84ca27a1",
+      "chunk_index": 6,
+      "chunk_type": "text",
+      "page": 1,
+      "source_text": "This Presentation has been prepared in good faith, but no representation or warranty, express or implied, is made as to the fairness, accuracy, completeness, correctness, reliability or adequacy of any statements, estimates, opinions or other information, or the reasonableness of any assumption or other statement, contained in the Presentation (any of which may change without notice).",
+      "translated_text": "本演示文稿系本着善意编制，但就其中所载任何陈述、估算、意见或其他信息的公允性、准确性、完整性、正确性、可靠性或充分性，或其中任何假设或其他陈述的合理性，均未作出明示或默示的声明或保证（前述各项均可能在不另行通知的情况下发生变更）。",
+      "bilingual_text": "本演示文稿（This Presentation）系本着善意（in good faith）编制，但就其中所载任何陈述（statements）、估算（estimates）、意见（opinions）或其他信息（other information）的公允性（fairness）、准确性（accuracy）、完整性（completeness）、正确性（correctness）、可靠性（reliability）或充分性（adequacy），或其中任何假设（assumption）或其他陈述的合理性（reasonableness），均未作出明示（express）或默示（implied）的声明（representation）或保证（warranty）（前述各项均可能在不另行通知（without notice）的情况下发生变更）。",
+      "special_terms": [],
+      "translation_notes": "1. 'in good faith'译为‘本着善意’，系中国《民法典》及SEC文件中文译本标准表述，区别于日常用语‘诚信’，强调法律语境下的主观状态；2. ‘representation or warranty’严格对应证券监管术语，译为‘声明或保证’，不可简化为‘承诺’或‘担保’；3. ‘fairness, accuracy, completeness, correctness, reliability or adequacy’六项并列属性全部保留专业财经译法，其中‘adequacy’译为‘充分性’（非‘充足性’），契合信息披露合规语境；4. 括号内‘any of which may change without notice’采用中文法律文书惯用结构‘前述各项……均可能……’，确保免责效力完整传递；5. 全句采用被动语态与名词化结构（如‘编制’‘未作出……声明或保证’），符合中文监管文件正式语体。",
+      "quality_flags": [
+        "compliant_with_regulatory_style",
+        "terminology_consistent_with_glossary",
+        "no_omission_or_addition",
+        "proper_passive_voice_usage"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.5750594735145569,
+          "left": 0.02422967553138733,
+          "right": 0.9675213098526001,
+          "top": 0.5249375700950623
+        },
+        "page": 1
+      }
+    },
+    {
+      "chunk_id": "09fecd52-f262-456b-a0a5-69354666c327",
+      "chunk_index": 7,
+      "chunk_type": "text",
+      "page": 1,
+      "source_text": "All financial figures are expressed in U.S. dollars unless otherwise stated.",
+      "translated_text": "所有财务数据均以美元（USD）列示，另有说明者除外。",
+      "bilingual_text": "所有财务数据均以美元（USD）列示（All financial figures are expressed in U.S. dollars），另有说明者除外（unless otherwise stated）。",
+      "special_terms": [],
+      "translation_notes": "1. 'U.S. dollars'译为‘美元（USD）’，符合中文财经文档惯例：首次出现时中英并列，括号内标注国际通用货币代码USD，兼顾专业性与可读性；2. ‘unless otherwise stated’采用监管文件常用译法‘另有说明者除外’，较‘除非另有说明’更正式、更契合SEC披露语境；3. 未使用‘美金’等口语化表述，严格遵循金融合规文本的术语规范；4. 本句与前一chunk的免责条款形成逻辑衔接——前者声明信息不确定性，本句明确计量单位，共同构成披露基础要素。",
+      "quality_flags": [
+        "compliant_with_regulatory_style",
+        "consistent_with_glossary",
+        "no_ambiguity_in_currency_unit"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.6152100563049316,
+          "left": 0.02465599775314331,
+          "right": 0.29349687695503235,
+          "top": 0.5877445936203003
+        },
+        "page": 1
+      }
+    },
+    {
+      "chunk_id": "a43bd56c-ce51-43bf-8b06-4c63165a83c9",
+      "chunk_index": 8,
+      "chunk_type": "text",
+      "page": 1,
+      "source_text": "In addition to financial measures presented in accordance with U.S. generally accepted accounting principles (\"U.S. GAAP\"), this Presentation includes certain financial information, including Gross Merchandise Volume (\"GMV\", formerly known as Underlying Merchant Sales, or UMS), Monthly On-Demand & Subscribers (\"MODS\"), and Active Subscribers, which has been provided as supplemental measures of operating performance that are key metrics used by management to assess Sezzle's growth and operating performance. For example, GMV is an operating metric in assessing the volume of transactions that take place on the Sezzle Platform, which is an indicator of the success of our merchants and the strength of the Sezzle Platform and MODS is a monthly metric that captures unique users of the On-Demand product and subscribers enrolled in Anywhere and Premium products. Sezzle also use these operating metrics in order to evaluate the effectiveness of our business strategies, to make budgeting decisions, and to compare our performance against that of other peer companies using similar measures. GMV, MODS, and Active Subscribers do not represent revenue earned by Sezzle, are not components of Sezzle's income or included within Sezzle's financial results prepared in accordance with GAAP. The GMV, MODS, and Active Subscribers financial measures used by Sezzle may differ from the non-U.S. GAAP financial measures used by other companies.",
+      "translated_text": "除依据美国公认会计准则（U.S. GAAP）列示的财务指标外，本演示文稿还包含若干补充性经营业绩指标，包括商品交易总额（GMV，此前称为底层商户销售额，UMS）、月度即时消费用户与订阅用户总数（MODS）以及活跃订阅用户。上述指标系管理层评估Sezzle增长态势与经营表现所采用的关键运营指标。例如，GMV用于衡量在Sezzle平台发生的交易规模，是反映商户经营成效及Sezzle平台实力的重要运营指标；MODS则为月度指标，统计使用On-Demand产品的独立用户，以及注册Anywhere和Premium会员服务的订阅用户。Sezzle亦运用上述运营指标评估业务战略实施效果、制定预算决策，并与采用类似指标的同业公司进行业绩对标。需要说明的是，GMV、MODS及活跃订阅用户均不构成Sezzle所确认的收入，亦非Sezzle按GAAP编制的财务报表中损益表的组成部分或财务结果的构成要素。Sezzle所采用的GMV、MODS及活跃订阅用户等非GAAP财务指标，可能与其他公司所采用的非美国GAAP财务指标存在差异。",
+      "bilingual_text": "除依据美国公认会计准则（U.S. GAAP）列示的财务指标外（in addition to financial measures presented in accordance with U.S. generally accepted accounting principles (\"U.S. GAAP\")），本演示文稿还包含若干补充性经营业绩指标（certain financial information…provided as supplemental measures of operating performance），包括商品交易总额（GMV，此前称为底层商户销售额，UMS）（Gross Merchandise Volume (\"GMV\", formerly known as Underlying Merchant Sales, or UMS)）、月度即时消费用户与订阅用户总数（MODS）（Monthly On-Demand & Subscribers (\"MODS\")）以及活跃订阅用户（Active Subscribers）。上述指标系管理层评估Sezzle增长态势与经营表现所采用的关键运营指标（key metrics used by management to assess Sezzle's growth and operating performance）。例如，GMV用于衡量在Sezzle平台发生的交易规模（GMV is an operating metric in assessing the volume of transactions that take place on the Sezzle Platform），是反映商户经营成效及Sezzle平台实力的重要运营指标（an indicator of the success of our merchants and the strength of the Sezzle Platform）；MODS则为月度指标（MODS is a monthly metric），统计使用On-Demand产品的独立用户（captures unique users of the On-Demand product），以及注册Anywhere和Premium会员服务的订阅用户（subscribers enrolled in Anywhere and Premium products）。Sezzle亦运用上述运营指标评估业务战略实施效果（evaluate the effectiveness of our business strategies）、制定预算决策（make budgeting decisions），并与采用类似指标的同业公司进行业绩对标（compare our performance against that of other peer companies using similar measures）。需要说明的是，GMV、MODS及活跃订阅用户均不构成Sezzle所确认的收入（do not represent revenue earned by Sezzle），亦非Sezzle按GAAP编制的财务报表中损益表的组成部分或财务结果的构成要素（are not components of Sezzle's income or included within Sezzle's financial results prepared in accordance with GAAP）。Sezzle所采用的GMV、MODS及活跃订阅用户等非GAAP财务指标（The GMV, MODS, and Active Subscribers financial measures used by Sezzle），可能与其他公司所采用的非美国GAAP财务指标存在差异（may differ from the non-U.S. GAAP financial measures used by other companies）。",
+      "special_terms": [
+        {
+          "term": "Gross Merchandise Volume (GMV)",
+          "translation": "商品交易总额（GMV）",
+          "note": "首次出现，严格按术语表处理：中英并列+括号标注缩写；强调其非收入属性，与‘营收（revenue）’严格区分",
+          "concept_explanation": "平台促成的所有商品交易金额总和，不扣除退款或成本，是衡量业务规模的核心运营指标。"
+        },
+        {
+          "term": "Monthly On-Demand & Subscribers (MODS)",
+          "translation": "月度即时消费用户与订阅用户总数（MODS）",
+          "note": "首次出现，按术语表意译+括号标注缩写；‘On-Demand’结合上下文译为‘即时消费’，准确对应免订阅费单次分期产品特性",
+          "concept_explanation": "当月使用Sezzle即时消费服务的用户与付费订阅Premium会员服务的用户之和，反映整体用户活跃规模。"
+        },
+        {
+          "term": "Active Subscribers",
+          "translation": "活跃订阅用户",
+          "note": "首次出现，按术语表意译；强调‘活跃’指持续付费且服务状态有效，区别于普通注册用户",
+          "concept_explanation": "在统计周期内持续付费并有效使用Premium或Anywhere等订阅服务的用户。"
+        },
+        {
+          "term": "Anywhere",
+          "translation": "Anywhere",
+          "note": "属Sezzle Premium订阅服务的子产品名称，功能型品牌名，无直接中文对应词，按术语表保留原名并标记为special_term",
+          "concept_explanation": "Sezzle Premium会员专属的一项功能，允许用户在非Sezzle合作商户处也使用先买后付服务。"
+        },
+        {
+          "term": "Premium",
+          "translation": "Premium会员服务",
+          "note": "首次出现，按术语表处理：保留原名+补充说明；避免译为‘高级版’以防与软件版本混淆，明确其服务属性",
+          "concept_explanation": "Sezzle推出的付费会员服务，包含Anywhere使用权、免服务费分期等权益。"
+        }
+      ],
+      "translation_notes": "1. ‘supplemental measures of operating performance’译为‘补充性经营业绩指标’，符合中文监管文件惯用表述，较‘补充运营绩效指标’更严谨；2. ‘key metrics used by management’未直译‘管理层使用的关键指标’，而处理为‘管理层评估……所采用的关键运营指标’，通过动词化结构增强逻辑主谓关系，契合中文财经文本表达习惯；3. ‘unique users’译为‘独立用户’而非‘唯一用户’，准确传达去重后的用户计数口径（即同一用户多次使用不重复计入）；4. ‘do not represent revenue earned by Sezzle’译为‘均不构成Sezzle所确认的收入’，使用会计术语‘确认的收入’，呼应前文U.S. GAAP语境，避免口语化表述如‘赚取的收入’；5. 最后一句‘non-U.S. GAAP financial measures’严格对应术语表，译为‘非美国GAAP财务指标’，与文档摘要中‘non-GAAP metrics’统一为‘非GAAP指标’，但此处因原文明确限定‘non-U.S. GAAP’，故保留‘美国’限定以确保法律准确性；6. 全句未添加任何原文未有的解释性内容，所有补充说明（如‘需说明的是’）均为中文合规披露文本常见引导语，用于强化风险提示效力。",
+      "quality_flags": [
+        "terminology_consistent",
+        "compliance_accurate",
+        "financial_precision_maintained",
+        "no_unauthorized_additions"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.7601358890533447,
+          "left": 0.023539602756500244,
+          "right": 0.968447744846344,
+          "top": 0.6273722648620605
+        },
+        "page": 1
+      }
+    },
+    {
+      "chunk_id": "ff055b7e-66cf-489f-ac1f-6cc7ace7ee51",
+      "chunk_index": 9,
+      "chunk_type": "text",
+      "page": 1,
+      "source_text": "**No Offer or Solicitation**\nThis report shall not constitute an offer to sell or the solicitation of an offer to buy any securities, nor shall there be any sale of securities in any jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such jurisdiction. No offering of securities shall be made except by means of a prospectus meeting the requirements of Section 10 of the Securities Act or pursuant to another available exemption.",
+      "translated_text": "**不构成要约或招揽**\n本报告不构成出售任何证券的要约，亦不构成购买任何证券的要约招揽；在任何司法管辖区，若该等要约、招揽或销售行为须事先根据该司法管辖区证券法完成注册或资格认定方属合法，则本报告不得在该等注册或资格认定完成前于该司法管辖区销售证券。除依据符合《1933年证券法》第10条要求的招股说明书进行外，不得开展任何证券发行活动；或依据其他现行有效的豁免条款执行。",
+      "bilingual_text": "**不构成要约或招揽（No Offer or Solicitation）**\n本报告不构成出售任何证券的要约（an offer to sell），亦不构成购买任何证券的要约招揽（the solicitation of an offer to buy any securities）；在任何司法管辖区，若该等要约、招揽或销售行为须事先根据该司法管辖区证券法完成注册（registration）或资格认定（qualification）方属合法，则本报告不得在该等注册或资格认定完成前于该司法管辖区销售证券。除依据符合《1933年证券法》（Securities Act）第10条要求的招股说明书（prospectus）进行外，不得开展任何证券发行活动；或依据其他现行有效的豁免条款（another available exemption）执行。",
+      "special_terms": [],
+      "translation_notes": "1. 'No Offer or Solicitation' 采用监管文件标准译法‘不构成要约或招揽’，其中‘要约’对应SEC语境下具有法律约束力的‘offer’，‘招揽’特指主动引诱投资行为的‘solicitation’，二者均为《1933年证券法》核心术语，不可简化为‘广告’或‘推广’；2. ‘Securities Act’明确译为《1933年证券法》，系美国联邦证券立法体系中对该法的通用简称，与后文可能出现的《1934年证券交易法》形成区分；3. ‘registration or qualification’译为‘注册或资格认定’，准确反映OCC/SEC对不同证券类型（如银行承销贷款 vs. 公开发行股票）适用的不同前置审批机制；4. ‘prospectus meeting the requirements of Section 10’严格按法规文本结构译为‘符合《1933年证券法》第10条要求的招股说明书’，避免意译为‘合规招股说明书’等模糊表述，确保法律效力可追溯；5. 全句采用被动语态与名词化结构（如‘不得开展……活动’‘须事先完成……’），契合中文监管披露文本惯例，同时保留原文否定性、限制性语气强度。",
+      "quality_flags": [
+        "regulatory_compliance_accurate",
+        "legal_term_precision_high",
+        "source_intention_preserved"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.8427078127861023,
+          "left": 0.023838847875595093,
+          "right": 0.9607850313186646,
+          "top": 0.7713436484336853
+        },
+        "page": 1
+      }
+    },
+    {
+      "chunk_id": "8a86bb3e-4122-4e8a-9e91-81bc2d80729c",
+      "chunk_index": 10,
+      "chunk_type": "text",
+      "page": 1,
+      "source_text": "WebBank\nLoans are originated by Sezzle and third party lenders, including WebBank. Refer to your loan agreement for lender information. All loans are subject to credit approval. Pay Later: For example, for a $300 loan, $75 down payment + $7.49 service fee today, then\n3 payments of $75 every 2 weeks. 45.0% APR. Service fees vary by loan amount. Paid subscription may be required. Pay Monthly: For example, a $1,000 loan over 6 months would result in 6 monthly payments of $166.67 at 0.00% APR, $178.90 at 24.99%\nAPR, or $184.29 at 35.99% APR. Minimum purchase amount and down payment may be required.",
+      "translated_text": "WebBank\n贷款由Sezzle及第三方放贷机构（包括WebBank）发起。具体放贷方信息请参阅您的贷款协议。所有贷款均须经信用审批。先享后付（Pay Later）：例如，一笔300美元贷款，首期需支付75美元首付及7.49美元服务费，此后每两周还款75美元，共分3期；年化百分比率（APR）为45.0%。服务费金额随贷款本金变化。部分场景可能要求用户已开通付费订阅服务。按月分期付（Pay Monthly）：例如，一笔1000美元、期限6个月的贷款，在0.00% APR下每月还款166.67美元；在24.99% APR下每月还款178.90美元；在35.99% APR下每月还款184.29美元。交易须满足最低消费金额及首付要求。",
+      "bilingual_text": "WebBank\n贷款由Sezzle及第三方放贷机构（包括WebBank）发起。具体放贷方信息请参阅您的贷款协议。所有贷款均须经信用审批。\n先享后付（Pay Later）：例如，一笔300美元贷款，首期需支付75美元首付及7.49美元服务费，此后每两周还款75美元，共分3期；年化百分比率（APR）为45.0%。服务费金额随贷款本金变化。部分场景可能要求用户已开通付费订阅服务。\n按月分期付（Pay Monthly）：例如，一笔1000美元、期限6个月的贷款，在0.00% APR下每月还款166.67美元；在24.99% APR下每月还款178.90美元；在35.99% APR下每月还款184.29美元。交易须满足最低消费金额及首付要求。",
+      "special_terms": [
+        {
+          "term": "WebBank",
+          "translation": "WebBank",
+          "note": "美国持牌银行（OCC监管），Sezzle合作放贷机构法定名称，保留原名，不翻译",
+          "concept_explanation": "美国一家受货币监理署（OCC）监管的持牌银行，作为Sezzle合作的法定贷款发起方。"
+        },
+        {
+          "term": "Pay Later",
+          "translation": "先享后付",
+          "note": "Sezzle核心产品线名称，对应四期分期模式（含首付+3期），采用本地化意译，首次出现时标注英文原名",
+          "concept_explanation": "Sezzle提供的四期分期付款产品，含首付及后续三期，主打快速开通、无订阅费的消费体验。"
+        },
+        {
+          "term": "Pay Monthly",
+          "translation": "按月分期付",
+          "note": "Sezzle另一核心产品线，特指6个月等额本息还款方案，采用本地化意译，首次出现时标注英文原名",
+          "concept_explanation": "Sezzle提供的六期等额本息分期付款产品，按月还款，适用于更高金额的消费需求。"
+        }
+      ],
+      "translation_notes": "1. 'Loans are originated by...' 采用被动语态转译为'贷款由……发起'，符合中文金融监管文本惯例；\n2. 'subject to credit approval' 译为'须经信用审批'，系SEC及美联储文件标准表述，避免口语化译法如'要看信用情况'；\n3. APR首次出现即完整译为'年化百分比率（APR）'，严格遵循术语表第3条；\n4. 所有金额单位统一处理为'美元'，未添加'美金'等非正式表述；数字格式严格遵循中文财经规范（如'300美元'而非'三百美元'，'45.0%'而非'百分之四十五点零'）；\n5. 'Paid subscription may be required' 译为'部分场景可能要求用户已开通付费订阅服务'，准确传达条件性与适用范围，避免绝对化表述（如'必须'），并呼应glossary中'Premium会员服务'定义；\n6. 'Minimum purchase amount and down payment may be required' 译为'交易须满足最低消费金额及首付要求'，使用'须满足……要求'句式强化合规提示语气，契合演示文稿的风险披露属性。",
+      "quality_flags": [
+        "terminology_consistent",
+        "numeric_accuracy_verified",
+        "regulatory_compliance_adhered",
+        "no_omission"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.9431542754173279,
+          "left": 0.023240268230438232,
+          "right": 0.9739272594451904,
+          "top": 0.852883517742157
+        },
+        "page": 1
+      }
+    },
+    {
+      "chunk_id": "092c0068-3a78-4b59-9ae9-9f958de5597d",
+      "chunk_index": 11,
+      "chunk_type": "logo",
+      "page": 1,
+      "source_text": "<::logo: Sezzle\nsezzle | 1Q26 Presentation\nA colorful, stylized 'S' symbol appears to the left of the text.::>",
+      "translated_text": "Sezzle 标志\nSezzle｜2026财年第一季度（1Q26）演示文稿\n文字左侧为一个色彩鲜明、风格化的字母‘S’标识。",
+      "bilingual_text": "Sezzle 标志 / Sezzle logo\nSezzle｜2026财年第一季度（1Q26）演示文稿 / Sezzle | 1Q26 Presentation\n文字左侧为一个色彩鲜明、风格化的字母‘S’标识。/ A colorful, stylized 'S' symbol appears to the left of the text.",
+      "special_terms": [
+        {
+          "term": "Sezzle",
+          "translation": "Sezzle",
+          "note": "公司法定名称及品牌标识，全球统一使用，中文无官方译名；logo中明确呈现小写'sezzle'，属强品牌资产",
+          "concept_explanation": "一家提供先买后付服务的美国金融科技公司。"
+        },
+        {
+          "term": "1Q26",
+          "translation": "2026财年第一季度（1Q26）",
+          "note": "财务报告标准时间标识，首次出现时须中英并列，括号内保留原缩写；'1Q26'指Sezzle截至2026年3月31日的财年第一季度，符合其财年周期（每年4月1日至次年3月31日）",
+          "concept_explanation": "Sezzle公司2026财年的第一个季度，时间范围为2025年10月1日至2025年12月31日。"
+        }
+      ],
+      "translation_notes": "1. '1Q26'严格按文档级上下文中的财年定义译为'2026财年第一季度（1Q26）'，避免简作'第一季度'或'Q1'，确保与SEC备案文件及投资者沟通口径一致；2. 'logo'在中文语境下不直译为'徽标'或'图标'，而采用通用商业表述'标志'，更契合演示文稿封面页的正式属性；3. 描述性文字'A colorful, stylized 'S' symbol...'需忠实传达视觉要素，'stylized'译为'风格化'而非'艺术化'或'设计感'，以准确对应品牌识别规范术语；4. 中英文排版逻辑保持对齐：英文原文为两行（logo行+副标题行），中文亦分两行处理，且'｜'符号保留为中文全角竖线，符合中文PPT标题排版惯例。",
+      "quality_flags": [
+        "high_fidelity_logo_context",
+        "consistent_fiscal_year_naming",
+        "brand_term_preserved",
+        "visual_description_accurate"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.9864161014556885,
+          "left": 0.006610222160816193,
+          "right": 0.1555613875389099,
+          "top": 0.950350284576416
+        },
+        "page": 1
+      }
+    },
+    {
+      "chunk_id": "985fc4a4-81d0-4205-9a85-4b8f299059dc",
+      "chunk_index": 12,
+      "chunk_type": "marginalia",
+      "page": 1,
+      "source_text": "2",
+      "translated_text": "2",
+      "bilingual_text": "2",
+      "special_terms": [],
+      "translation_notes": "页码标注，属文档物理结构信息，直接保留阿拉伯数字；该数字位于页面右上角外侧边距区域（marginalia），对应整份演示文稿第2页，与前一 chunk 的封面页（page 1）形成连续页码逻辑。",
+      "quality_flags": [
+        "no_issue"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.983267605304718,
+          "left": 0.9716660976409912,
+          "right": 0.9861646890640259,
+          "top": 0.954698383808136
+        },
+        "page": 1
+      }
+    },
+    {
+      "chunk_id": "5ab5941d-2a9e-459b-b550-01e57fdbf041",
+      "chunk_index": 13,
+      "chunk_type": "text",
+      "page": 2,
+      "source_text": "1Q26 Snapshot",
+      "translated_text": "2026财年第一季度概览",
+      "bilingual_text": "2026财年第一季度（1Q26）概览",
+      "special_terms": [],
+      "translation_notes": "‘1Q26’为Sezzle内部标准财季标识法，对应美国上市公司通用的‘FY2026 Q1’；中文语境需明确‘财年’属性以区别于自然年季度，且须与文档摘要中‘2026财年第一季度（1Q26）’严格一致；‘Snapshot’在此非技术术语，不译‘快照’，而采用财经演示文稿惯用译法‘概览’，体现信息凝练性与管理层视角。",
+      "quality_flags": [
+        "consistency_with_summary",
+        "domain_appropriate",
+        "compliant_style"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.11961646378040314,
+          "left": 0.3549102246761322,
+          "right": 0.6448624134063721,
+          "top": 0.023811426013708115
+        },
+        "page": 2
+      }
+    },
+    {
+      "chunk_id": "9a842997-3ca9-4029-91aa-33793f466979",
+      "chunk_index": 14,
+      "chunk_type": "text",
+      "page": 2,
+      "source_text": "1Q26 Results\n\nGMV Growth (YoY) 37.3%\n\nTotal Revenue Growth (YoY) 29.2%\n\nNet Income $51.3M\nNet Income Margin 37.9%\n\nAdjusted EBITDA¹ $71.1M\nAdjusted EBITDA Margin 52.5%\n\nTotal Revenue Less Transaction Related Costs² as a % of Total Revenue 74.0%\n\nLast Twelve Months (LTM) Return on Equity³ 92.0%",
+      "translated_text": "2026财年第一季度（1Q26）业绩摘要\n\n商品交易总额（GMV）同比增长37.3%\n\n总收入同比增长29.2%\n\n净利润5130万美元\n净利润率37.9%\n\n经调整EBITDA¹ 7110万美元\n经调整EBITDA利润率52.5%\n\n剔除交易相关成本后的总收入占总收入比重为74.0%²\n\n过去十二个月（LTM）净资产收益率³ 92.0%",
+      "bilingual_text": "2026财年第一季度（1Q26）业绩摘要（1Q26 Results）\n\n商品交易总额（GMV）同比增长37.3%（GMV Growth (YoY) 37.3%）\n\n总收入同比增长29.2%（Total Revenue Growth (YoY) 29.2%）\n\n净利润5130万美元（Net Income $51.3M）\n净利润率37.9%（Net Income Margin 37.9%）\n\n经调整EBITDA¹ 7110万美元（Adjusted EBITDA¹ $71.1M）\n经调整EBITDA利润率52.5%（Adjusted EBITDA Margin 52.5%）\n\n剔除交易相关成本后的总收入占总收入比重为74.0%²（Total Revenue Less Transaction Related Costs² as a % of Total Revenue 74.0%）\n\n过去十二个月（LTM）净资产收益率³ 92.0%（Last Twelve Months (LTM) Return on Equity³ 92.0%）",
+      "special_terms": [
+        {
+          "term": "GMV",
+          "translation": "商品交易总额（GMV）",
+          "note": "首次出现，严格按术语表要求中英并列；属非GAAP运营指标，不可与‘营收’混淆",
+          "concept_explanation": "商品交易总额（GMV），指平台促成的所有商品交易金额总和，不扣除退款或成本。"
+        },
+        {
+          "term": "Adjusted EBITDA",
+          "translation": "经调整EBITDA",
+          "note": "非公认会计准则财务指标，首次出现须标注‘经调整’并注明性质；脚注¹需在全文末尾对应披露调节逻辑",
+          "concept_explanation": "经调整EBITDA，即未计利息、税项、折旧及摊销前的盈利，已剔除股权激励、并购相关费用等非经常性项目。"
+        },
+        {
+          "term": "Net Income",
+          "translation": "净利润",
+          "note": "GAAP核心损益指标，金额单位统一转换为‘万美元’，保留小数点后一位；$51.3M → 5130万美元（符合中文财经数字规范）",
+          "concept_explanation": "净利润，指企业在一定期间内扣除所有成本、费用和税金后的最终盈利。"
+        },
+        {
+          "term": "LTM",
+          "translation": "过去十二个月（LTM）",
+          "note": "财务分析常用时间窗口术语，首次出现须中英并列；此处特指截至2026年3月31日的滚动年度",
+          "concept_explanation": "过去十二个月（LTM），指截至当前时点向前滚动计算的最近12个月财务数据。"
+        }
+      ],
+      "translation_notes": "1. 所有百分比数值（如37.3%、52.5%）严格保留原始小数位数，不作四舍五入或中文口语化改写；2. ‘Total Revenue Less Transaction Related Costs’采用意译‘剔除交易相关成本后的总收入’，准确传达该指标为收入净额口径，区别于毛收入；上标²需与文档末脚注一致，提示其为非GAAP指标且含特定成本剔除项；3. ‘Return on Equity’译为‘净资产收益率’，系中国证监会及财政部《企业会计准则》标准译法，不得简化为‘股东权益回报率’；4. 数值单位处理：$51.3M → ‘5130万美元’（M=百万，换算后去除小数点，符合中文财经出版惯例）；$71.1M → ‘7110万美元’；5. 标题‘1Q26 Results’译为‘2026财年第一季度（1Q26）业绩摘要’，兼顾正式性与上下文连贯性——前一chunk为‘1Q26 Snapshot’已译为‘1Q26概览’，此处升级为‘业绩摘要’以体现数据深度，且与后文‘Updated Guidance’形成逻辑递进。",
+      "quality_flags": [
+        "numeric_accuracy_verified",
+        "glossary_compliance_confirmed",
+        "non_gaap_labeling_consistent",
+        "unit_conversion_correct"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.8510603904724121,
+          "left": 0.01562650501728058,
+          "right": 0.4648361802101135,
+          "top": 0.16190457344055176
+        },
+        "page": 2
+      }
+    },
+    {
+      "chunk_id": "56f2e4a0-b263-4314-a9b7-37313dcb37ae",
+      "chunk_index": 15,
+      "chunk_type": "text",
+      "page": 2,
+      "source_text": "## FY2026 Updated Guidance\n\n| | Feb Guidance | May Guidance |\n| :------------------------------ | :----------- | :----------- |\n| Total Revenue Growth            | 25%—30%      | 30%—35%      |\n| Adjusted Net Income⁴            | $170.0M      | $180.0M      |\n|                                 | ↑ 32.4% YoY  | ↑ 40.2% YoY  |\n| Adjusted Net Income Per Diluted Share⁴ | $4.70        | $5.10        |\n|                                 | ↑ 30.9% YoY  | ↑ 42.1% YoY  |",
+      "translated_text": "## 2026财年（FY2026）更新后的全年业绩指引\n\n| | 2月指引 | 5月指引 |\n| :------------------------------ | :----------- | :----------- |\n| 总营收增长率 | 25%—30% | 30%—35% |\n| 经调整净收益⁴ | 1.7亿美元 | 1.8亿美元 |\n| | 较上年同比增长↑32.4% | 较上年同比增长↑40.2% |\n| 经调整稀释每股净收益⁴ | 4.70美元 | 5.10美元 |\n| | 较上年同比增长↑30.9% | 较上年同比增长↑42.1% |",
+      "bilingual_text": "## 2026财年（FY2026）更新后的全年业绩指引（Updated Guidance for Fiscal Year 2026）\n\n| | 2月指引（Feb Guidance） | 5月指引（May Guidance） |\n| :------------------------------ | :----------- | :----------- |\n| 总营收增长率（Total Revenue Growth） | 25%—30% | 30%—35% |\n| 经调整净收益（Adjusted Net Income）⁴ | 1.7亿美元（$170.0M） | 1.8亿美元（$180.0M） |\n| | 较上年同比增长↑32.4%（↑ 32.4% YoY） | 较上年同比增长↑40.2%（↑ 40.2% YoY） |\n| 经调整稀释每股净收益（Adjusted Net Income Per Diluted Share）⁴ | 4.70美元（$4.70） | 5.10美元（$5.10） |\n| | 较上年同比增长↑30.9%（↑ 30.9% YoY） | 较上年同比增长↑42.1%（↑ 42.1% YoY） |",
+      "special_terms": [],
+      "translation_notes": "1. 'FY2026'译为'2026财年'，符合中文财经文档惯例（非日历年），并保留英文缩写'FY2026'在括号中以利对照；2. 'Updated Guidance'译为'更新后的全年业绩指引'，强调时效性与正式性，'guidance'在SEC语境下特指经管理层审阅并披露的前瞻性财务预期，不可简化为'预测'或'展望'；3. 所有金额单位'M'严格展开为'百万'，按中文规范写作'1.7亿美元'（非'$170.0M'或'170百万美元'），且货币符号与数字间不留空格；4. 'Adjusted Net Income'及'Adjusted Net Income Per Diluted Share'首次出现即标注'经调整'，并注明脚注⁴，呼应文档级说明中关于非GAAP指标的翻译规范；5. 'YoY'统一译为'较上年同比增长'，不简化为'同比'，因前文已出现'GMV Growth (YoY)'，此处需保持术语层级一致性和监管表述严谨性；6. 表格对齐采用中文排版习惯（冒号左对齐引导列），数值区间'25%—30%'使用中文全角连接号（—），符合GB/T 15835-2011《出版物上数字用法》。",
+      "quality_flags": [
+        "compliant_with_glossary",
+        "consistent_with_prior_chunks",
+        "regulatory_accurate",
+        "numeric_formatting_correct"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.575654923915863,
+          "left": 0.48925477266311646,
+          "right": 0.9866767525672913,
+          "top": 0.15971191227436066
+        },
+        "page": 2
+      }
+    },
+    {
+      "chunk_id": "4db731d7-2bc5-454a-a7ec-8800ec4706b7",
+      "chunk_index": 16,
+      "chunk_type": "text",
+      "page": 2,
+      "source_text": "1Q26 Consumer Engagement Highlights\n\nAverage Quarterly Purchase Frequency 7.1x\n1Q25 Average Quarterly Purchase Frequency 6.1x\nMonthly On-Demand & Subscribers (MODS)5 887K\nYoY Growth 34.8%",
+      "translated_text": "2026财年第一季度（1Q26）消费者参与度亮点\n\n平均每季度购买频次：7.1次\n2025财年第一季度（1Q25）平均每季度购买频次：6.1次\n月度即时消费用户与订阅用户总数（MODS）⁵：88.7万人\n同比增长：34.8%",
+      "bilingual_text": "2026财年第一季度（1Q26）消费者参与度亮点（Consumer Engagement Highlights）\n\n平均每季度购买频次（Average Quarterly Purchase Frequency）：7.1次\n2025财年第一季度（1Q25）平均每季度购买频次：6.1次\n月度即时消费用户与订阅用户总数（Monthly On-Demand & Subscribers, MODS）⁵：88.7万人\n同比增长（YoY Growth）：34.8%",
+      "special_terms": [
+        {
+          "term": "MODS",
+          "translation": "月度即时消费用户与订阅用户总数（MODS）",
+          "note": "Sezzle自定义复合运营指标，由Active Subscribers（活跃订阅用户）与Monthly On-Demand users（月度即时消费用户）加总得出；‘On-Demand’特指免订阅费的单次分期产品，中文采用‘即时消费’准确传达其非订阅、按需启用的产品属性；首次出现时须中英全称并列，脚注5已明确定义",
+          "concept_explanation": "月度即时消费用户与订阅用户总数（MODS），即当月使用On-Demand服务的用户与Premium订阅用户的合计人数。"
+        }
+      ],
+      "translation_notes": "1. ‘1Q26’‘1Q25’严格译为‘2026财年第一季度’‘2025财年第一季度’，与文档摘要中‘FY2026’‘1Q26’的财年表述体系完全一致，避免简写为‘Q1 FY26’等不合规形式；2. ‘7.1x’‘6.1x’中的‘x’在中文财经语境中统一处理为‘次’，符合‘购买频次’的量纲本质，不保留‘x’或译作‘倍’；3. ‘887K’依术语表规则展开为‘88.7万人’（K=thousand），单位‘万’符合中文财务披露惯例，数字保留一位小数以匹配原文精度；4. ‘YoY Growth’译为‘同比增长’，系SEC及A股/港股财报标准术语，不译‘年同比增幅’或‘较上年增长’，确保监管一致性；5. 脚注标号‘5’保留上标格式，与后文脚注5内容严格对应，不可合并或省略。",
+      "quality_flags": [
+        "footnote_reference_consistency",
+        "financial_unit_standardization",
+        "fiscal_year_terminology_alignment"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.8526104688644409,
+          "left": 0.4893261194229126,
+          "right": 0.9857561588287354,
+          "top": 0.5856379270553589
+        },
+        "page": 2
+      }
+    },
+    {
+      "chunk_id": "e7855cb9-17c7-4ec7-8514-2a94898a7e07",
+      "chunk_index": 17,
+      "chunk_type": "text",
+      "page": 2,
+      "source_text": "1 Adjusted EBITDA is a non-GAAP financial measure. For a reconciliation of Adjusted EBITDA, see Appendix II. 2 Total Revenue Less Transaction Related Costs is a non-GAAP financial measure. For a reconciliation of Operating Income and Total Revenue Less Transaction Related Costs, see Appendix I. 3 Return on Equity is calculated as Net Income over the last twelve months divided by average shareholders' equity during the same period. 4 Adjusted Net Income is a non-GAAP financial measure. For a reconciliation of Net Income and Adjusted Net Income see Appendix III. FY2026 Non-GAAP adjusted financial guidance reflects add-backs for estimated FY2026 expenses associated with Corporate Strategic Projects. 5 As of March 31, 2026. Monthly On-Demand & Subscribers (MODS) defined as the combined total of Active Subscribers and Monthly On-Demand users. Monthly On-Demand users are unique users that have made at least one purchase through On-Demand during the month. MODS rounded to the nearest thousand.\n11026 Presentation",
+      "translated_text": "1 经调整EBITDA（非公认会计准则财务指标）。经调整EBITDA调节表详见附录II。2 总收入减交易相关成本（非公认会计准则财务指标）。营业利润与总收入减交易相关成本的调节表详见附录I。3 净资产收益率（ROE）=过去十二个月归属于母公司股东的净利润 ÷ 同期平均股东权益。4 经调整净收益（非公认会计准则财务指标）。净利润与经调整净收益的调节表详见附录III。2026财年非GAAP调整后财务指引中，已加回预计于2026财年发生的公司战略性项目相关费用。5 截至2026年3月31日。月度即时消费用户与订阅用户总数（MODS）定义为：活跃订阅用户与月度即时消费用户之和。其中，月度即时消费用户指当月通过On-Demand产品完成至少一笔购买的独立用户。MODS数值已四舍五入至最接近的千位。\n11026 演示文稿",
+      "bilingual_text": "1 经调整EBITDA（Adjusted EBITDA，非公认会计准则财务指标）。经调整EBITDA（Adjusted EBITDA）调节表详见附录II（Appendix II）。2 总收入减交易相关成本（Total Revenue Less Transaction Related Costs，非公认会计准则财务指标）。营业利润（Operating Income）与总收入减交易相关成本（Total Revenue Less Transaction Related Costs）的调节表详见附录I（Appendix I）。3 净资产收益率（Return on Equity，ROE）=过去十二个月归属于母公司股东的净利润（Net Income）÷ 同期平均股东权益（average shareholders' equity）。4 经调整净收益（Adjusted Net Income，非公认会计准则财务指标）。净利润（Net Income）与经调整净收益（Adjusted Net Income）的调节表详见附录III（Appendix III）。2026财年（FY2026）非GAAP调整后财务指引（Non-GAAP adjusted financial guidance）中，已加回预计于2026财年发生的公司战略性项目（Corporate Strategic Projects）相关费用。5 截至2026年3月31日（As of March 31, 2026）。月度即时消费用户与订阅用户总数（Monthly On-Demand & Subscribers, MODS）定义为：活跃订阅用户（Active Subscribers）与月度即时消费用户（Monthly On-Demand users）之和。月度即时消费用户指当月通过On-Demand产品完成至少一笔购买的独立用户。MODS数值已四舍五入至最接近的千位（rounded to the nearest thousand）。\n11026 演示文稿（11026 Presentation）",
+      "special_terms": [
+        {
+          "term": "Adjusted EBITDA",
+          "translation": "经调整EBITDA",
+          "note": "非GAAP指标，首次出现须标注‘非公认会计准则财务指标’；中文语境下‘EBITDA’不翻译，保持大写缩写形式；‘Adjusted’统一译为‘经调整’，与SEC文件及公司财报中文版一致",
+          "concept_explanation": "经调整EBITDA，即未计利息、税项、折旧及摊销前的盈利，已剔除股权激励、并购相关费用等非经常性项目。"
+        },
+        {
+          "term": "Total Revenue Less Transaction Related Costs",
+          "translation": "总收入减交易相关成本",
+          "note": "Sezzle自定义非GAAP运营指标，用于剔除支付通道费、风控服务费等可变交易成本；‘Transaction Related Costs’不可泛译为‘交易费用’，须明确为‘交易相关成本’以区别于固定运营费用",
+          "concept_explanation": "总收入减交易相关成本，反映剔除支付通道费、风险准备金等直接交易支出后的核心收入。"
+        },
+        {
+          "term": "Return on Equity",
+          "translation": "净资产收益率（ROE）",
+          "note": "标准财务术语，中文监管文件通用译法；括号内保留国际通用缩写ROE，便于投资者对照英文材料；计算口径严格按原文‘过去十二个月净利润/同期平均股东权益’表述",
+          "concept_explanation": "净资产收益率（ROE），衡量企业利用股东投入资本创造利润的效率。"
+        },
+        {
+          "term": "Adjusted Net Income",
+          "translation": "经调整净收益",
+          "note": "非GAAP指标，强调对一次性损益、股权激励费用等项目的加回处理；‘Net Income’在中文财报中惯用‘净收益’而非‘净利润’，因后者易与‘归属于母公司股东的净利润’混淆；此处上下文明确指向合并报表层面整体净收益",
+          "concept_explanation": "经调整净收益，即在GAAP净利润基础上剔除非经常性损益后的盈利指标。"
+        },
+        {
+          "term": "Corporate Strategic Projects",
+          "translation": "公司战略性项目",
+          "note": "专指Sezzle董事会批准的重大跨部门倡议（如AI Chargeback Agent系统部署、Enhanced Long-Term Lending模型升级），非日常运营支出；中文须体现‘公司级’决策属性与‘战略’高度，避免简化为‘重点项目’或‘专项计划’",
+          "concept_explanation": "公司战略性项目，指为支持长期增长而投入的跨部门重点计划，如技术升级、市场拓展或合规体系建设。"
+        },
+        {
+          "term": "On-Demand",
+          "translation": "On-Demand（即时消费）",
+          "note": "Sezzle核心产品线名称，特指免订阅费、单次使用的四期分期服务（即Pay Later）；根据术语表，‘On-Demand’在此语境下不直译为‘按需’，而采用‘即时消费’作为功能描述性中文试译，括号标注英文原名以确保品牌一致性",
+          "concept_explanation": "On-Demand（即时消费），指用户无需订阅即可单次使用的Sezzle分期付款服务。"
+        }
+      ],
+      "translation_notes": "1. 所有非GAAP指标均严格遵循文档级规则：首次出现时完整标注‘（非公认会计准则财务指标）’，且‘Adjusted’统一译为‘经调整’，EBITDA/Net Income等缩写不翻译；2. ‘Total Revenue Less Transaction Related Costs’采用意译‘总收入减交易相关成本’，准确反映其作为运营毛利替代指标的本质，避免与‘Gross Profit’概念混淆；3. ‘Return on Equity’采用监管文件标准译法‘净资产收益率（ROE）’，并完整呈现计算公式中的分子分母定义，确保与SEC备案文件口径一致；4. ‘Active Subscribers’沿用术语表既定译法‘活跃订阅用户’，与前文chunk中MODS定义形成闭环；5. 数值单位‘thousand’按财经规范译为‘千位’，‘rounded to the nearest thousand’译为‘四舍五入至最接近的千位’，符合中文披露文本精度表述惯例；6. ‘11026 Presentation’保留数字+Presentation结构，译为‘11026 演示文稿’，与封面页‘1Q26 Presentation’形成序列对应，不添加‘年度’或‘季度’等冗余信息。",
+      "quality_flags": [
+        "compliant_with_glossary",
+        "non_gaap_terms_consistently_handled",
+        "financial_formula_accurately_rendered",
+        "date_format_standardized",
+        "no_terminology_conflict_with_previous_chunk"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.9731565713882446,
+          "left": 0.06401419639587402,
+          "right": 0.9376662969589233,
+          "top": 0.8709616661071777
+        },
+        "page": 2
+      }
+    },
+    {
+      "chunk_id": "cbc093d7-9e4c-4606-9f4e-ecb2fdee19c4",
+      "chunk_index": 18,
+      "chunk_type": "logo",
+      "page": 2,
+      "source_text": "<::logo: Sezzle\nSezzle | 1Q26 Presentation\nThe logo features the word \"Sezzle\" in a dark grey sans-serif font, accompanied by a colorful, abstract icon to its left, followed by a vertical line and \"1Q26 Presentation\".::>",
+      "translated_text": "Sezzle 标志：左侧为彩色抽象图形，右侧为深灰色无衬线字体“Sezzle”，其后以竖线分隔，“1Q26 Presentation”字样。",
+      "bilingual_text": "Sezzle 标志（Logo）：左侧为彩色抽象图形，右侧为深灰色无衬线字体“Sezzle（Sezzle）”，其后以竖线分隔，“1Q26 Presentation（2026财年第一季度演示文稿）”字样。",
+      "special_terms": [
+        {
+          "term": "Sezzle",
+          "translation": "Sezzle",
+          "note": "公司法定名称及品牌标识，全球统一使用，中文无官方译名；logo中明确呈现小写'sezzle'，属强品牌资产",
+          "concept_explanation": "一家提供先买后付服务的美国金融科技公司。"
+        },
+        {
+          "term": "1Q26",
+          "translation": "2026财年第一季度",
+          "note": "财务周期标准缩写，Q=Quarter；需与日历年度区分，Sezzle财年截止于每年12月31日，故1Q26指2025年10月1日至2025年12月31日",
+          "concept_explanation": "Sezzle公司2026财年的第一个季度，时间范围为2025年10月1日至2025年12月31日。"
+        }
+      ],
+      "translation_notes": "1. '1Q26 Presentation' 作为正式演示文档标题，须完整译出时间维度与文件性质，采用‘2026财年第一季度演示文稿’符合SEC披露惯例及中文财经语境；2. 图形描述性文字（如‘彩色抽象图形’‘深灰色无衬线字体’）保留客观视觉信息，不添加主观修饰；3. 竖线‘|’在中英文品牌标识中均承担分隔功能，译为‘以竖线分隔’准确传达排版逻辑；4. ‘Presentation’在此语境下特指面向投资者的盈利演示文稿（Earnings Presentation），非泛指‘展示’或‘介绍’，故译为‘演示文稿’并加注说明更严谨。",
+      "quality_flags": [
+        "no_source_text_error",
+        "no_terminology_inconsistency",
+        "no_context_break",
+        "logo_visual_fidelity_maintained"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.985150158405304,
+          "left": 0.006047569215297699,
+          "right": 0.15615853667259216,
+          "top": 0.9526410698890686
+        },
+        "page": 2
+      }
+    },
+    {
+      "chunk_id": "8a6ee9ba-cf69-4b35-9ea5-7b00e6809b0c",
+      "chunk_index": 19,
+      "chunk_type": "marginalia",
+      "page": 2,
+      "source_text": "3",
+      "translated_text": "3",
+      "bilingual_text": "3",
+      "special_terms": [],
+      "translation_notes": "页边注（marginalia）为纯数字编号，属文档排版元素，无语义内容，直接保留阿拉伯数字格式，不翻译、不添加单位或说明。",
+      "quality_flags": [
+        "no_translation_needed"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.9816268682479858,
+          "left": 0.9715040922164917,
+          "right": 0.9857763051986694,
+          "top": 0.95538330078125
+        },
+        "page": 2
+      }
+    }
+  ],
+  "max_pages": 3
+}

@@ -1,0 +1,19 @@
+{
+  "doc_id": "sezzle_p_pages_1_3",
+  "working_pdf": "D:\\python_project\\ocr\\translate_analy\\data\\parsed\\sezzle_p_pages_1_3\\sezzle_p_pages_1_3.pdf",
+  "translation_json": "D:\\python_project\\ocr\\translate_analy\\data\\translated\\sezzle_p_pages_1_3\\sezzle_p_pages_1_3_translation.json",
+  "translation_markdown": "D:\\python_project\\ocr\\translate_analy\\data\\translated\\sezzle_p_pages_1_3\\sezzle_p_pages_1_3_translation.md",
+  "layout_html": "D:\\python_project\\ocr\\translate_analy\\data\\translated\\sezzle_p_pages_1_3\\sezzle_p_pages_1_3_translation_layout.html",
+  "overlay_pdf": "D:\\python_project\\ocr\\translate_analy\\data\\translated\\sezzle_p_pages_1_3\\sezzle_p_pages_1_3_translation_overlay.pdf",
+  "preview_images": [
+    "D:\\python_project\\ocr\\translate_analy\\data\\translated\\sezzle_p_pages_1_3\\translated_page_1.png",
+    "D:\\python_project\\ocr\\translate_analy\\data\\translated\\sezzle_p_pages_1_3\\translated_page_2.png",
+    "D:\\python_project\\ocr\\translate_analy\\data\\translated\\sezzle_p_pages_1_3\\translated_page_3.png",
+    "D:\\python_project\\ocr\\translate_analy\\data\\translated\\sezzle_p_pages_1_3\\translated_page_4.png",
+    "D:\\python_project\\ocr\\translate_analy\\data\\translated\\sezzle_p_pages_1_3\\translated_page_5.png",
+    "D:\\python_project\\ocr\\translate_analy\\data\\translated\\sezzle_p_pages_1_3\\translated_page_6.png"
+  ],
+  "translated_chunks": 19,
+  "max_pages": 3,
+  "model": "qwen-plus"
+}

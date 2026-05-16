@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\python_project\ocr\translate_analy\scripts\run_document_pipeline.py", line 358, in <module>
+    main()
+  File "D:\python_project\ocr\translate_analy\scripts\run_document_pipeline.py", line 354, in main
+    run_pipeline(args)
+  File "D:\python_project\ocr\translate_analy\scripts\run_document_pipeline.py", line 322, in run_pipeline
+    translation_report = translate_and_render(
+                         ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\python_project\ocr\translate_analy\scripts\run_document_pipeline.py", line 237, in translate_and_render
+    log(f"[translate] {index}/{len(chunks)} chunk={chunk.get('id')} {text_preview}")
+  File "D:\python_project\ocr\translate_analy\scripts\run_document_pipeline.py", line 23, in log
+    print(message, flush=True)
+UnicodeEncodeError: 'gbk' codec can't encode character '\xae' in position 74: illegal multibyte sequence

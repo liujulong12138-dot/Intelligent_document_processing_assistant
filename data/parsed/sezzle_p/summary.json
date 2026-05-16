@@ -1,0 +1,245 @@
+{
+  "input_pdf": "D:\\python_project\\ocr\\translate_analy\\document\\sezzle_p.pdf",
+  "model_fields": [
+    "chunks",
+    "grounding",
+    "markdown",
+    "metadata",
+    "splits"
+  ],
+  "metadata": {
+    "credit_usage": 78.0,
+    "duration_ms": 24249,
+    "filename": "sezzle_p.pdf",
+    "job_id": "db998bceb88f43a4b423fbc7ade2df3d",
+    "org_id": "rpwb2ud88zmf",
+    "page_count": 26,
+    "version": "dpt-2-20260410",
+    "failed_pages": []
+  },
+  "markdown_length": 64644,
+  "split_count": 26,
+  "chunk_count": 151,
+  "grounding_count": 503,
+  "first_splits": [
+    {
+      "index": 0,
+      "keys": [
+        "chunks",
+        "class",
+        "class_",
+        "identifier",
+        "markdown",
+        "pages"
+      ],
+      "markdown_preview": "<a id='163eec10-5aef-453d-97e5-ed99a0ec46b5'></a> <::logo: Sezzle Sezzle The Responsible Way to Pay The logo features a colorful, abstract symbol resembling overlapping leaves or petals in shades of green, orange, and purple, next to the company name \"sezzle\" in lowercase letters, with the tagline \"The Responsible Way to Pay\" below.::> <a id='016e3661-02bf-49bc-8fcf-48b8dfc25d63'></a> First Quarter 2026 Earnings Presentation <a id='5fe6ccf3-89ac-4c3f-bb8c-c25e76659fb5'></a> May 6, 2026"
+    },
+    {
+      "index": 1,
+      "keys": [
+        "chunks",
+        "class",
+        "class_",
+        "identifier",
+        "markdown",
+        "pages"
+      ],
+      "markdown_preview": "<a id='1d053ec5-7ae0-4794-a08f-2d927eb9fad5'></a> ## Disclaimer **Cautionary Note Regarding Forward-Looking Statements** This presentation (the \"Presentation\") contains summary information about the activities of Sezzle as of the date of this Presentation. The information in this Presentation is of a general nature and does not purport to be complete and the information in the Presentation remains subject to change without notice. Also, the information in the Presentation should not be relied up..."
+    },
+    {
+      "index": 2,
+      "keys": [
+        "chunks",
+        "class",
+        "class_",
+        "identifier",
+        "markdown",
+        "pages"
+      ],
+      "markdown_preview": "<a id='e2351c4c-66b4-45e1-89d1-d39538caa754'></a> 1Q26 Snapshot <a id='70628cf3-dcb5-4675-990e-91b93a4cd726'></a> 1Q26 Results GMV Growth (YoY) 37.3% Total Revenue Growth (YoY) 29.2% Net Income $51.3M Net Income Margin 37.9% Adjusted EBITDA¹ $71.1M Adjusted EBITDA Margin 52.5% Total Revenue Less Transaction Related Costs² as a % of Total Revenue 74.0% Last Twelve Months (LTM) Return on Equity³ 92.0% <a id='e1d04cdd-6792-4f27-930f-32b399ea6474'></a> ## FY2026 Updated Guidance | | Feb Guidance | M..."
+    },
+    {
+      "index": 3,
+      "keys": [
+        "chunks",
+        "class",
+        "class_",
+        "identifier",
+        "markdown",
+        "pages"
+      ],
+      "markdown_preview": "<a id='cd39dbb1-3c84-4270-972e-559bb22bfbfe'></a> Strategic *Pivot* to *Subscribers*, Yielding Higher-Value Engagement <a id='beb348ec-140a-4ef4-b36f-691421c34492'></a> 44K Net New Subscribers in 1Q26 9 More Orders from Subscribers vs. Non-Subscribers on Average >35x Top 10% Anywhere Subscribers 90-days Frequency¹ 37% In-store Orders as % of Total Anywhere Orders² <::MODS³ Bar chart showing Active Subscribers and Monthly On-Demand Users over several quarters. **1Q25** Total: 658,000 Monthly On-D..."
+    },
+    {
+      "index": 4,
+      "keys": [
+        "chunks",
+        "class",
+        "class_",
+        "identifier",
+        "markdown",
+        "pages"
+      ],
+      "markdown_preview": "<a id='ec2d61bf-90c0-43fa-bb3b-113a258b7c24'></a> Accelerating Growth with Efficient Acquisition & Stronger Retention <a id='5f391758-3021-449c-9089-1caedd489f43'></a> <6 months Marketing Payback Period <::bar chart: Chart Title: Marketing Spend ($ in millions)¹ X-axis: Quarter Y-axis: Marketing Spend ($ in millions) Data: 1Q25: $5.3 2Q25: $8.8 3Q25: $8.8 4Q25: $9.3 1Q26: $11.2 Legend: Marketing Spend¹::> <a id='b03ca2f3-5944-4119-a039-507999392e18'></a> 1 Marketing Spend corresponds to the Mark..."
+    }
+  ],
+  "first_chunks": [
+    {
+      "chunk_id": "163eec10-5aef-453d-97e5-ed99a0ec46b5",
+      "chunk_type": "logo",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='163eec10-5aef-453d-97e5-ed99a0ec46b5'></a> <::logo: Sezzle Sezzle The Responsible Way to Pay The logo features a colorful, abstract symbol resembling overlapping leaves or petals in shades of green, orange, and purple, next to the company name \"sezzle\" in lowercase letters, with the tagline \"The Responsible Way to Pay\" below.::>",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "016e3661-02bf-49bc-8fcf-48b8dfc25d63",
+      "chunk_type": "text",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='016e3661-02bf-49bc-8fcf-48b8dfc25d63'></a> First Quarter 2026 Earnings Presentation",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "5fe6ccf3-89ac-4c3f-bb8c-c25e76659fb5",
+      "chunk_type": "text",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='5fe6ccf3-89ac-4c3f-bb8c-c25e76659fb5'></a> May 6, 2026",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "1d053ec5-7ae0-4794-a08f-2d927eb9fad5",
+      "chunk_type": "text",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='1d053ec5-7ae0-4794-a08f-2d927eb9fad5'></a> ## Disclaimer **Cautionary Note Regarding Forward-Looking Statements** This presentation (the \"Presentation\") contains summary information about the activities of Sezzle as of the date of this Presentation. The information in this Presentation is of a general nature and does not purport to be complete and the information in the Presentation remains subject to change without notice. Also, the information in the Presentation should not be relied up...",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    },
+    {
+      "chunk_id": "90089ba3-6899-4fb9-a195-4b5143616d73",
+      "chunk_type": "text",
+      "page": null,
+      "bbox": null,
+      "text_preview": "<a id='90089ba3-6899-4fb9-a195-4b5143616d73'></a> This presentation contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended (the \"Securities Act\"), and Section 21E of the Securities Exchange Act of 1934, as amended (the 'Exchange Act\"), including but not limited to forward-looking statements regarding anticipated new products, our ability to gain future market share, our timeline and intentions relating to operations, our business strategy,...",
+      "keys": [
+        "grounding",
+        "id",
+        "markdown",
+        "type"
+      ]
+    }
+  ],
+  "first_groundings": [
+    {
+      "id": "163eec10-5aef-453d-97e5-ed99a0ec46b5",
+      "type": "chunkLogo",
+      "page": 0,
+      "box": {
+        "bottom": 0.3622267246246338,
+        "left": 0.3847082853317261,
+        "right": 0.6178793907165527,
+        "top": 0.2072257250547409
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "016e3661-02bf-49bc-8fcf-48b8dfc25d63",
+      "type": "chunkText",
+      "page": 0,
+      "box": {
+        "bottom": 0.6873645782470703,
+        "left": 0.15655669569969177,
+        "right": 0.8467912673950195,
+        "top": 0.3947169780731201
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "5fe6ccf3-89ac-4c3f-bb8c-c25e76659fb5",
+      "type": "chunkText",
+      "page": 0,
+      "box": {
+        "bottom": 0.7819918990135193,
+        "left": 0.43882572650909424,
+        "right": 0.5619176626205444,
+        "top": 0.7232449650764465
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "1d053ec5-7ae0-4794-a08f-2d927eb9fad5",
+      "type": "chunkText",
+      "page": 1,
+      "box": {
+        "bottom": 0.2070751190185547,
+        "left": 0.02172759175300598,
+        "right": 0.9679989814758301,
+        "top": 0.029628120362758636
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    },
+    {
+      "id": "90089ba3-6899-4fb9-a195-4b5143616d73",
+      "type": "chunkText",
+      "page": 1,
+      "box": {
+        "bottom": 0.5138037204742432,
+        "left": 0.02328905463218689,
+        "right": 0.970125675201416,
+        "top": 0.21750101447105408
+      },
+      "keys": [
+        "box",
+        "confidence",
+        "low_confidence_spans",
+        "page",
+        "type"
+      ]
+    }
+  ]
+}

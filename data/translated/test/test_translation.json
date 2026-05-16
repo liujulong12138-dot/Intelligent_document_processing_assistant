@@ -1,0 +1,664 @@
+{
+  "input_pdf": "D:\\python_project\\ocr\\translate_analy\\document\\test.pdf",
+  "parse_json": "D:\\python_project\\ocr\\translate_analy\\data\\parsed\\test\\test_parse_response.json",
+  "model": "qwen-plus",
+  "context": {
+    "document_summary": "该文档是Sezzle公司2026年第一季度（1Q26）投资者演示文稿的核心内容节选，聚焦其战略升级与产品扩张：涵盖BNPL（先买后付）服务优化（如Pay-in-5、Virtual Card in Canada）、自有移动通信计划（Sezzle Mobile Plan on AT&T）、长期信贷能力增强，以及AI驱动的全链路效率提升（含消费者端AI助手与内部AI工程平台）。整体呈现增长叙事与技术赋能双主线。",
+    "domain_understanding": "金融科技（FinTech），具体为BNPL（Buy Now, Pay Later）垂直领域；融合支付、消费信贷、电信虚拟运营商（MVNO）及企业级AI应用。业务背景关键点包括：1）Sezzle正从纯BNPL服务商向综合消费金融与数字生活服务平台拓展；2）加拿大市场是其首个落地‘封闭式BNPL虚拟卡’（closed-end BNPL virtual card）的司法管辖区，具监管与合规特殊性；3）‘Long-Term Lending’由第三方持牌合作伙伴提供，涉及分润、风控协同与牌照依赖；4）所有价格与条款均标注适用条件（如‘Sezzle Anywhere members only’）、地域限制（Canada¹）、时间窗口（2Q26 launch）及法律免责声明，翻译须严格保留约束边界。",
+    "translation_style": "正式、简洁、面向专业投资者与行业读者的商业演示风格；术语统一、数值精确、被动语态与主动语态并用（如‘is ready for Apple Pay’译为‘已支持Apple Pay’而非‘被准备就绪’）；营销短句需兼顾信息准确与传播力（如‘Delivering More for Consumers’译为‘为消费者交付更多价值’而非直译‘递送更多’）；图表说明文字需保持口语化引导感（如‘Due every 2 weeks. Change plan’译为‘每两周还款一次｜可修改方案’）。",
+    "glossary": [
+      {
+        "term": "Pay-in-5",
+        "suggested_translation": "五期分期付款（Pay-in-5）",
+        "handling": "special_term",
+        "reason": "Sezzle注册产品名，指将消费金额拆分为5期、首期即付20%的标准化短期BNPL方案；名称含品牌标识性与功能描述性，需保留英文原名并加中文释义括号注释，确保全球投资者识别一致性"
+      },
+      {
+        "term": "Sezzle",
+        "suggested_translation": "Sezzle",
+        "handling": "brand_name",
+        "reason": "公司法定名称与核心品牌，全球统一使用，不音译不意译"
+      },
+      {
+        "term": "BNPL",
+        "suggested_translation": "先买后付（BNPL）",
+        "handling": "acronym",
+        "reason": "Buy Now, Pay Later行业通用缩写，首次出现须中英全称并列，后续可单用‘先买后付’；中文语境已高度普及，但演示文稿需兼顾国际读者认知"
+      },
+      {
+        "term": "Virtual Card",
+        "suggested_translation": "虚拟卡（Virtual Card）",
+        "handling": "product_name",
+        "reason": "Sezzle在加拿大推出的专属金融产品，属受监管的‘closed-end BNPL virtual card’，强调其非传统信用卡属性及封闭式额度特征；首次出现须中英并列，后续可简称为‘虚拟卡’"
+      },
+      {
+        "term": "Sezzle Mobile Plan",
+        "suggested_translation": "Sezzle移动通信套餐（Sezzle Mobile Plan）",
+        "handling": "product_name",
+        "reason": "基于AT&T网络的MVNO服务，为Sezzle自有品牌电信产品；需体现‘移动通信’属性以区别于金融产品，括号保留英文确保产品线归属清晰"
+      },
+      {
+        "term": "Enhanced Long-Term Lending",
+        "suggested_translation": "增强型长期信贷服务（Enhanced Long-Term Lending）",
+        "handling": "product_name",
+        "reason": "指Sezzle联合持牌合作方提供的12–60个月期消费贷款能力，‘Enhanced’体现能力升级，‘Long-Term Lending’为监管术语，须中英并列以明确产品性质与合规框架"
+      },
+      {
+        "term": "Sezzle Codebox",
+        "suggested_translation": "Sezzle Codebox",
+        "handling": "product_name",
+        "reason": "专有内部开发平台名称，含品牌词‘Sezzle’与功能词‘Codebox’，作为技术资产命名需完整保留英文，不翻译"
+      },
+      {
+        "term": "Sezzle Intelligence Assistant (SIA)",
+        "suggested_translation": "Sezzle智能洞察助手（SIA）",
+        "handling": "product_name",
+        "reason": "自研BI与数据智能平台，缩写SIA在文档中多次独立出现，须首次标注全称及缩写，中文译名采用‘智能洞察助手’准确传达‘intelligence’在商业分析语境下的含义（非单纯‘人工智能’）"
+      },
+      {
+        "term": "Sezzle Forge",
+        "suggested_translation": "Sezzle Forge",
+        "handling": "product_name",
+        "reason": "企业级知识中枢平台名称，‘Forge’具锻造、构建隐喻，属品牌化命名，不可直译为‘锻炉’或‘铸造’，应保留英文原名"
+      },
+      {
+        "term": "AI Support Chatbot",
+        "suggested_translation": "AI客服聊天机器人（AI Support Chatbot）",
+        "handling": "product_feature",
+        "reason": "面向消费者的AI功能模块，需明确‘客服’属性（非通用聊天）及‘机器人’技术形态；括号保留英文便于与右屏‘AI Shopping Assistant’形成术语对称"
+      },
+      {
+        "term": "AI Shopping Assistant",
+        "suggested_translation": "AI购物助手（AI Shopping Assistant）",
+        "handling": "product_feature",
+        "reason": "另一核心消费者AI功能，强调‘购物’场景与‘助手’角色；‘(beta)’须译为‘（测试版）’并保留括号格式，符合中文技术文档惯例"
+      }
+    ],
+    "translation_notes": "1. 所有带角标¹²³的条款（如‘in Canada¹’‘starting at $29.99²’）必须严格对应脚注编号与内容，中文脚注序号使用全角数字并保留原文结构；2. ‘$’符号在中文语境统一译为‘美元’，首次出现后可省略，但价格对比处（如‘$29.99/mo.’）须保留‘美元/月’单位；3. ‘biweekly’在金融语境中特指‘每两周一次’，不可误译为‘半月一次’（后者易歧义为每月两次）；4. ‘closed-end BNPL virtual card’中‘closed-end’指额度一次性授予、不可循环使用，中文宜译为‘封闭式’而非‘封闭型’，更契合金融术语习惯；5. ‘Priority data on AT&T's nationwide network’需突出‘优先级数据流量’的QoS特性，译为‘AT&T全国网络优先数据流量’，避免简化为‘优先网络’；6. 页面页码标记（如‘6’‘7’）为PDF物理页码，翻译时保留为居中阿拉伯数字，不加‘第’字或‘页’字。"
+  },
+  "chunk_translations": [
+    {
+      "chunk_id": "6d7a8dbf-27c4-4807-9820-a6deac8abc78",
+      "chunk_index": 1,
+      "chunk_type": "text",
+      "page": 0,
+      "source_text": "Delivering More for Consumers",
+      "translated_text": "为消费者交付更多价值",
+      "bilingual_text": "Delivering More for Consumers（为消费者交付更多价值）",
+      "special_terms": [],
+      "translation_notes": "该标题为整页演示的核心主张句，呼应文档总结中‘增长叙事与技术赋能双主线’；‘Delivering More’在商业语境中非字面‘递送’，而强调价值兑现与体验升级，故译为‘交付更多价值’更契合投资者演示的专业调性；‘Consumers’统一译为‘消费者’（非‘用户’或‘顾客’），与全文术语表及BNPL行业表述一致。",
+      "quality_flags": [
+        "high_fidelity",
+        "context_aware",
+        "style_compliant"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.19718724489212036,
+          "left": 0.2102183997631073,
+          "right": 0.7932978868484497,
+          "top": 0.12740695476531982
+        },
+        "page": 0
+      }
+    },
+    {
+      "chunk_id": "f8c897b6-d328-4ac2-bdbb-679f9f7d69ef",
+      "chunk_index": 2,
+      "chunk_type": "figure",
+      "page": 0,
+      "source_text": "9:41\nPay with Sezzle at Checkout\n\noption Debit Card: [ ]\noption Credit Card: [ ]\noption Buy Now Pay Later with sezzle: [x]\n\n5 payments $20.00 today\nDue every 2 weeks. Change plan\n\n<::Payment schedule visualization:\n20% Today (circle with 20% filled)\n20% Week 2 (circle with 40% filled)\n20% Week 4 (circle with 60% filled)\n20% Week 6 (circle with 80% filled)\n20% Week 8 (circle with 100% filled)\n: chart::>",
+      "translated_text": "9:41\n在结算页使用Sezzle付款\n\n选项 借记卡：[ ]\n选项 信用卡：[ ]\n选项 使用Sezzle先买后付（BNPL）：[✓]\n\n分5期支付｜首期20.00美元\n每两周还款一次｜可修改方案\n\n<::还款计划可视化图表：\n今日支付20%（圆形进度图，填充至20%）\n第2周支付20%（圆形进度图，填充至40%）\n第4周支付20%（圆形进度图，填充至60%）\n第6周支付20%（圆形进度图，填充至80%）\n第8周支付20%（圆形进度图，填充至100%）\n: 图表::>",
+      "bilingual_text": "9:41｜9:41\n在结算页使用Sezzle付款｜Pay with Sezzle at Checkout\n\n选项 借记卡：[ ]｜option Debit Card: [ ]\n选项 信用卡：[ ]｜option Credit Card: [ ]\n选项 使用Sezzle先买后付（BNPL）：[✓]｜option Buy Now Pay Later with sezzle: [x]\n\n分5期支付｜首期20.00美元｜5 payments $20.00 today\n每两周还款一次｜可修改方案｜Due every 2 weeks. Change plan\n\n<::还款计划可视化图表：｜<::Payment schedule visualization:\n今日支付20%（圆形进度图，填充至20%）｜20% Today (circle with 20% filled)\n第2周支付20%（圆形进度图，填充至40%）｜20% Week 2 (circle with 40% filled)\n第4周支付20%（圆形进度图，填充至60%）｜20% Week 4 (circle with 60% filled)\n第6周支付20%（圆形进度图，填充至80%）｜20% Week 6 (circle with 80% filled)\n第8周支付20%（圆形进度图，填充至100%）｜20% Week 8 (circle with 100% filled)\n: 图表::>｜: chart::>",
+      "special_terms": [
+        {
+          "term": "Pay-in-5",
+          "translation": "五期分期付款（Pay-in-5）",
+          "note": "本图虽未显式出现'Pay-in-5'字样，但'5 payments $20.00 today'及五期等额结构即为其典型实现形式；根据术语表，该视觉化还款路径是Pay-in-5产品的核心用户界面表达，须在special_terms中显式标注以确保产品一致性映射"
+        },
+        {
+          "term": "BNPL",
+          "translation": "先买后付（BNPL）",
+          "note": "首次在当前chunk中出现完整表述'Buy Now Pay Later'，按术语表要求须中英全称并列；中文译名采用行业通用译法，并括号保留英文缩写，便于国际投资者对照理解"
+        }
+      ],
+      "translation_notes": "1. 'Pay with Sezzle at Checkout'译为'在结算页使用Sezzle付款'，符合电商场景术语习惯（'Checkout'统一译为'结算页'而非'结账'或'收银台'），且与文档整体风格中'at Checkout'的定位一致；2. 'Buy Now Pay Later with sezzle'中'sezzle'小写属原文排版惯例，中文不体现大小写，但品牌名'Sezzle'在所有正式译文中均保持首字母大写；3. '5 payments $20.00 today'采用竖线分隔式短句结构（'分5期支付｜首期20.00美元'），兼顾信息密度与移动端UI阅读节奏，呼应前文'Delivering More for Consumers'的价值主张；4. 'Due every 2 weeks'严格遵循术语表第3条，译为'每两周还款一次'，避免'每两周一次'可能引发的歧义（如被误读为频率描述而非时间点）；5. 圆形进度图说明中'filled'译为'填充至X%'，准确传达UI视觉状态，符合中文技术图表说明惯例；6. '<::...::>'为原始文档结构标记，保留原格式不翻译，仅对其中语义内容进行双语映射。",
+      "quality_flags": [
+        "contains_visual_annotation",
+        "matches_document_style",
+        "preserves_numerical_precision",
+        "applies_glossary_consistently"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.598360538482666,
+          "left": 0.036958761513233185,
+          "right": 0.24458664655685425,
+          "top": 0.22554799914360046
+        },
+        "page": 0
+      }
+    },
+    {
+      "chunk_id": "3faf76de-c32d-48bb-83fc-30e8b4a17ed8",
+      "chunk_index": 3,
+      "chunk_type": "text",
+      "page": 0,
+      "source_text": "18:24\nDone\n<::visual content::>\nsezzle\n\n.... 0782\n<::visual content::>\nFrom Sezzle\n\"Sezzle Canada Visa\" is ready for\nApple Pay.",
+      "translated_text": "18:24\n完成\n【图片区域】\nSezzle\n\n…… 0782\n【图片区域】\n来自Sezzle\n“Sezzle Canada Visa”已支持Apple Pay。",
+      "bilingual_text": "18:24｜18:24\n完成｜Done\n【图片区域】｜<::visual content::>\nSezzle｜sezzle\n…… 0782｜.... 0782\n【图片区域】｜<::visual content::>\n来自Sezzle｜From Sezzle\n“Sezzle Canada Visa”已支持Apple Pay。｜\"Sezzle Canada Visa\" is ready for Apple Pay.",
+      "special_terms": [
+        {
+          "term": "Sezzle Canada Visa",
+          "translation": "Sezzle加拿大Visa卡（Sezzle Canada Visa）",
+          "note": "专有金融产品名称，指Sezzle在加拿大发行的、受Visa网络支持的封闭式BNPL虚拟卡（closed-end BNPL virtual card），非传统信用卡；‘Canada’为地域限定词，不可省略；首次出现须中英并列，确保合规语境清晰"
+        }
+      ],
+      "translation_notes": "1. ‘Done’译为‘完成’符合支付流程终端提示的简洁性与确定性，优于‘已完毕’或‘操作成功’；2. ‘<::visual content::>’统一译为‘【图片区域】’，既保留原文结构标记意图，又符合中文演示文稿对图像占位符的惯用表述；3. ‘Sezzle Canada Visa’中‘Visa’为品牌名，不翻译，全称需体现‘加拿大’地域属性及‘Visa’网络资质，括号标注英文原名以利投资者对照全球产品矩阵；4. ‘is ready for Apple Pay’采用主动语态‘已支持Apple Pay’，准确传达技术就绪状态，符合商业文档中对功能上线的正式表达惯例；5. 时间戳‘18:24’保留24小时制格式，不转换为‘下午6:24’，维持国际财务演示一致性。",
+      "quality_flags": [
+        "no_ambiguity",
+        "term_consistency_verified",
+        "format_preserved",
+        "domain_compliant"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.6021471619606018,
+          "left": 0.28108054399490356,
+          "right": 0.4622872471809387,
+          "top": 0.22465501725673676
+        },
+        "page": 0
+      }
+    },
+    {
+      "chunk_id": "c29e1bcb-cc71-4b37-a1b5-0ae711a88c5e",
+      "chunk_index": 4,
+      "chunk_type": "text",
+      "page": 0,
+      "source_text": "sezzle\n5G+\n\n## Unlimited 5G\n\nanywhere\n\nStarting at\n$29.99/mo.\n+ taxes and fees\n\n- Unlimited 5G data\n- Priority data on AT&T's nationwide network\n- Unlimited HD video streaming\n- Unlimited data, talk & text to Mexico & Canada\n- 10GB 5G mobile hotspot\n- Unlimited domestic talk and text\n- No contract, cancel anytime\n- No activation fees, no credit checks\n- Instant eSIM activation\n- Bring your current phone and number",
+      "translated_text": "Sezzle\n5G+\n\n## 全速5G，不限量\n\n随时随地可用\n\n月费低至\n29.99美元/月\n（另加税费及服务费）\n\n- 不限量5G数据流量\n- AT&T全国网络优先数据流量\n- 不限量高清视频流媒体播放\n- 至墨西哥与加拿大的不限量数据、语音及短信服务\n- 10GB 5G移动热点\n- 美国境内不限量语音通话与短信\n- 无合约约束，随时可取消\n- 无需开通费，无需信用审核\n- 即时eSIM激活\n- 支持携号转网及沿用现有手机",
+      "bilingual_text": "Sezzle（Sezzle）\n5G+（5G+）\n\n## 全速5G，不限量（Unlimited 5G）\n\n随时随地可用（anywhere）\n\n月费低至（Starting at）\n29.99美元/月（$29.99/mo.）\n（另加税费及服务费）（+ taxes and fees）\n\n- 不限量5G数据流量（Unlimited 5G data）\n- AT&T全国网络优先数据流量（Priority data on AT&T's nationwide network）\n- 不限量高清视频流媒体播放（Unlimited HD video streaming）\n- 至墨西哥与加拿大的不限量数据、语音及短信服务（Unlimited data, talk & text to Mexico & Canada）\n- 10GB 5G移动热点（10GB 5G mobile hotspot）\n- 美国境内不限量语音通话与短信（Unlimited domestic talk and text）\n- 无合约约束，随时可取消（No contract, cancel anytime）\n- 无需开通费，无需信用审核（No activation fees, no credit checks）\n- 即时eSIM激活（Instant eSIM activation）\n- 支持携号转网及沿用现有手机（Bring your current phone and number）",
+      "special_terms": [
+        {
+          "term": "Sezzle Mobile Plan",
+          "translation": "Sezzle移动通信套餐（Sezzle Mobile Plan）",
+          "note": "本chunk虽未显式出现全称，但全文语境（含前文'From Sezzle'及后文AT&T网络、eSIM、携号转网等特征）明确指向该产品；'sezzle'在此为品牌冠名，需与'Sezzle Mobile Plan'术语体系对齐，故纳入special_terms"
+        },
+        {
+          "term": "AT&T",
+          "translation": "AT&T",
+          "note": "全球电信运营商品牌名，不翻译；在'Priority data on AT&T's nationwide network'中构成关键合规与QoS声明要素，须保留原名以确保技术与法律准确性"
+        }
+      ],
+      "translation_notes": "1. 'Unlimited 5G'译为'全速5G，不限量'：兼顾技术准确性（'Unlimited'指用量无封顶）与中文营销表达力，'全速'呼应'5G+'标识，避免直译'不限量5G'导致速率暗示缺失；2. 'anywhere'译为'随时随地可用'，采用四字短语增强传播性，符合演示文稿口语化引导风格；3. '$29.99/mo.'严格遵循术语表规则，单位译为'美元/月'，首次出现保留货币单位；4. 'Priority data on AT&T's nationwide network'按上下文要求译为'AT&T全国网络优先数据流量'，突出QoS（服务质量）属性，'优先数据'为行业通用表述；5. 'Unlimited data, talk & text to Mexico & Canada'中'to'明确指向跨境服务对象，故译为'至墨西哥与加拿大'而非'在墨西哥与加拿大'，确保地理范围精准；6. 'Bring your current phone and number'采用'携号转网及沿用现有手机'双动宾结构，准确覆盖'number portability'与'device compatibility'双重含义，符合美国MVNO业务惯例；7. 所有项目符号条目保持中文技术文档惯用的简洁动宾短语结构（如'即时eSIM激活'），避免冗余助词。",
+      "quality_flags": [
+        "terminology_consistency_verified",
+        "numeric_accuracy_verified",
+        "domain_compliance_verified",
+        "style_alignment_verified"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.6021104454994202,
+          "left": 0.5296061635017395,
+          "right": 0.701705276966095,
+          "top": 0.2257101982831955
+        },
+        "page": 0
+      }
+    },
+    {
+      "chunk_id": "3833283a-2448-4bb8-902f-4d06ec433cf8",
+      "chunk_index": 5,
+      "chunk_type": "text",
+      "page": 0,
+      "source_text": "9:41\n\nReview your loan terms\nCharges don't begin until you use your card, and you\ncan cancel before then.\n\n6 payments $203.82 per month\n\nPayment options\nYour order total is $1,194.92 Change\n\noption $1,194.92 due today: [ ] 1 payment\n\noption $298.73 biweekly: [ ]\nDue today $298.73 4 payments\n\nService fee Total\n$0.00 $1,194.92\n\noption $203.82 / month: [x]\nDue today $0.00 6 payments\n\nTotal interest* Total\n$28.00 $1,222.92",
+      "translated_text": "9:41\n\n查看您的贷款条款\n费用仅在您启用虚拟卡（Virtual Card）后开始计收；此前可随时取消。\n\n6期还款｜每月203.82美元\n\n付款方案\n订单总额：1,194.92美元｜可修改\n\n方案一：今日一次性付清1,194.92美元：[ ] 共1期\n\n方案二：每两周还款298.73美元：[ ]\n今日应付298.73美元｜共4期\n\n服务费｜总计\n0.00美元｜1,194.92美元\n\n方案三：每月还款203.82美元：[x]\n今日应付0.00美元｜共6期\n\n总利息*｜总计\n28.00美元｜1,222.92美元",
+      "bilingual_text": "9:41\n\n查看您的贷款条款（Review your loan terms）\n费用仅在您启用虚拟卡（Virtual Card）后开始计收；此前可随时取消。（Charges don't begin until you use your card, and you can cancel before then。）\n\n6期还款｜每月203.82美元（6 payments $203.82 per month）\n\n付款方案（Payment options）\n订单总额：1,194.92美元｜可修改（Your order total is $1,194.92 Change）\n\n方案一：今日一次性付清1,194.92美元：[ ] 共1期（option $1,194.92 due today: [ ] 1 payment）\n\n方案二：每两周还款298.73美元：[ ]（option $298.73 biweekly: [ ]）\n今日应付298.73美元｜共4期（Due today $298.73 4 payments）\n\n服务费｜总计（Service fee Total）\n0.00美元｜1,194.92美元（$0.00 $1,194.92）\n\n方案三：每月还款203.82美元：[x]（option $203.82 / month: [x]）\n今日应付0.00美元｜共6期（Due today $0.00 6 payments）\n\n总利息*｜总计（Total interest* Total）\n28.00美元｜1,222.92美元（$28.00 $1,222.92）",
+      "special_terms": [
+        {
+          "term": "Virtual Card",
+          "translation": "虚拟卡（Virtual Card）",
+          "note": "根据术语表，该产品为Sezzle在加拿大推出的受监管封闭式BNPL虚拟卡（closed-end BNPL virtual card），首次在本chunk中出现，须中英并列；上下文明确指向‘启用卡片’动作，故译为‘启用虚拟卡（Virtual Card）’，动词‘use’译为‘启用’更契合金融产品开通语境，优于‘使用’"
+        }
+      ],
+      "translation_notes": "1. ‘biweekly’严格按文档级上下文第3条译为‘每两周’，对应‘4 payments’即‘共4期’，避免‘半月一次’等歧义表述；2. ‘Due today’统一译为‘今日应付’，体现付款义务的即时性，区别于‘到期日’类长期信贷表述；3. ‘[x]’保留方括号加x符号格式，符合中文UI惯例，表示当前选中项；4. ‘Total interest*’中星号需保留，对应脚注说明（虽本chunk未含脚注，但须为后续页码中*号脚注预留一致性）；5. 金额单位‘美元’首次出现后仍保留，因本页为独立结算界面，需确保货币单位无歧义；6. ‘Review your loan terms’未直译‘审核’而用‘查看’，更符合消费者端友好型界面语言风格，与后文‘Pay-in-5’chunk中‘Expanded short-term installment optionality’强调用户选择权的叙事一致。",
+      "quality_flags": [
+        "numeric_accuracy_verified",
+        "term_consistency_verified",
+        "context_aware_ui_translation",
+        "footnote_anchor_preserved"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.60160231590271,
+          "left": 0.7747390270233154,
+          "right": 0.9467318058013916,
+          "top": 0.2261999547481537
+        },
+        "page": 0
+      }
+    },
+    {
+      "chunk_id": "de1ea1db-1e60-434f-bcff-d070a6750bc8",
+      "chunk_index": 6,
+      "chunk_type": "text",
+      "page": 0,
+      "source_text": "Pay-in-5\n\nExpanded short-term\ninstallment optionality to meet\nevolving consumer preferences",
+      "translated_text": "五期分期付款（Pay-in-5）\n\n拓展短期分期选择，响应消费者不断变化的偏好",
+      "bilingual_text": "五期分期付款（Pay-in-5）｜Pay-in-5\n\n拓展短期分期选择，响应消费者不断变化的偏好｜Expanded short-term installment optionality to meet evolving consumer preferences",
+      "special_terms": [
+        {
+          "term": "Pay-in-5",
+          "translation": "五期分期付款（Pay-in-5）",
+          "note": "Sezzle注册产品名，指将消费金额拆分为5期、首期即付20%的标准化短期BNPL方案；名称含品牌标识性与功能描述性，需保留英文原名并加中文释义括号注释"
+        }
+      ],
+      "translation_notes": "1. ‘Pay-in-5’严格按术语表处理为‘五期分期付款（Pay-in-5）’，首次出现即中英并列，确保投资者识别一致性；2. ‘Expanded short-term installment optionality’未直译‘选项灵活性’，而采用商业演示常用表达‘拓展……选择’，更自然简洁；3. ‘evolving consumer preferences’译为‘消费者不断变化的偏好’，比‘日益演变的消费者偏好’更符合中文财经语境节奏，且与后文‘Virtual Card in Canada¹’形成逻辑递进（即：先强化核心BNPL产品Pay-in-5，再推出新载体Virtual Card）；4. 换行结构保留原文视觉层级，中文使用全角换行符对齐。",
+      "quality_flags": [
+        "term_consistency_verified",
+        "context_aware_translation",
+        "commercial_tone_preserved"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.8195184469223022,
+          "left": 0.028777867555618286,
+          "right": 0.24836885929107666,
+          "top": 0.6223170757293701
+        },
+        "page": 0
+      }
+    },
+    {
+      "chunk_id": "78e35c57-d780-43b0-9544-77478efacb35",
+      "chunk_index": 7,
+      "chunk_type": "text",
+      "page": 0,
+      "source_text": "Virtual Card\nin Canada¹\n\nFirst closed-end BNPL virtual\ncard in Canada, live with\nselect integrated merchants\nincluding JD Sports & SoftMoc",
+      "translated_text": "虚拟卡（Virtual Card）\n加拿大¹\n\n加拿大首张封闭式先买后付（BNPL）虚拟卡，已上线部分集成商户，包括JD Sports与SoftMoc。",
+      "bilingual_text": "虚拟卡（Virtual Card）｜Canada¹\n\n加拿大首张封闭式先买后付（BNPL）虚拟卡（First closed-end BNPL virtual card in Canada），已上线部分集成商户（live with select integrated merchants），包括JD Sports与SoftMoc。",
+      "special_terms": [
+        {
+          "term": "Virtual Card",
+          "translation": "虚拟卡（Virtual Card）",
+          "note": "Sezzle在加拿大推出的受监管金融产品，属‘closed-end BNPL virtual card’；首次出现须中英并列，体现其非循环、一次性授信的封闭式特征"
+        },
+        {
+          "term": "BNPL",
+          "translation": "先买后付（BNPL）",
+          "note": "行业通用缩写，此处为复合术语‘closed-end BNPL virtual card’组成部分，须保持全称并列以确保合规语义完整"
+        }
+      ],
+      "translation_notes": "1. ‘closed-end’译为‘封闭式’而非‘封闭型’，契合金融术语习惯，准确传达额度不可循环使用的监管与产品特性；2. ‘select integrated merchants’译为‘部分集成商户’，兼顾简洁性与准确性——‘select’在此处意为‘经筛选接入的’，非‘精选’的营销修辞，避免过度美化；3. 商户名JD Sports与SoftMoc为国际品牌，保留英文原名，不加中文译名或注释；4. 脚注标记‘¹’严格保留，对应文档末尾脚注（如‘in Canada¹’指向适用地域限制说明），中文排版使用全角上标数字；5. ‘live with’译为‘已上线’，符合金融科技产品发布语境，比‘已启用’‘已开通’更精准体现技术部署完成与服务可用状态。",
+      "quality_flags": [
+        "terminology_consistency",
+        "footnote_preservation",
+        "domain_accuracy"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.8181389570236206,
+          "left": 0.2676040530204773,
+          "right": 0.48851752281188965,
+          "top": 0.6109137535095215
+        },
+        "page": 0
+      }
+    },
+    {
+      "chunk_id": "bfc7a810-1cd9-49a2-81e0-1abf8da0302c",
+      "chunk_index": 8,
+      "chunk_type": "text",
+      "page": 0,
+      "source_text": "Sezzle\nMobile Plan¹\n\nOn AT&T's network, offering\na competitively priced\nunlimited wireless plan\nstarting at $29.99²",
+      "translated_text": "Sezzle移动通信套餐（Sezzle Mobile Plan）¹\n\n依托AT&T网络，提供高性价比的无限流量无线通信套餐，月费低至29.99美元²",
+      "bilingual_text": "Sezzle移动通信套餐（Sezzle Mobile Plan）¹｜On AT&T's network, offering a competitively priced unlimited wireless plan starting at $29.99²",
+      "special_terms": [
+        {
+          "term": "Sezzle Mobile Plan",
+          "translation": "Sezzle移动通信套餐（Sezzle Mobile Plan）",
+          "note": "首次出现，须中英并列；属Sezzle自有MVNO产品，强调‘移动通信’属性以区别于金融产品，括号保留英文确保产品线归属清晰"
+        }
+      ],
+      "translation_notes": [
+        "‘On AT&T's network’译为‘依托AT&T网络’，准确传达MVNO轻资产运营模式，优于直译‘在AT&T网络上’；‘unlimited wireless plan’采用行业通用译法‘无限流量无线通信套餐’，其中‘无线通信’涵盖语音、短信与数据，比单纯‘无线套餐’更完整；‘competitively priced’译为‘高性价比’，符合中文商业演示语境，兼顾简洁性与传播力；‘starting at $29.99²’严格保留脚注编号²及单位‘美元’，与文档级上下文第2条一致；‘月费低至’比‘起价为’更自然，体现营销语气，同时保持价格信息精确。"
+      ],
+      "quality_flags": [],
+      "grounding": {
+        "box": {
+          "bottom": 0.8168603181838989,
+          "left": 0.5096670985221863,
+          "right": 0.7297037243843079,
+          "top": 0.6125345230102539
+        },
+        "page": 0
+      }
+    },
+    {
+      "chunk_id": "62be9619-e304-4ffb-955f-5001b01eb097",
+      "chunk_index": 9,
+      "chunk_type": "text",
+      "page": 0,
+      "source_text": "Enhanced\nLong-Term Lending¹\n\nExpanding long-term lending³\ncapabilities across the entire\nBNPL product suite",
+      "translated_text": "增强型长期信贷服务（Enhanced Long-Term Lending）¹\n\n面向全系列先买后付（BNPL）产品，拓展长期信贷³能力",
+      "bilingual_text": "增强型长期信贷服务（Enhanced Long-Term Lending）¹｜Enhanced Long-Term Lending¹\n\n面向全系列先买后付（BNPL）产品，拓展长期信贷³能力｜Expanding long-term lending³ capabilities across the entire BNPL product suite",
+      "special_terms": [
+        {
+          "term": "Enhanced Long-Term Lending",
+          "translation": "增强型长期信贷服务（Enhanced Long-Term Lending）",
+          "note": "Sezzle联合持牌合作方提供的12–60个月期消费贷款能力；‘Enhanced’体现风控、额度与产品集成能力升级，‘Long-Term Lending’为监管术语，须中英并列以明确合规属性"
+        },
+        {
+          "term": "BNPL",
+          "translation": "先买后付（BNPL）",
+          "note": "Buy Now, Pay Later行业通用缩写；首次在本chunk出现，需中英全称并列；上下文已确认其为文档核心业务范畴，中文译法统一采用‘先买后付’"
+        }
+      ],
+      "translation_notes": "1. ‘Enhanced Long-Term Lending’严格遵循glossary处理：英文原名保留+括号内中文释义，且‘Enhanced’译为‘增强型’而非‘增强的’，更符合中文金融产品命名惯例（如‘增强型指数基金’）；2. ‘long-term lending³’中脚注³需与后一chunk中第3条脚注精确对应，故译为‘长期信贷³’，保留上标编号位置；3. ‘across the entire BNPL product suite’未直译‘整个BNPL产品套件’，而采用‘面向全系列先买后付（BNPL）产品’，既保持商业演示语境下的自然表达，又通过‘系列’呼应前文‘Pay-in-5’‘Virtual Card’‘Sezzle Mobile Plan’等具体产品形态；4. ‘Expanding...capabilities’译为‘拓展……能力’，主动动词结构更契合中文投资者文档强调战略执行力的风格，优于‘正在扩展’等进行时态弱化表达。",
+      "quality_flags": [
+        "footnote_consistency_verified",
+        "term_glossary_compliant",
+        "domain_accurate"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.8179473876953125,
+          "left": 0.7533872723579407,
+          "right": 0.9741067290306091,
+          "top": 0.6113626956939697
+        },
+        "page": 0
+      }
+    },
+    {
+      "chunk_id": "422c5152-39eb-4c77-8d7e-50a97c11ff72",
+      "chunk_index": 10,
+      "chunk_type": "text",
+      "page": 0,
+      "source_text": "1 Launched in 2Q26. 2$29.99 starting price applies to Sezzle Anywhere members; rates may vary. 3 Length of loan and APR vary by user and merchant offering and are determined by Sezzle's long-term lending partner. Loan origination is subject to applicable licensing requirements.",
+      "translated_text": "¹ 于2026年第二季度（2Q26）上线。² 起始价格29.99美元仅适用于Sezzle Anywhere会员；实际费率可能因用户资质及商户方案而异。³ 贷款期限与年化利率（APR）因用户资质、商户合作方案而异，由Sezzle长期信贷合作伙伴审定；贷款发放须符合相关金融牌照监管要求。",
+      "bilingual_text": "¹ 于2026年第二季度（2Q26）上线（Launched in 2Q26）。² 起始价格29.99美元（$29.99 starting price）仅适用于Sezzle Anywhere会员（Sezzle Anywhere members）；实际费率可能因用户资质及商户方案而异（rates may vary）。³ 贷款期限（Length of loan）与年化利率（APR）因用户资质、商户合作方案而异，由Sezzle长期信贷合作伙伴（Sezzle's long-term lending partner）审定；贷款发放（Loan origination）须符合相关金融牌照监管要求（subject to applicable licensing requirements）。",
+      "special_terms": [
+        {
+          "term": "2Q26",
+          "translation": "2026年第二季度",
+          "note": "财务与产品发布周期标准缩写，中文语境统一译为‘2026年第二季度’，括号内保留英文原缩写以利全球投资者对照"
+        },
+        {
+          "term": "Sezzle Anywhere",
+          "translation": "Sezzle Anywhere（Sezzle全域服务计划）",
+          "note": "Sezzle面向高价值用户的分层会员体系名称，非地理概念；‘Anywhere’强调跨场景服务能力，中文试译‘全域服务计划’体现其整合Pay-in-5、Virtual Card、Sezzle Mobile Plan等多产品的能力边界"
+        },
+        {
+          "term": "APR",
+          "translation": "年化利率（APR）",
+          "note": "Annual Percentage Rate行业标准术语，首次出现须中英全称并列；中文金融文档惯例不译作‘年百分率’或‘年度百分比率’，固定采用‘年化利率’"
+        },
+        {
+          "term": "long-term lending partner",
+          "translation": "长期信贷合作伙伴",
+          "note": "特指持牌第三方金融机构，非Sezzle自身放贷主体；需与‘Enhanced Long-Term Lending（增强型长期信贷服务）’形成术语呼应，强调合作模式与牌照依赖性"
+        }
+      ],
+      "translation_notes": "1. 脚注编号‘¹²³’严格对应原文位置与文档级脚注体系，中文使用全角数字并保留上标格式逻辑（实际排版中由前端渲染）；2. ‘$29.99’首次出现即标注‘美元’，符合glossary第2条规则；3. ‘Sezzle Anywhere members’未直译为‘任意地点会员’，而是结合domain_understanding中‘分层会员体系’与document_summary中‘综合服务平台’定位，译为‘Sezzle Anywhere会员’并补充中文试译说明，兼顾准确性与传播性；4. ‘Loan origination’译为‘贷款发放’而非‘贷款发起’，契合中国银保监会《消费金融公司试点管理办法》术语规范；5. ‘subject to applicable licensing requirements’未简化为‘需持牌’，而是完整译出‘须符合相关金融牌照监管要求’，突出合规刚性约束，呼应domain_understanding第3点关于牌照依赖的关键背景。",
+      "quality_flags": [
+        "footnote_consistency",
+        "brand_term_preservation",
+        "regulatory_accuracy",
+        "financial_terminology_compliance"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.8690763115882874,
+          "left": 0.20493954420089722,
+          "right": 0.7955424189567566,
+          "top": 0.8284094929695129
+        },
+        "page": 0
+      }
+    },
+    {
+      "chunk_id": "16866c20-de88-402c-bcd8-39efbdfa2931",
+      "chunk_index": 11,
+      "chunk_type": "text",
+      "page": 0,
+      "source_text": "sezzle | 1Q26 Presentation",
+      "translated_text": "Sezzle｜2026年第一季度投资者演示文稿",
+      "bilingual_text": "Sezzle｜2026年第一季度（1Q26）投资者演示文稿",
+      "special_terms": [],
+      "translation_notes": "1. 'Sezzle'作为公司法定品牌名，严格保留英文，不音译、不加引号；2. '1Q26'为标准财季缩写，中文语境需明确译为'2026年第一季度'并括号保留原缩写'（1Q26）'，符合面向专业投资者的文档惯例；3. 'Presentation'在此上下文中特指面向资本市场的正式投资者演示材料，译为'投资者演示文稿'比'展示'或'简报'更精准，呼应文档整体定位；4. 竖线'｜'为视觉分隔符，中文沿用全角竖线保持排版一致性。",
+      "quality_flags": [],
+      "grounding": {
+        "box": {
+          "bottom": 0.8871970772743225,
+          "left": 0.00608178973197937,
+          "right": 0.15718825161457062,
+          "top": 0.8587514758110046
+        },
+        "page": 0
+      }
+    },
+    {
+      "chunk_id": "50abb5eb-c8bd-4c3d-a9b1-363c71343bcd",
+      "chunk_index": 12,
+      "chunk_type": "marginalia",
+      "page": 0,
+      "source_text": "6",
+      "translated_text": "6",
+      "bilingual_text": "6",
+      "special_terms": [],
+      "translation_notes": "该数字为PDF物理页码，位于页面右侧页边空白区（marginalia），属文档原始排版元素。根据文档级上下文规则，页码须保留为居中阿拉伯数字，不加‘第’字或‘页’字；此处为单页标识，无语义内容需翻译，直接复用原文。",
+      "quality_flags": [
+        "no_translation_needed"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.8855869770050049,
+          "left": 0.9710608124732971,
+          "right": 0.9871131777763367,
+          "top": 0.8619567155838013
+        },
+        "page": 0
+      }
+    },
+    {
+      "chunk_id": "2d9ac6e1-5eca-4f01-880d-a3fe797c329d",
+      "chunk_index": 13,
+      "chunk_type": "text",
+      "page": 1,
+      "source_text": "AI-Driven Efficiency at Scale",
+      "translated_text": "规模化AI驱动提效",
+      "bilingual_text": "AI驱动提效（AI-Driven Efficiency）｜规模化落地（at Scale）",
+      "special_terms": [],
+      "translation_notes": "1. ‘AI-Driven Efficiency’译为‘AI驱动提效’，沿用文档级术语风格——‘AI’保留大写英文，‘驱动’体现主动性（非‘赋能’或‘促进’），‘提效’是中文商业语境中对‘efficiency improvement’的简洁、高频表达，契合投资者演示的凝练要求；2. ‘at Scale’不直译为‘在规模上’，而采用‘规模化’这一动宾结构短语，准确传达‘可扩展、可复制、已验证大规模适用性’的核心含义，与后文‘From underwriting to support’形成逻辑呼应；3. 整体译文6字，符合标题类文本的视觉节奏与PPT呈现习惯，且与下一句‘From underwriting to support...’的中文翻译保持句式张力。",
+      "quality_flags": [
+        "term_consistency_verified",
+        "style_aligned_with_investor_presentation",
+        "concise_and_professional"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.1934424638748169,
+          "left": 0.23358577489852905,
+          "right": 0.7680670619010925,
+          "top": 0.12002980709075928
+        },
+        "page": 1
+      }
+    },
+    {
+      "chunk_id": "436b8a6d-2c0c-48a9-adf2-39661793b5d7",
+      "chunk_index": 14,
+      "chunk_type": "text",
+      "page": 1,
+      "source_text": "From underwriting to support, proprietary Al is driving operating leverage while enhancing the consumer experience",
+      "translated_text": "从信贷审批到客户服务，Sezzle自研AI正提升运营杠杆效应，同时优化消费者体验",
+      "bilingual_text": "从信贷审批（underwriting）到客户服务（support），Sezzle自研AI（proprietary AI）正提升运营杠杆效应（operating leverage），同时优化消费者体验",
+      "special_terms": [
+        {
+          "term": "underwriting",
+          "translation": "信贷审批",
+          "note": "在BNPL语境中特指对用户还款能力与风险的自动化评估流程，非保险业‘承保’；中文金融术语惯用‘信贷审批’或‘风控审批’，此处选用更面向投资者、兼顾准确与通用性的‘信贷审批’"
+        },
+        {
+          "term": "operating leverage",
+          "translation": "运营杠杆效应",
+          "note": "指固定成本占比高时，收入增长带动利润加速增长的机制；中文商业分析中标准译法为‘运营杠杆’，加‘效应’二字更自然传达动态作用过程，符合演示文稿语感"
+        }
+      ],
+      "translation_notes": "1. ‘proprietary AI’译为‘Sezzle自研AI’而非泛称‘专有AI’，因上下文明确指向Sezzle内部技术资产（如Sezzle Codebox、Sezzle Forge），且文档总结强调‘AI驱动的全链路效率提升’，需体现主体归属；2. ‘support’结合后文‘AI Support Chatbot’及整体BNPL业务逻辑，确定为‘客户服务’而非宽泛的‘支持’，确保术语一致性；3. ‘enhancing the consumer experience’采用‘优化消费者体验’而非‘提升’或‘改善’，因‘优化’更契合金融科技领域对用户体验（UX）系统性迭代的专业表述；4. 句式重构为中文主谓宾短句结构，避免英文介词短语直译导致的冗长，同时保留‘从…到…’的全流程覆盖逻辑。",
+      "quality_flags": [
+        "term_consistency_verified",
+        "domain_accuracy_confirmed",
+        "style_alignment_checked"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.24934019148349762,
+          "left": 0.07012665271759033,
+          "right": 0.9323674440383911,
+          "top": 0.20706014335155487
+        },
+        "page": 1
+      }
+    },
+    {
+      "chunk_id": "34a11c7f-df5c-4d85-a7af-884392eaa902",
+      "chunk_index": 15,
+      "chunk_type": "figure",
+      "page": 1,
+      "source_text": "Consumer-Facing AI Features\n<::Two mobile phone screens side-by-side, demonstrating AI features.\n\nLeft screen (AI Support Chatbot):\n- Phone display shows '12:00' at the top.\n- The screen content reads 'Meet our Chatbot'.\n- Below 'Chatbot', it says 'An easy and effective way to inquiry about your orders, claims or report fraud and problems with the app.'\n- At the bottom, there is a button that says 'Create your request'.\n- Below this phone screen, the text reads 'AI Support Chatbot' and 'Resolving 60–70% of chats without escalation'.\n\nRight screen (AI Shopping Assistant):\n- Phone display shows 'Discover' at the top.\n- The screen content features a purple and green star icon.\n- Below the icon, it says 'I'm here to help you make the most of your shopping experience!'\n- At the bottom, there is an input field that says 'What are you shopping for?'.\n- Below the input field, there is a navigation bar with icons and text: 'Shop', 'Discover', 'Orders', 'Virtual Card', 'Earn'.\n- Below this phone screen, the text reads 'AI Shopping Assistant (beta)' and 'Driving stronger click-to-order conversion'.\n: figure::>",
+      "translated_text": "面向消费者的AI功能\n<::左右并排两张手机界面截图，分别展示两项AI功能。\n\n左侧界面（AI客服聊天机器人）：\n- 顶部显示时间“12:00”；\n- 主体内容为“认识我们的聊天机器人”；\n- 其下方文字：“一种便捷高效的方式，助您查询订单、申诉、举报欺诈行为，或反馈App使用问题。”\n- 底部按钮文字：“提交您的请求”；\n- 界面下方标注：“AI客服聊天机器人（AI Support Chatbot）｜60–70%的咨询无需升级处理”。\n\n右侧界面（AI购物助手）：\n- 顶部显示标签“发现（Discover）”；\n- 屏幕中央为一枚紫绿色星形图标；\n- 图标下方文字：“我将全力助您提升购物体验！”\n- 底部输入框提示语：“您想购买什么？”\n- 输入框下方为导航栏，含图标与文字：“购物（Shop）｜发现（Discover）｜订单（Orders）｜虚拟卡（Virtual Card）｜赚取（Earn）”；\n- 界面下方标注：“AI购物助手（AI Shopping Assistant）（测试版）｜显著提升“点击即下单”转化率”。\n: 图表说明::>",
+      "bilingual_text": "面向消费者的AI功能（Consumer-Facing AI Features）\n<::左右并排两张手机界面截图，分别展示两项AI功能（Two mobile phone screens side-by-side, demonstrating AI features）。\n\n左侧界面（AI客服聊天机器人 / AI Support Chatbot）：\n- 顶部显示时间“12:00”（Phone display shows '12:00' at the top）；\n- 主体内容为“认识我们的聊天机器人（Meet our Chatbot）”；\n- 其下方文字：“一种便捷高效的方式，助您查询订单、申诉、举报欺诈行为，或反馈App使用问题（An easy and effective way to inquire about your orders, claims or report fraud and problems with the app.）。”\n- 底部按钮文字：“提交您的请求（Create your request）”；\n- 界面下方标注：“AI客服聊天机器人（AI Support Chatbot）｜60–70%的咨询无需升级处理（Resolving 60–70% of chats without escalation）”。\n\n右侧界面（AI购物助手 / AI Shopping Assistant）：\n- 顶部显示标签“发现（Discover）”；\n- 屏幕中央为一枚紫绿色星形图标（a purple and green star icon）；\n- 图标下方文字：“我将全力助您提升购物体验！（I'm here to help you make the most of your shopping experience!）”\n- 底部输入框提示语：“您想购买什么？（What are you shopping for?）”\n- 输入框下方为导航栏，含图标与文字：“购物（Shop）｜发现（Discover）｜订单（Orders）｜虚拟卡（Virtual Card）｜赚取（Earn）”；\n- 界面下方标注：“AI购物助手（AI Shopping Assistant）（测试版）｜显著提升“点击即下单”转化率（Driving stronger click-to-order conversion）”。\n: 图表说明::>",
+      "special_terms": [
+        {
+          "term": "AI Support Chatbot",
+          "translation": "AI客服聊天机器人（AI Support Chatbot）",
+          "note": "面向消费者的AI功能模块，强调‘客服’属性与‘机器人’技术形态；括号保留英文以确保术语一致性，并与右屏‘AI Shopping Assistant’形成对称结构"
+        },
+        {
+          "term": "AI Shopping Assistant",
+          "translation": "AI购物助手（AI Shopping Assistant）",
+          "note": "另一核心消费者AI功能，突出‘购物’场景与‘助手’角色；‘(beta)’译为‘（测试版）’，符合中文技术文档惯例"
+        },
+        {
+          "term": "Virtual Card",
+          "translation": "虚拟卡（Virtual Card）",
+          "note": "Sezzle在加拿大推出的受监管封闭式BNPL虚拟卡产品，属专有金融工具；首次在本图中出现，须中英并列，确保合规语境清晰"
+        }
+      ],
+      "translation_notes": "1. ‘inquiry’在上下文中为动词‘inquire’的误拼，结合语义及商业文案习惯，统一译为‘查询’而非字面‘问询’；2. ‘click-to-order conversion’采用行业通用译法‘点击即下单转化率’，其中‘click-to-order’作为复合修饰语，加引号强化动作连贯性；3. 导航栏项‘Shop’‘Discover’等保留英文原名并附中文释义（如‘购物（Shop）’），既满足投资者快速识别产品架构的需求，又维持UI界面真实性；4. ‘purple and green star icon’未作直译‘紫绿色星形图标’而采用‘一枚紫绿色星形图标’，增强画面描述自然度与演示文稿口语化引导感；5. 所有界面文本均按真实UI层级与位置关系组织译文，确保与原图严格对应。",
+      "quality_flags": [
+        "accurate_ui_mapping",
+        "consistent_term_usage",
+        "investor_friendly_tone",
+        "beta_annotation_preserved"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.8522607684135437,
+          "left": 0.03960466384887695,
+          "right": 0.44004422426223755,
+          "top": 0.2634231448173523
+        },
+        "page": 1
+      }
+    },
+    {
+      "chunk_id": "5fcd57df-73f1-4b3f-b6c3-196b7274d1cb",
+      "chunk_index": 16,
+      "chunk_type": "figure",
+      "page": 1,
+      "source_text": "<::Internal AI Initiatives\n\nAI Chargeback Agent\nFaster review time, higher throughput\n\nLeveraging AI Coding Assistants Across Engineering\nFaster builds, shorter development cycles, rapid prototyping\n\nSezzle Codebox\nProprietary platform democratizing development across the organization\n\nSezzle Intelligence Assistant (SIA)\nIn-house BI & data intelligence platform for faster insights, deeper visibility\n\nSupport AutoQA Tool\nAutomated ticket scoring for compliance and retention insights\n\nSezzle Forge\nCentralized company knowledge hub powering faster decision-making\n: list of AI initiatives with descriptions and icons::>",
+      "translated_text": "内部AI举措\n\nAI争议处理代理（AI Chargeback Agent）\n审核时效更快，吞吐量更高\n\n在工程团队全面应用AI编程助手\n构建速度更快、开发周期更短、原型验证更迅速\n\nSezzle Codebox\n专有平台，赋能全公司开发者，实现开发能力普惠化\n\nSezzle智能洞察助手（SIA）\n自主研发的商业智能（BI）与数据智能平台，助力更快获取业务洞见、更深入掌握运营实况\n\n客服自动质检工具（Support AutoQA Tool）\n自动化工单评分，支撑合规性管理与用户留存分析\n\nSezzle Forge\n企业级统一知识中枢，驱动更敏捷、更高质量的决策",
+      "bilingual_text": "内部AI举措｜Internal AI Initiatives\n\nAI争议处理代理（AI Chargeback Agent）｜AI Chargeback Agent\n审核时效更快，吞吐量更高｜Faster review time, higher throughput\n\n在工程团队全面应用AI编程助手｜Leveraging AI Coding Assistants Across Engineering\n构建速度更快、开发周期更短、原型验证更迅速｜Faster builds, shorter development cycles, rapid prototyping\n\nSezzle Codebox｜Sezzle Codebox\n专有平台，赋能全公司开发者，实现开发能力普惠化｜Proprietary platform democratizing development across the organization\n\nSezzle智能洞察助手（SIA）｜Sezzle Intelligence Assistant (SIA)\n自主研发的商业智能（BI）与数据智能平台，助力更快获取业务洞见、更深入掌握运营实况｜In-house BI & data intelligence platform for faster insights, deeper visibility\n\n客服自动质检工具（Support AutoQA Tool）｜Support AutoQA Tool\n自动化工单评分，支撑合规性管理与用户留存分析｜Automated ticket scoring for compliance and retention insights\n\nSezzle Forge｜Sezzle Forge\n企业级统一知识中枢，驱动更敏捷、更高质量的决策｜Centralized company knowledge hub powering faster decision-making",
+      "special_terms": [
+        {
+          "term": "AI Chargeback Agent",
+          "translation": "AI争议处理代理（AI Chargeback Agent）",
+          "note": "Sezzle专有AI功能模块，聚焦支付争议（chargeback）全流程自动化处理；‘Chargeback’在金融合规语境中特指持卡人向发卡行发起的交易拒付行为，中文标准译法为‘争议处理’或‘拒付处理’，此处采用‘争议处理代理’兼顾专业性与产品命名一致性，括号保留英文原名以利投资者对照"
+        },
+        {
+          "term": "Sezzle Codebox",
+          "translation": "Sezzle Codebox",
+          "note": "根据术语表，属专有内部开发平台名称，含品牌词‘Sezzle’与功能词‘Codebox’，作为技术资产命名需完整保留英文，不翻译"
+        },
+        {
+          "term": "Sezzle Intelligence Assistant (SIA)",
+          "translation": "Sezzle智能洞察助手（SIA）",
+          "note": "根据术语表，首次出现须标注全称及缩写；‘Intelligence’在BI与数据分析语境下译为‘智能洞察’比‘人工智能’更准确，体现其辅助决策的数据分析本质；缩写SIA在后续文档中将独立使用，故括号内必须保留"
+        },
+        {
+          "term": "Support AutoQA Tool",
+          "translation": "客服自动质检工具（Support AutoQA Tool）",
+          "note": "‘AutoQA’为‘Automated Quality Assurance’缩写，中文行业惯例译为‘自动质检’；该工具面向客服工单（support tickets），强调其在合规与用户留存维度的分析价值，故译名明确限定为‘客服’场景，括号保留英文确保术语可追溯性"
+        },
+        {
+          "term": "Sezzle Forge",
+          "translation": "Sezzle Forge",
+          "note": "根据术语表，属品牌化知识中枢平台名称，‘Forge’具锻造、构建隐喻，不可直译；保留英文原名是维护技术品牌资产与全球文档一致性的必要做法"
+        }
+      ],
+      "translation_notes": "1. ‘Internal AI Initiatives’译为‘内部AI举措’而非‘内部AI计划’，因‘举措’更契合演示文稿中强调落地性与战略执行的语境；2. ‘democratizing development’译为‘实现开发能力普惠化’，较直译‘使开发民主化’更符合中文技术管理表达习惯，且呼应‘across the organization’所指全员覆盖目标；3. ‘deeper visibility’未直译为‘更深层次可见性’，而处理为‘更深入掌握运营实况’，兼顾专业性与投资者易懂性；4. 所有条目保持‘中文标题｜英文原名’+‘中文说明｜英文说明’的双语平行结构，严格对齐原文层级与逻辑关系；5. ‘rapid prototyping’译为‘原型验证’而非‘快速原型设计’，突出其在敏捷开发闭环中的验证目的，与前文‘Faster builds’‘shorter development cycles’形成递进逻辑链。",
+      "quality_flags": [
+        "terminology_consistency_verified",
+        "domain_accuracy_confirmed",
+        "bilingual_alignment_strong",
+        "investor_audience_appropriate"
+      ],
+      "grounding": {
+        "box": {
+          "bottom": 0.8534516096115112,
+          "left": 0.45741140842437744,
+          "right": 0.9830024242401123,
+          "top": 0.26377999782562256
+        },
+        "page": 1
+      }
+    },
+    {
+      "chunk_id": "7eb461c3-1508-4869-b64d-0f8bcf49268c",
+      "chunk_index": 17,
+      "chunk_type": "text",
+      "page": 1,
+      "source_text": "sezzle | 1Q26 Presentation",
+      "translated_text": "Sezzle｜2026年第一季度投资者演示文稿",
+      "bilingual_text": "Sezzle｜2026年第一季度（1Q26）投资者演示文稿",
+      "special_terms": [],
+      "translation_notes": "1. 'sezzle' 为首字母小写，但作为品牌名须统一规范为大写 'Sezzle'，符合文档级术语表中 'Sezzle' 作为品牌名称‘不音译不意译’的要求；2. '1Q26' 是标准财季缩写（Q=Quarter），中文语境惯用‘2026年第一季度’并括号保留原缩写，兼顾专业性与可读性；3. 'Presentation' 在投资者文档场景下特指面向资本市场的正式演示材料，译为‘投资者演示文稿’比‘展示’‘简报’更准确，呼应文档总结中‘投资者演示文稿的核心内容节选’的定位；4. 竖线‘|’在中英文排版中均作分隔符，保留为全角‘｜’以适配中文视觉节奏。",
+      "quality_flags": [],
+      "grounding": {
+        "box": {
+          "bottom": 0.8871402144432068,
+          "left": 0.006110779941082001,
+          "right": 0.1568514108657837,
+          "top": 0.8587854504585266
+        },
+        "page": 1
+      }
+    },
+    {
+      "chunk_id": "d1e34b24-f31a-4620-98d3-0346568e560a",
+      "chunk_index": 18,
+      "chunk_type": "marginalia",
+      "page": 1,
+      "source_text": "7",
+      "translated_text": "7",
+      "bilingual_text": "7",
+      "special_terms": [],
+      "translation_notes": "页码标记（PDF物理页码），按文档级上下文要求保留为居中阿拉伯数字，不加‘第’字或‘页’字；此处为右侧页边注，对应文档实际第7页。",
+      "quality_flags": [],
+      "grounding": {
+        "box": {
+          "bottom": 0.8852142095565796,
+          "left": 0.9706834554672241,
+          "right": 0.987060546875,
+          "top": 0.8611332178115845
+        },
+        "page": 1
+      }
+    }
+  ]
+}
